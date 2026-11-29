@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-11-28T12:54:13+09:00",
-    "generated_intraday": "2026-11-28T06:59:11+09:00",
-    "generated_calendar": "2026-11-28T12:54:13+09:00",
+    "generated_intraday": "2026-11-30T07:04:09+09:00",
+    "generated_calendar": "2026-11-30T07:04:09+09:00",
     "session_date": "2026-11-27",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -105,21 +105,48 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 209.014,
-        "range_today": 0.194,
-        "range_vs_adr": 0.143,
+        "price": 208.996,
+        "range_today": 0.39,
+        "range_vs_adr": 0.288,
         "spike_flag": false,
-        "updated_at": "2026-11-28T06:59:11+09:00"
+        "updated_at": "2026-11-30T07:04:09+09:00"
       },
       "events": {
-        "in_event_window": false,
-        "active": [],
-        "next_48h": []
+        "in_event_window": true,
+        "active": [
+          {
+            "time_jst": "2026-11-30T10:05:00+09:00",
+            "currency": "JPY",
+            "impact": "High",
+            "title": "BOJ Gov Ueda Speaks",
+            "types": [
+              "boj"
+            ],
+            "window_start_jst": "2026-11-29T10:05:00+09:00",
+            "window_end_jst": "2026-11-30T12:05:00+09:00"
+          }
+        ],
+        "next_48h": [
+          {
+            "time_jst": "2026-11-30T10:05:00+09:00",
+            "currency": "JPY",
+            "impact": "High",
+            "title": "BOJ Gov Ueda Speaks",
+            "types": [
+              "boj"
+            ],
+            "window_start_jst": "2026-11-29T10:05:00+09:00",
+            "window_end_jst": "2026-11-30T12:05:00+09:00",
+            "gating": true
+          }
+        ]
       },
       "flags": {
-        "no_new_grid": false,
+        "no_new_grid": true,
         "halt_all_new": false,
-        "reasons": []
+        "reasons": [
+          "event:BOJ Gov Ueda Speaks"
+        ]
       }
     },
     "AUDCAD": {
@@ -134,22 +161,70 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 0.94727,
-        "range_today": 0.0007,
-        "range_vs_adr": 0.094,
+        "price": 0.94741,
+        "range_today": 0.00449,
+        "range_vs_adr": 0.589,
         "spike_flag": false,
-        "updated_at": "2026-11-28T06:59:11+09:00"
+        "updated_at": "2026-11-30T07:04:09+09:00"
       },
       "events": {
-        "in_event_window": false,
-        "active": [],
-        "next_48h": []
+        "in_event_window": true,
+        "active": [
+          {
+            "time_jst": "2026-11-30T10:05:00+09:00",
+            "currency": "JPY",
+            "impact": "High",
+            "title": "BOJ Gov Ueda Speaks",
+            "types": [
+              "boj"
+            ],
+            "window_start_jst": "2026-11-29T10:05:00+09:00",
+            "window_end_jst": "2026-11-30T12:05:00+09:00"
+          }
+        ],
+        "next_48h": [
+          {
+            "time_jst": "2026-11-30T10:05:00+09:00",
+            "currency": "JPY",
+            "impact": "High",
+            "title": "BOJ Gov Ueda Speaks",
+            "types": [
+              "boj"
+            ],
+            "window_start_jst": "2026-11-29T10:05:00+09:00",
+            "window_end_jst": "2026-11-30T12:05:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-11-30T22:30:00+09:00",
+            "currency": "CAD",
+            "impact": "High",
+            "title": "GDP m/m",
+            "types": [],
+            "window_start_jst": null,
+            "window_end_jst": null,
+            "gating": false
+          },
+          {
+            "time_jst": "2026-12-01T17:15:00+09:00",
+            "currency": "AUD",
+            "impact": "High",
+            "title": "RBA Gov Bullock Speaks",
+            "types": [
+              "rba"
+            ],
+            "window_start_jst": "2026-12-01T05:15:00+09:00",
+            "window_end_jst": "2026-12-01T19:15:00+09:00",
+            "gating": true
+          }
+        ]
       },
       "flags": {
         "no_new_grid": true,
         "halt_all_new": false,
         "reasons": [
-          "regime:highvol"
+          "regime:highvol",
+          "event:BOJ Gov Ueda Speaks"
         ]
       }
     },
@@ -165,16 +240,41 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 0.83479,
-        "range_today": 0.00094,
-        "range_vs_adr": 0.332,
+        "price": 0.83473,
+        "range_today": 0.00144,
+        "range_vs_adr": 0.524,
         "spike_flag": false,
-        "updated_at": "2026-11-28T06:59:11+09:00"
+        "updated_at": "2026-11-30T07:04:09+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
-        "next_48h": []
+        "next_48h": [
+          {
+            "time_jst": "2026-11-30T23:30:00+09:00",
+            "currency": "EUR",
+            "impact": "Medium",
+            "title": "ECB President Lagarde Speaks",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-11-30T17:30:00+09:00",
+            "window_end_jst": "2026-12-01T00:30:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-01T01:30:00+09:00",
+            "currency": "EUR",
+            "impact": "Medium",
+            "title": "ECB President Lagarde Speaks",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-11-30T19:30:00+09:00",
+            "window_end_jst": "2026-12-01T02:30:00+09:00",
+            "gating": true
+          }
+        ]
       },
       "flags": {
         "no_new_grid": false,
@@ -194,16 +294,41 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.09345,
-        "range_today": 0.00051,
-        "range_vs_adr": 0.073,
+        "price": 1.09387,
+        "range_today": 0.0013,
+        "range_vs_adr": 0.19,
         "spike_flag": false,
-        "updated_at": "2026-11-28T06:59:11+09:00"
+        "updated_at": "2026-11-30T07:04:09+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
-        "next_48h": []
+        "next_48h": [
+          {
+            "time_jst": "2026-11-30T23:30:00+09:00",
+            "currency": "EUR",
+            "impact": "Medium",
+            "title": "ECB President Lagarde Speaks",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-11-30T11:30:00+09:00",
+            "window_end_jst": "2026-12-01T01:30:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-01T01:30:00+09:00",
+            "currency": "EUR",
+            "impact": "Medium",
+            "title": "ECB President Lagarde Speaks",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-11-30T13:30:00+09:00",
+            "window_end_jst": "2026-12-01T03:30:00+09:00",
+            "gating": true
+          }
+        ]
       },
       "flags": {
         "no_new_grid": false,
@@ -223,16 +348,27 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.42473,
-        "range_today": 0.00053,
-        "range_vs_adr": 0.075,
+        "price": 1.42389,
+        "range_today": 0.00164,
+        "range_vs_adr": 0.233,
         "spike_flag": false,
-        "updated_at": "2026-11-28T06:59:11+09:00"
+        "updated_at": "2026-11-30T07:04:09+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
-        "next_48h": []
+        "next_48h": [
+          {
+            "time_jst": "2026-11-30T22:30:00+09:00",
+            "currency": "CAD",
+            "impact": "High",
+            "title": "GDP m/m",
+            "types": [],
+            "window_start_jst": null,
+            "window_end_jst": null,
+            "gating": false
+          }
+        ]
       },
       "flags": {
         "no_new_grid": true,
@@ -254,22 +390,48 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 159.576,
-        "range_today": 0.057,
-        "range_vs_adr": 0.063,
+        "price": 159.494,
+        "range_today": 0.286,
+        "range_vs_adr": 0.327,
         "spike_flag": false,
-        "updated_at": "2026-11-28T06:59:11+09:00"
+        "updated_at": "2026-11-30T07:04:09+09:00"
       },
       "events": {
-        "in_event_window": false,
-        "active": [],
-        "next_48h": []
+        "in_event_window": true,
+        "active": [
+          {
+            "time_jst": "2026-11-30T10:05:00+09:00",
+            "currency": "JPY",
+            "impact": "High",
+            "title": "BOJ Gov Ueda Speaks",
+            "types": [
+              "boj"
+            ],
+            "window_start_jst": "2026-11-29T10:05:00+09:00",
+            "window_end_jst": "2026-11-30T12:05:00+09:00"
+          }
+        ],
+        "next_48h": [
+          {
+            "time_jst": "2026-11-30T10:05:00+09:00",
+            "currency": "JPY",
+            "impact": "High",
+            "title": "BOJ Gov Ueda Speaks",
+            "types": [
+              "boj"
+            ],
+            "window_start_jst": "2026-11-29T10:05:00+09:00",
+            "window_end_jst": "2026-11-30T12:05:00+09:00",
+            "gating": true
+          }
+        ]
       },
       "flags": {
-        "no_new_grid": false,
+        "no_new_grid": true,
         "halt_all_new": false,
         "reasons": [
-          "hold:weekend_approach"
+          "event:BOJ Gov Ueda Speaks",
+          "hold:boj_window:BOJ Gov Ueda Speaks"
         ],
         "vr_hold_check": true
       }
@@ -286,11 +448,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 3654.57,
-        "range_today": 0.53,
-        "range_vs_adr": 0.005,
+        "price": 3654.61,
+        "range_today": 0.93,
+        "range_vs_adr": 0.009,
         "spike_flag": false,
-        "updated_at": "2026-11-28T06:59:11+09:00"
+        "updated_at": "2026-11-30T07:04:09+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -315,16 +477,29 @@
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
-        "price": 1.21639,
-        "range_today": 0.00099,
-        "range_vs_adr": 0.121,
+        "price": 1.21725,
+        "range_today": 0.00721,
+        "range_vs_adr": 0.869,
         "spike_flag": false,
-        "updated_at": "2026-11-28T06:59:11+09:00"
+        "updated_at": "2026-11-30T07:04:09+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
-        "next_48h": []
+        "next_48h": [
+          {
+            "time_jst": "2026-12-01T17:15:00+09:00",
+            "currency": "AUD",
+            "impact": "High",
+            "title": "RBA Gov Bullock Speaks",
+            "types": [
+              "rba"
+            ],
+            "window_start_jst": "2026-12-01T05:15:00+09:00",
+            "window_end_jst": "2026-12-01T19:15:00+09:00",
+            "gating": true
+          }
+        ]
       },
       "flags": {
         "no_new_grid": true,
@@ -346,21 +521,60 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 0.66483,
-        "range_today": 0.00035,
-        "range_vs_adr": 0.06,
+        "price": 0.66538,
+        "range_today": 0.0028,
+        "range_vs_adr": 0.469,
         "spike_flag": false,
-        "updated_at": "2026-11-28T06:59:11+09:00"
+        "updated_at": "2026-11-30T07:04:09+09:00"
       },
       "events": {
-        "in_event_window": false,
-        "active": [],
-        "next_48h": []
+        "in_event_window": true,
+        "active": [
+          {
+            "time_jst": "2026-11-30T10:05:00+09:00",
+            "currency": "JPY",
+            "impact": "High",
+            "title": "BOJ Gov Ueda Speaks",
+            "types": [
+              "boj"
+            ],
+            "window_start_jst": "2026-11-29T10:05:00+09:00",
+            "window_end_jst": "2026-11-30T12:05:00+09:00"
+          }
+        ],
+        "next_48h": [
+          {
+            "time_jst": "2026-11-30T10:05:00+09:00",
+            "currency": "JPY",
+            "impact": "High",
+            "title": "BOJ Gov Ueda Speaks",
+            "types": [
+              "boj"
+            ],
+            "window_start_jst": "2026-11-29T10:05:00+09:00",
+            "window_end_jst": "2026-11-30T12:05:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-01T17:15:00+09:00",
+            "currency": "AUD",
+            "impact": "High",
+            "title": "RBA Gov Bullock Speaks",
+            "types": [
+              "rba"
+            ],
+            "window_start_jst": "2026-12-01T05:15:00+09:00",
+            "window_end_jst": "2026-12-01T19:15:00+09:00",
+            "gating": true
+          }
+        ]
       },
       "flags": {
-        "no_new_grid": false,
+        "no_new_grid": true,
         "halt_all_new": false,
-        "reasons": []
+        "reasons": [
+          "event:BOJ Gov Ueda Speaks"
+        ]
       }
     },
     "EURAUD": {
@@ -375,16 +589,53 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.64477,
-        "range_today": 0.00105,
-        "range_vs_adr": 0.083,
+        "price": 1.64405,
+        "range_today": 0.00625,
+        "range_vs_adr": 0.488,
         "spike_flag": false,
-        "updated_at": "2026-11-28T06:59:11+09:00"
+        "updated_at": "2026-11-30T07:04:09+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
-        "next_48h": []
+        "next_48h": [
+          {
+            "time_jst": "2026-11-30T23:30:00+09:00",
+            "currency": "EUR",
+            "impact": "Medium",
+            "title": "ECB President Lagarde Speaks",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-11-30T11:30:00+09:00",
+            "window_end_jst": "2026-12-01T01:30:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-01T01:30:00+09:00",
+            "currency": "EUR",
+            "impact": "Medium",
+            "title": "ECB President Lagarde Speaks",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-11-30T13:30:00+09:00",
+            "window_end_jst": "2026-12-01T03:30:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-01T17:15:00+09:00",
+            "currency": "AUD",
+            "impact": "High",
+            "title": "RBA Gov Bullock Speaks",
+            "types": [
+              "rba"
+            ],
+            "window_start_jst": "2026-12-01T05:15:00+09:00",
+            "window_end_jst": "2026-12-01T19:15:00+09:00",
+            "gating": true
+          }
+        ]
       },
       "flags": {
         "no_new_grid": true,
@@ -406,16 +657,41 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 2.00053,
-        "range_today": 0.00146,
-        "range_vs_adr": 0.127,
+        "price": 2.00134,
+        "range_today": 0.00779,
+        "range_vs_adr": 0.677,
         "spike_flag": false,
-        "updated_at": "2026-11-28T06:59:11+09:00"
+        "updated_at": "2026-11-30T07:04:09+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
-        "next_48h": []
+        "next_48h": [
+          {
+            "time_jst": "2026-11-30T23:30:00+09:00",
+            "currency": "EUR",
+            "impact": "Medium",
+            "title": "ECB President Lagarde Speaks",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-11-30T11:30:00+09:00",
+            "window_end_jst": "2026-12-01T01:30:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-01T01:30:00+09:00",
+            "currency": "EUR",
+            "impact": "Medium",
+            "title": "ECB President Lagarde Speaks",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-11-30T13:30:00+09:00",
+            "window_end_jst": "2026-12-01T03:30:00+09:00",
+            "gating": true
+          }
+        ]
       },
       "flags": {
         "no_new_grid": false,
@@ -435,16 +711,51 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.55795,
-        "range_today": 0.00097,
-        "range_vs_adr": 0.121,
+        "price": 1.5575,
+        "range_today": 0.00228,
+        "range_vs_adr": 0.293,
         "spike_flag": false,
-        "updated_at": "2026-11-28T06:59:11+09:00"
+        "updated_at": "2026-11-30T07:04:09+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
-        "next_48h": []
+        "next_48h": [
+          {
+            "time_jst": "2026-11-30T22:30:00+09:00",
+            "currency": "CAD",
+            "impact": "High",
+            "title": "GDP m/m",
+            "types": [],
+            "window_start_jst": null,
+            "window_end_jst": null,
+            "gating": false
+          },
+          {
+            "time_jst": "2026-11-30T23:30:00+09:00",
+            "currency": "EUR",
+            "impact": "Medium",
+            "title": "ECB President Lagarde Speaks",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-11-30T11:30:00+09:00",
+            "window_end_jst": "2026-12-01T01:30:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-01T01:30:00+09:00",
+            "currency": "EUR",
+            "impact": "Medium",
+            "title": "ECB President Lagarde Speaks",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-11-30T13:30:00+09:00",
+            "window_end_jst": "2026-12-01T03:30:00+09:00",
+            "gating": true
+          }
+        ]
       },
       "flags": {
         "no_new_grid": false,
