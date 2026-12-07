@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-07T07:20:28+09:00",
-    "generated_intraday": "2026-12-07T20:07:16+09:00",
-    "generated_calendar": "2026-12-07T20:07:16+09:00",
+    "generated_intraday": "2026-12-07T20:22:16+09:00",
+    "generated_calendar": "2026-12-07T20:22:16+09:00",
     "session_date": "2026-12-04",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -77,9 +77,9 @@
   },
   "market": {
     "dxy": {
-      "value": 104.64,
-      "change": -0.26,
-      "change_pct": -0.25
+      "value": 104.63,
+      "change": -0.28,
+      "change_pct": -0.26
     },
     "us10y": {
       "value": 5.022,
@@ -87,9 +87,9 @@
       "change_pct": -1.06
     },
     "vix": {
-      "value": 22.05,
-      "change": 0.38,
-      "change_pct": 1.75
+      "value": 22,
+      "change": 0.33,
+      "change_pct": 1.52
     }
   },
   "pairs": {
@@ -105,48 +105,21 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 208.412,
+        "price": 208.557,
         "range_today": 0.649,
         "range_vs_adr": 0.48,
         "spike_flag": false,
-        "updated_at": "2026-12-07T20:07:16+09:00"
+        "updated_at": "2026-12-07T20:22:16+09:00"
       },
       "events": {
-        "in_event_window": true,
-        "active": [
-          {
-            "time_jst": "2026-12-07T18:15:00+09:00",
-            "currency": "GBP",
-            "impact": "Medium",
-            "title": "BOE Gov Bailey Speaks",
-            "types": [
-              "boe"
-            ],
-            "window_start_jst": "2026-12-07T06:15:00+09:00",
-            "window_end_jst": "2026-12-07T20:15:00+09:00"
-          }
-        ],
-        "next_48h": [
-          {
-            "time_jst": "2026-12-07T18:15:00+09:00",
-            "currency": "GBP",
-            "impact": "Medium",
-            "title": "BOE Gov Bailey Speaks",
-            "types": [
-              "boe"
-            ],
-            "window_start_jst": "2026-12-07T06:15:00+09:00",
-            "window_end_jst": "2026-12-07T20:15:00+09:00",
-            "gating": true
-          }
-        ]
+        "in_event_window": false,
+        "active": [],
+        "next_48h": []
       },
       "flags": {
-        "no_new_grid": true,
+        "no_new_grid": false,
         "halt_all_new": false,
-        "reasons": [
-          "event:BOE Gov Bailey Speaks"
-        ]
+        "reasons": []
       }
     },
     "AUDCAD": {
@@ -161,11 +134,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 0.93855,
-        "range_today": 0.00424,
-        "range_vs_adr": 0.581,
+        "price": 0.93845,
+        "range_today": 0.00426,
+        "range_vs_adr": 0.584,
         "spike_flag": false,
-        "updated_at": "2026-12-07T20:07:16+09:00"
+        "updated_at": "2026-12-07T20:22:16+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -229,11 +202,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 0.83595,
+        "price": 0.83596,
         "range_today": 0.00299,
         "range_vs_adr": 1.107,
         "spike_flag": false,
-        "updated_at": "2026-12-07T20:07:16+09:00"
+        "updated_at": "2026-12-07T20:22:16+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -251,18 +224,6 @@
           }
         ],
         "next_48h": [
-          {
-            "time_jst": "2026-12-07T18:15:00+09:00",
-            "currency": "GBP",
-            "impact": "Medium",
-            "title": "BOE Gov Bailey Speaks",
-            "types": [
-              "boe"
-            ],
-            "window_start_jst": "2026-12-07T12:15:00+09:00",
-            "window_end_jst": "2026-12-07T19:15:00+09:00",
-            "gating": true
-          },
           {
             "time_jst": "2026-12-07T22:30:00+09:00",
             "currency": "EUR",
@@ -309,11 +270,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.08647,
-        "range_today": 0.00536,
-        "range_vs_adr": 0.825,
+        "price": 1.08741,
+        "range_today": 0.0058,
+        "range_vs_adr": 0.892,
         "spike_flag": false,
-        "updated_at": "2026-12-07T20:07:16+09:00"
+        "updated_at": "2026-12-07T20:22:16+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -377,11 +338,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.42156,
+        "price": 1.4213,
         "range_today": 0.00397,
         "range_vs_adr": 0.578,
         "spike_flag": false,
-        "updated_at": "2026-12-07T20:07:16+09:00"
+        "updated_at": "2026-12-07T20:22:16+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -408,11 +369,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 160.369,
+        "price": 160.329,
         "range_today": 0.683,
         "range_vs_adr": 0.821,
         "spike_flag": false,
-        "updated_at": "2026-12-07T20:07:16+09:00"
+        "updated_at": "2026-12-07T20:22:16+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -438,11 +399,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 3770.11,
+        "price": 3770.48,
         "range_today": 70.46,
         "range_vs_adr": 0.626,
         "spike_flag": false,
-        "updated_at": "2026-12-07T20:07:16+09:00"
+        "updated_at": "2026-12-07T20:22:16+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -469,11 +430,11 @@
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
-        "price": 1.22181,
+        "price": 1.22157,
         "range_today": 0.01115,
         "range_vs_adr": 1.382,
         "spike_flag": false,
-        "updated_at": "2026-12-07T20:07:16+09:00"
+        "updated_at": "2026-12-07T20:22:16+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -585,11 +546,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 0.66021,
+        "price": 0.66032,
         "range_today": 0.00368,
         "range_vs_adr": 0.637,
         "spike_flag": false,
-        "updated_at": "2026-12-07T20:07:16+09:00"
+        "updated_at": "2026-12-07T20:22:16+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -651,11 +612,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.64559,
+        "price": 1.64687,
         "range_today": 0.00628,
         "range_vs_adr": 0.518,
         "spike_flag": false,
-        "updated_at": "2026-12-07T20:07:16+09:00"
+        "updated_at": "2026-12-07T20:22:16+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -756,11 +717,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 2.01033,
+        "price": 2.01173,
         "range_today": 0.01732,
         "range_vs_adr": 1.583,
         "spike_flag": true,
-        "updated_at": "2026-12-07T20:07:16+09:00"
+        "updated_at": "2026-12-07T20:22:16+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -873,11 +834,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.54436,
-        "range_today": 0.00683,
-        "range_vs_adr": 0.865,
+        "price": 1.54551,
+        "range_today": 0.00748,
+        "range_vs_adr": 0.947,
         "spike_flag": false,
-        "updated_at": "2026-12-07T20:07:16+09:00"
+        "updated_at": "2026-12-07T20:22:16+09:00"
       },
       "events": {
         "in_event_window": true,
