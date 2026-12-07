@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-07T07:20:28+09:00",
-    "generated_intraday": "2026-12-08T04:07:10+09:00",
-    "generated_calendar": "2026-12-08T04:07:10+09:00",
+    "generated_intraday": "2026-12-08T04:34:47+09:00",
+    "generated_calendar": "2026-12-08T04:34:47+09:00",
     "session_date": "2026-12-04",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -77,19 +77,19 @@
   },
   "market": {
     "dxy": {
-      "value": 104.62,
-      "change": -0.28,
-      "change_pct": -0.27
-    },
-    "us10y": {
-      "value": 5.012,
-      "change": -0.01,
+      "value": 104.69,
+      "change": -0.21,
       "change_pct": -0.2
     },
+    "us10y": {
+      "value": 5.02,
+      "change": -0.002,
+      "change_pct": -0.04
+    },
     "vix": {
-      "value": 23.82,
-      "change": 2.15,
-      "change_pct": 9.92
+      "value": 23.56,
+      "change": 1.89,
+      "change_pct": 8.72
     }
   },
   "pairs": {
@@ -105,11 +105,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 208.468,
+        "price": 208.392,
         "range_today": 0.897,
         "range_vs_adr": 0.663,
         "spike_flag": false,
-        "updated_at": "2026-12-08T04:07:10+09:00"
+        "updated_at": "2026-12-08T04:34:47+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -150,6 +150,18 @@
             "window_start_jst": "2026-12-09T04:00:00+09:00",
             "window_end_jst": "2026-12-10T06:00:00+09:00",
             "gating": true
+          },
+          {
+            "time_jst": "2026-12-10T04:30:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "FOMC Press Conference",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-09T04:30:00+09:00",
+            "window_end_jst": "2026-12-10T06:30:00+09:00",
+            "gating": true
           }
         ]
       },
@@ -171,11 +183,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 0.93913,
-        "range_today": 0.00492,
-        "range_vs_adr": 0.674,
+        "price": 0.93877,
+        "range_today": 0.00505,
+        "range_vs_adr": 0.692,
         "spike_flag": false,
-        "updated_at": "2026-12-08T04:07:10+09:00"
+        "updated_at": "2026-12-08T04:34:47+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -312,11 +324,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 0.8364,
+        "price": 0.83629,
         "range_today": 0.00379,
         "range_vs_adr": 1.404,
         "spike_flag": false,
-        "updated_at": "2026-12-08T04:07:10+09:00"
+        "updated_at": "2026-12-08T04:34:47+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -354,11 +366,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.0873,
+        "price": 1.0869,
         "range_today": 0.00632,
         "range_vs_adr": 0.972,
         "spike_flag": false,
-        "updated_at": "2026-12-08T04:07:10+09:00"
+        "updated_at": "2026-12-08T04:34:47+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -411,6 +423,18 @@
             "window_start_jst": "2026-12-09T04:00:00+09:00",
             "window_end_jst": "2026-12-10T06:00:00+09:00",
             "gating": true
+          },
+          {
+            "time_jst": "2026-12-10T04:30:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "FOMC Press Conference",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-09T04:30:00+09:00",
+            "window_end_jst": "2026-12-10T06:30:00+09:00",
+            "gating": true
           }
         ]
       },
@@ -432,11 +456,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.42512,
+        "price": 1.42564,
         "range_today": 0.00601,
         "range_vs_adr": 0.875,
         "spike_flag": false,
-        "updated_at": "2026-12-08T04:07:10+09:00"
+        "updated_at": "2026-12-08T04:34:47+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -525,6 +549,18 @@
             "window_start_jst": "2026-12-09T04:00:00+09:00",
             "window_end_jst": "2026-12-10T06:00:00+09:00",
             "gating": true
+          },
+          {
+            "time_jst": "2026-12-10T04:30:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "FOMC Press Conference",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-09T04:30:00+09:00",
+            "window_end_jst": "2026-12-10T06:30:00+09:00",
+            "gating": true
           }
         ]
       },
@@ -548,11 +584,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 160.355,
+        "price": 160.34,
         "range_today": 0.748,
         "range_vs_adr": 0.9,
         "spike_flag": false,
-        "updated_at": "2026-12-08T04:07:10+09:00"
+        "updated_at": "2026-12-08T04:34:47+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -592,6 +628,18 @@
             ],
             "window_start_jst": "2026-12-09T04:00:00+09:00",
             "window_end_jst": "2026-12-10T06:00:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-10T04:30:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "FOMC Press Conference",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-09T04:30:00+09:00",
+            "window_end_jst": "2026-12-10T06:30:00+09:00",
             "gating": true
           }
         ]
@@ -615,11 +663,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 3760.81,
+        "price": 3766.23,
         "range_today": 75.95,
         "range_vs_adr": 0.675,
         "spike_flag": false,
-        "updated_at": "2026-12-08T04:07:10+09:00"
+        "updated_at": "2026-12-08T04:34:47+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -659,6 +707,18 @@
             ],
             "window_start_jst": "2026-12-09T04:00:00+09:00",
             "window_end_jst": "2026-12-10T06:00:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-10T04:30:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "FOMC Press Conference",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-09T04:30:00+09:00",
+            "window_end_jst": "2026-12-10T06:30:00+09:00",
             "gating": true
           }
         ]
@@ -683,11 +743,11 @@
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
-        "price": 1.22011,
+        "price": 1.21987,
         "range_today": 0.01124,
         "range_vs_adr": 1.393,
         "spike_flag": false,
-        "updated_at": "2026-12-08T04:07:10+09:00"
+        "updated_at": "2026-12-08T04:34:47+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -836,11 +896,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 0.65894,
+        "price": 0.65851,
         "range_today": 0.00368,
         "range_vs_adr": 0.637,
         "spike_flag": false,
-        "updated_at": "2026-12-08T04:07:10+09:00"
+        "updated_at": "2026-12-08T04:34:47+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -951,6 +1011,18 @@
             "window_start_jst": "2026-12-09T04:00:00+09:00",
             "window_end_jst": "2026-12-10T06:00:00+09:00",
             "gating": true
+          },
+          {
+            "time_jst": "2026-12-10T04:30:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "FOMC Press Conference",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-09T04:30:00+09:00",
+            "window_end_jst": "2026-12-10T06:30:00+09:00",
+            "gating": true
           }
         ]
       },
@@ -976,11 +1048,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.65009,
+        "price": 1.65057,
         "range_today": 0.00878,
         "range_vs_adr": 0.724,
         "spike_flag": false,
-        "updated_at": "2026-12-08T04:07:10+09:00"
+        "updated_at": "2026-12-08T04:34:47+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -1093,11 +1165,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 2.01318,
+        "price": 2.01351,
         "range_today": 0.01732,
         "range_vs_adr": 1.583,
         "spike_flag": true,
-        "updated_at": "2026-12-08T04:07:10+09:00"
+        "updated_at": "2026-12-08T04:34:47+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -1185,11 +1257,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.54955,
+        "price": 1.54954,
         "range_today": 0.01196,
         "range_vs_adr": 1.514,
         "spike_flag": true,
-        "updated_at": "2026-12-08T04:07:10+09:00"
+        "updated_at": "2026-12-08T04:34:47+09:00"
       },
       "events": {
         "in_event_window": false,
