@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-07T07:20:28+09:00",
-    "generated_intraday": "2026-12-07T23:37:11+09:00",
-    "generated_calendar": "2026-12-07T23:37:11+09:00",
+    "generated_intraday": "2026-12-07T23:54:15+09:00",
+    "generated_calendar": "2026-12-07T23:54:15+09:00",
     "session_date": "2026-12-04",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -77,19 +77,19 @@
   },
   "market": {
     "dxy": {
-      "value": 104.69,
-      "change": -0.21,
-      "change_pct": -0.2
+      "value": 104.68,
+      "change": -0.22,
+      "change_pct": -0.21
     },
     "us10y": {
-      "value": 5.026,
-      "change": 0.004,
-      "change_pct": 0.08
+      "value": 5.018,
+      "change": -0.004,
+      "change_pct": -0.08
     },
     "vix": {
-      "value": 22.56,
-      "change": 0.89,
-      "change_pct": 4.11
+      "value": 23.2,
+      "change": 1.53,
+      "change_pct": 7.06
     }
   },
   "pairs": {
@@ -105,11 +105,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 208.22,
+        "price": 208.341,
         "range_today": 0.818,
         "range_vs_adr": 0.605,
         "spike_flag": false,
-        "updated_at": "2026-12-07T23:37:11+09:00"
+        "updated_at": "2026-12-07T23:54:15+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -134,11 +134,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 0.93694,
+        "price": 0.9372,
         "range_today": 0.00448,
         "range_vs_adr": 0.614,
         "spike_flag": false,
-        "updated_at": "2026-12-07T23:37:11+09:00"
+        "updated_at": "2026-12-07T23:54:15+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -179,6 +179,30 @@
             "window_start_jst": "2026-12-08T01:30:00+09:00",
             "window_end_jst": "2026-12-08T15:30:00+09:00",
             "gating": true
+          },
+          {
+            "time_jst": "2026-12-09T23:45:00+09:00",
+            "currency": "CAD",
+            "impact": "High",
+            "title": "BOC Rate Statement",
+            "types": [
+              "boc"
+            ],
+            "window_start_jst": "2026-12-09T11:45:00+09:00",
+            "window_end_jst": "2026-12-10T01:45:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-09T23:45:00+09:00",
+            "currency": "CAD",
+            "impact": "High",
+            "title": "Overnight Rate",
+            "types": [
+              "boc"
+            ],
+            "window_start_jst": "2026-12-09T11:45:00+09:00",
+            "window_end_jst": "2026-12-10T01:45:00+09:00",
+            "gating": true
           }
         ]
       },
@@ -202,11 +226,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 0.83671,
+        "price": 0.83597,
         "range_today": 0.00379,
         "range_vs_adr": 1.404,
         "spike_flag": false,
-        "updated_at": "2026-12-07T23:37:11+09:00"
+        "updated_at": "2026-12-07T23:54:15+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -256,11 +280,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.08645,
+        "price": 1.08642,
         "range_today": 0.00607,
         "range_vs_adr": 0.934,
         "spike_flag": false,
-        "updated_at": "2026-12-07T23:37:11+09:00"
+        "updated_at": "2026-12-07T23:54:15+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -324,16 +348,41 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.42267,
+        "price": 1.42198,
         "range_today": 0.00397,
         "range_vs_adr": 0.578,
         "spike_flag": false,
-        "updated_at": "2026-12-07T23:37:11+09:00"
+        "updated_at": "2026-12-07T23:54:15+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
-        "next_48h": []
+        "next_48h": [
+          {
+            "time_jst": "2026-12-09T23:45:00+09:00",
+            "currency": "CAD",
+            "impact": "High",
+            "title": "BOC Rate Statement",
+            "types": [
+              "boc"
+            ],
+            "window_start_jst": "2026-12-09T11:45:00+09:00",
+            "window_end_jst": "2026-12-10T01:45:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-09T23:45:00+09:00",
+            "currency": "CAD",
+            "impact": "High",
+            "title": "Overnight Rate",
+            "types": [
+              "boc"
+            ],
+            "window_start_jst": "2026-12-09T11:45:00+09:00",
+            "window_end_jst": "2026-12-10T01:45:00+09:00",
+            "gating": true
+          }
+        ]
       },
       "flags": {
         "no_new_grid": true,
@@ -355,11 +404,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 160.35,
+        "price": 160.311,
         "range_today": 0.7,
         "range_vs_adr": 0.841,
         "spike_flag": false,
-        "updated_at": "2026-12-07T23:37:11+09:00"
+        "updated_at": "2026-12-07T23:54:15+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -385,11 +434,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 3759.01,
+        "price": 3776.92,
         "range_today": 72.29,
         "range_vs_adr": 0.643,
         "spike_flag": false,
-        "updated_at": "2026-12-07T23:37:11+09:00"
+        "updated_at": "2026-12-07T23:54:15+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -416,11 +465,11 @@
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
-        "price": 1.22036,
+        "price": 1.22085,
         "range_today": 0.01115,
         "range_vs_adr": 1.382,
         "spike_flag": false,
-        "updated_at": "2026-12-07T23:37:11+09:00"
+        "updated_at": "2026-12-07T23:54:15+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -532,11 +581,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 0.65865,
+        "price": 0.65912,
         "range_today": 0.00368,
         "range_vs_adr": 0.637,
         "spike_flag": false,
-        "updated_at": "2026-12-07T23:37:11+09:00"
+        "updated_at": "2026-12-07T23:54:15+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -598,11 +647,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.6495,
+        "price": 1.64837,
         "range_today": 0.00858,
         "range_vs_adr": 0.708,
         "spike_flag": false,
-        "updated_at": "2026-12-07T23:37:11+09:00"
+        "updated_at": "2026-12-07T23:54:15+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -703,11 +752,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 2.01321,
+        "price": 2.01232,
         "range_today": 0.01732,
         "range_vs_adr": 1.583,
         "spike_flag": true,
-        "updated_at": "2026-12-07T23:37:11+09:00"
+        "updated_at": "2026-12-07T23:54:15+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -820,11 +869,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.54598,
+        "price": 1.54495,
         "range_today": 0.00801,
         "range_vs_adr": 1.014,
         "spike_flag": false,
-        "updated_at": "2026-12-07T23:37:11+09:00"
+        "updated_at": "2026-12-07T23:54:15+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -864,6 +913,30 @@
             ],
             "window_start_jst": "2026-12-09T06:10:00+09:00",
             "window_end_jst": "2026-12-09T20:10:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-09T23:45:00+09:00",
+            "currency": "CAD",
+            "impact": "High",
+            "title": "BOC Rate Statement",
+            "types": [
+              "boc"
+            ],
+            "window_start_jst": "2026-12-09T11:45:00+09:00",
+            "window_end_jst": "2026-12-10T01:45:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-09T23:45:00+09:00",
+            "currency": "CAD",
+            "impact": "High",
+            "title": "Overnight Rate",
+            "types": [
+              "boc"
+            ],
+            "window_start_jst": "2026-12-09T11:45:00+09:00",
+            "window_end_jst": "2026-12-10T01:45:00+09:00",
             "gating": true
           }
         ]
