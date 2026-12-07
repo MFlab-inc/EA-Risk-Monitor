@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-07T07:20:28+09:00",
-    "generated_intraday": "2026-12-08T00:27:12+09:00",
-    "generated_calendar": "2026-12-08T00:27:12+09:00",
+    "generated_intraday": "2026-12-08T00:32:11+09:00",
+    "generated_calendar": "2026-12-08T00:32:11+09:00",
     "session_date": "2026-12-04",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -77,19 +77,19 @@
   },
   "market": {
     "dxy": {
-      "value": 104.71,
-      "change": -0.19,
-      "change_pct": -0.18
+      "value": 104.7,
+      "change": -0.2,
+      "change_pct": -0.19
     },
     "us10y": {
-      "value": 5.016,
-      "change": -0.006,
-      "change_pct": -0.12
+      "value": 5.014,
+      "change": -0.008,
+      "change_pct": -0.16
     },
     "vix": {
-      "value": 22.6,
-      "change": 0.93,
-      "change_pct": 4.29
+      "value": 23.02,
+      "change": 1.35,
+      "change_pct": 6.23
     }
   },
   "pairs": {
@@ -105,11 +105,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 208.489,
+        "price": 208.484,
         "range_today": 0.897,
         "range_vs_adr": 0.663,
         "spike_flag": false,
-        "updated_at": "2026-12-08T00:27:12+09:00"
+        "updated_at": "2026-12-08T00:32:11+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -134,15 +134,38 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 0.93771,
+        "price": 0.93749,
         "range_today": 0.00448,
         "range_vs_adr": 0.614,
         "spike_flag": false,
-        "updated_at": "2026-12-08T00:27:12+09:00"
+        "updated_at": "2026-12-08T00:32:11+09:00"
       },
       "events": {
-        "in_event_window": false,
-        "active": [],
+        "in_event_window": true,
+        "active": [
+          {
+            "time_jst": "2026-12-08T12:30:00+09:00",
+            "currency": "AUD",
+            "impact": "High",
+            "title": "Cash Rate",
+            "types": [
+              "rba"
+            ],
+            "window_start_jst": "2026-12-08T00:30:00+09:00",
+            "window_end_jst": "2026-12-08T14:30:00+09:00"
+          },
+          {
+            "time_jst": "2026-12-08T12:30:00+09:00",
+            "currency": "AUD",
+            "impact": "High",
+            "title": "RBA Rate Statement",
+            "types": [
+              "rba"
+            ],
+            "window_start_jst": "2026-12-08T00:30:00+09:00",
+            "window_end_jst": "2026-12-08T14:30:00+09:00"
+          }
+        ],
         "next_48h": [
           {
             "time_jst": "2026-12-08T12:30:00+09:00",
@@ -203,6 +226,18 @@
             "window_start_jst": "2026-12-09T11:45:00+09:00",
             "window_end_jst": "2026-12-10T01:45:00+09:00",
             "gating": true
+          },
+          {
+            "time_jst": "2026-12-10T00:30:00+09:00",
+            "currency": "CAD",
+            "impact": "High",
+            "title": "BOC Press Conference",
+            "types": [
+              "boc"
+            ],
+            "window_start_jst": "2026-12-09T12:30:00+09:00",
+            "window_end_jst": "2026-12-10T02:30:00+09:00",
+            "gating": true
           }
         ]
       },
@@ -210,7 +245,9 @@
         "no_new_grid": true,
         "halt_all_new": false,
         "reasons": [
-          "regime:highvol"
+          "regime:highvol",
+          "event:Cash Rate",
+          "event:RBA Rate Statement"
         ]
       }
     },
@@ -226,28 +263,16 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 0.8358,
+        "price": 0.8359,
         "range_today": 0.00379,
         "range_vs_adr": 1.404,
         "spike_flag": false,
-        "updated_at": "2026-12-08T00:27:12+09:00"
+        "updated_at": "2026-12-08T00:32:11+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
         "next_48h": [
-          {
-            "time_jst": "2026-12-07T22:30:00+09:00",
-            "currency": "EUR",
-            "impact": "High",
-            "title": "ECB President-Designate Hernandez de Cos Speaks",
-            "types": [
-              "ecb"
-            ],
-            "window_start_jst": "2026-12-07T16:30:00+09:00",
-            "window_end_jst": "2026-12-07T23:30:00+09:00",
-            "gating": true
-          },
           {
             "time_jst": "2026-12-09T18:10:00+09:00",
             "currency": "EUR",
@@ -280,40 +305,16 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.08631,
+        "price": 1.08674,
         "range_today": 0.00607,
         "range_vs_adr": 0.934,
         "spike_flag": false,
-        "updated_at": "2026-12-08T00:27:12+09:00"
+        "updated_at": "2026-12-08T00:32:11+09:00"
       },
       "events": {
-        "in_event_window": true,
-        "active": [
-          {
-            "time_jst": "2026-12-07T22:30:00+09:00",
-            "currency": "EUR",
-            "impact": "High",
-            "title": "ECB President-Designate Hernandez de Cos Speaks",
-            "types": [
-              "ecb"
-            ],
-            "window_start_jst": "2026-12-07T10:30:00+09:00",
-            "window_end_jst": "2026-12-08T00:30:00+09:00"
-          }
-        ],
+        "in_event_window": false,
+        "active": [],
         "next_48h": [
-          {
-            "time_jst": "2026-12-07T22:30:00+09:00",
-            "currency": "EUR",
-            "impact": "High",
-            "title": "ECB President-Designate Hernandez de Cos Speaks",
-            "types": [
-              "ecb"
-            ],
-            "window_start_jst": "2026-12-07T10:30:00+09:00",
-            "window_end_jst": "2026-12-08T00:30:00+09:00",
-            "gating": true
-          },
           {
             "time_jst": "2026-12-09T18:10:00+09:00",
             "currency": "EUR",
@@ -329,11 +330,9 @@
         ]
       },
       "flags": {
-        "no_new_grid": true,
+        "no_new_grid": false,
         "halt_all_new": false,
-        "reasons": [
-          "event:ECB President-Designate Hernandez de Cos Speaks"
-        ]
+        "reasons": []
       }
     },
     "USDCAD": {
@@ -352,7 +351,7 @@
         "range_today": 0.00397,
         "range_vs_adr": 0.578,
         "spike_flag": false,
-        "updated_at": "2026-12-08T00:27:12+09:00"
+        "updated_at": "2026-12-08T00:32:11+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -381,6 +380,30 @@
             "window_start_jst": "2026-12-09T11:45:00+09:00",
             "window_end_jst": "2026-12-10T01:45:00+09:00",
             "gating": true
+          },
+          {
+            "time_jst": "2026-12-10T00:30:00+09:00",
+            "currency": "CAD",
+            "impact": "High",
+            "title": "BOC Press Conference",
+            "types": [
+              "boc"
+            ],
+            "window_start_jst": "2026-12-09T12:30:00+09:00",
+            "window_end_jst": "2026-12-10T02:30:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-10T00:30:00+09:00",
+            "currency": "USD",
+            "impact": "Low",
+            "title": "Crude Oil Inventories",
+            "types": [
+              "oil"
+            ],
+            "window_start_jst": "2026-12-09T12:30:00+09:00",
+            "window_end_jst": "2026-12-10T01:30:00+09:00",
+            "gating": true
           }
         ]
       },
@@ -404,11 +427,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 160.42,
+        "price": 160.37,
         "range_today": 0.748,
         "range_vs_adr": 0.9,
         "spike_flag": false,
-        "updated_at": "2026-12-08T00:27:12+09:00"
+        "updated_at": "2026-12-08T00:32:11+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -434,11 +457,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 3772.84,
+        "price": 3771.17,
         "range_today": 72.29,
         "range_vs_adr": 0.643,
         "spike_flag": false,
-        "updated_at": "2026-12-08T00:27:12+09:00"
+        "updated_at": "2026-12-08T00:32:11+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -465,15 +488,38 @@
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
-        "price": 1.22039,
-        "range_today": 0.01115,
-        "range_vs_adr": 1.382,
+        "price": 1.21982,
+        "range_today": 0.01117,
+        "range_vs_adr": 1.384,
         "spike_flag": false,
-        "updated_at": "2026-12-08T00:27:12+09:00"
+        "updated_at": "2026-12-08T00:32:11+09:00"
       },
       "events": {
-        "in_event_window": false,
-        "active": [],
+        "in_event_window": true,
+        "active": [
+          {
+            "time_jst": "2026-12-08T12:30:00+09:00",
+            "currency": "AUD",
+            "impact": "High",
+            "title": "Cash Rate",
+            "types": [
+              "rba"
+            ],
+            "window_start_jst": "2026-12-08T00:30:00+09:00",
+            "window_end_jst": "2026-12-08T14:30:00+09:00"
+          },
+          {
+            "time_jst": "2026-12-08T12:30:00+09:00",
+            "currency": "AUD",
+            "impact": "High",
+            "title": "RBA Rate Statement",
+            "types": [
+              "rba"
+            ],
+            "window_start_jst": "2026-12-08T00:30:00+09:00",
+            "window_end_jst": "2026-12-08T14:30:00+09:00"
+          }
+        ],
         "next_48h": [
           {
             "time_jst": "2026-12-08T12:30:00+09:00",
@@ -565,7 +611,9 @@
         "no_new_grid": true,
         "halt_all_new": true,
         "reasons": [
-          "regime:extreme"
+          "regime:extreme",
+          "event:Cash Rate",
+          "event:RBA Rate Statement"
         ]
       }
     },
@@ -581,15 +629,38 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 0.65926,
+        "price": 0.65912,
         "range_today": 0.00368,
         "range_vs_adr": 0.637,
         "spike_flag": false,
-        "updated_at": "2026-12-08T00:27:12+09:00"
+        "updated_at": "2026-12-08T00:32:11+09:00"
       },
       "events": {
-        "in_event_window": false,
-        "active": [],
+        "in_event_window": true,
+        "active": [
+          {
+            "time_jst": "2026-12-08T12:30:00+09:00",
+            "currency": "AUD",
+            "impact": "High",
+            "title": "Cash Rate",
+            "types": [
+              "rba"
+            ],
+            "window_start_jst": "2026-12-08T00:30:00+09:00",
+            "window_end_jst": "2026-12-08T14:30:00+09:00"
+          },
+          {
+            "time_jst": "2026-12-08T12:30:00+09:00",
+            "currency": "AUD",
+            "impact": "High",
+            "title": "RBA Rate Statement",
+            "types": [
+              "rba"
+            ],
+            "window_start_jst": "2026-12-08T00:30:00+09:00",
+            "window_end_jst": "2026-12-08T14:30:00+09:00"
+          }
+        ],
         "next_48h": [
           {
             "time_jst": "2026-12-08T12:30:00+09:00",
@@ -630,9 +701,12 @@
         ]
       },
       "flags": {
-        "no_new_grid": false,
+        "no_new_grid": true,
         "halt_all_new": false,
-        "reasons": []
+        "reasons": [
+          "event:Cash Rate",
+          "event:RBA Rate Statement"
+        ]
       }
     },
     "EURAUD": {
@@ -647,40 +721,39 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.64764,
+        "price": 1.64872,
         "range_today": 0.00858,
         "range_vs_adr": 0.708,
         "spike_flag": false,
-        "updated_at": "2026-12-08T00:27:12+09:00"
+        "updated_at": "2026-12-08T00:32:11+09:00"
       },
       "events": {
         "in_event_window": true,
         "active": [
           {
-            "time_jst": "2026-12-07T22:30:00+09:00",
-            "currency": "EUR",
+            "time_jst": "2026-12-08T12:30:00+09:00",
+            "currency": "AUD",
             "impact": "High",
-            "title": "ECB President-Designate Hernandez de Cos Speaks",
+            "title": "Cash Rate",
             "types": [
-              "ecb"
+              "rba"
             ],
-            "window_start_jst": "2026-12-07T10:30:00+09:00",
-            "window_end_jst": "2026-12-08T00:30:00+09:00"
+            "window_start_jst": "2026-12-08T00:30:00+09:00",
+            "window_end_jst": "2026-12-08T14:30:00+09:00"
+          },
+          {
+            "time_jst": "2026-12-08T12:30:00+09:00",
+            "currency": "AUD",
+            "impact": "High",
+            "title": "RBA Rate Statement",
+            "types": [
+              "rba"
+            ],
+            "window_start_jst": "2026-12-08T00:30:00+09:00",
+            "window_end_jst": "2026-12-08T14:30:00+09:00"
           }
         ],
         "next_48h": [
-          {
-            "time_jst": "2026-12-07T22:30:00+09:00",
-            "currency": "EUR",
-            "impact": "High",
-            "title": "ECB President-Designate Hernandez de Cos Speaks",
-            "types": [
-              "ecb"
-            ],
-            "window_start_jst": "2026-12-07T10:30:00+09:00",
-            "window_end_jst": "2026-12-08T00:30:00+09:00",
-            "gating": true
-          },
           {
             "time_jst": "2026-12-08T12:30:00+09:00",
             "currency": "AUD",
@@ -736,7 +809,8 @@
         "halt_all_new": false,
         "reasons": [
           "regime:highvol",
-          "event:ECB President-Designate Hernandez de Cos Speaks"
+          "event:Cash Rate",
+          "event:RBA Rate Statement"
         ]
       }
     },
@@ -752,40 +826,16 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 2.01073,
+        "price": 2.01138,
         "range_today": 0.01732,
         "range_vs_adr": 1.583,
         "spike_flag": true,
-        "updated_at": "2026-12-08T00:27:12+09:00"
+        "updated_at": "2026-12-08T00:32:11+09:00"
       },
       "events": {
-        "in_event_window": true,
-        "active": [
-          {
-            "time_jst": "2026-12-07T22:30:00+09:00",
-            "currency": "EUR",
-            "impact": "High",
-            "title": "ECB President-Designate Hernandez de Cos Speaks",
-            "types": [
-              "ecb"
-            ],
-            "window_start_jst": "2026-12-07T10:30:00+09:00",
-            "window_end_jst": "2026-12-08T00:30:00+09:00"
-          }
-        ],
+        "in_event_window": false,
+        "active": [],
         "next_48h": [
-          {
-            "time_jst": "2026-12-07T22:30:00+09:00",
-            "currency": "EUR",
-            "impact": "High",
-            "title": "ECB President-Designate Hernandez de Cos Speaks",
-            "types": [
-              "ecb"
-            ],
-            "window_start_jst": "2026-12-07T10:30:00+09:00",
-            "window_end_jst": "2026-12-08T00:30:00+09:00",
-            "gating": true
-          },
           {
             "time_jst": "2026-12-09T10:00:00+09:00",
             "currency": "NZD",
@@ -852,8 +902,7 @@
         "no_new_grid": true,
         "halt_all_new": true,
         "reasons": [
-          "spike:range_vs_adr",
-          "event:ECB President-Designate Hernandez de Cos Speaks"
+          "spike:range_vs_adr"
         ]
       }
     },
@@ -869,40 +918,16 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.54496,
+        "price": 1.54573,
         "range_today": 0.00801,
         "range_vs_adr": 1.014,
         "spike_flag": false,
-        "updated_at": "2026-12-08T00:27:12+09:00"
+        "updated_at": "2026-12-08T00:32:11+09:00"
       },
       "events": {
-        "in_event_window": true,
-        "active": [
-          {
-            "time_jst": "2026-12-07T22:30:00+09:00",
-            "currency": "EUR",
-            "impact": "High",
-            "title": "ECB President-Designate Hernandez de Cos Speaks",
-            "types": [
-              "ecb"
-            ],
-            "window_start_jst": "2026-12-07T10:30:00+09:00",
-            "window_end_jst": "2026-12-08T00:30:00+09:00"
-          }
-        ],
+        "in_event_window": false,
+        "active": [],
         "next_48h": [
-          {
-            "time_jst": "2026-12-07T22:30:00+09:00",
-            "currency": "EUR",
-            "impact": "High",
-            "title": "ECB President-Designate Hernandez de Cos Speaks",
-            "types": [
-              "ecb"
-            ],
-            "window_start_jst": "2026-12-07T10:30:00+09:00",
-            "window_end_jst": "2026-12-08T00:30:00+09:00",
-            "gating": true
-          },
           {
             "time_jst": "2026-12-09T18:10:00+09:00",
             "currency": "EUR",
@@ -938,6 +963,30 @@
             "window_start_jst": "2026-12-09T11:45:00+09:00",
             "window_end_jst": "2026-12-10T01:45:00+09:00",
             "gating": true
+          },
+          {
+            "time_jst": "2026-12-10T00:30:00+09:00",
+            "currency": "CAD",
+            "impact": "High",
+            "title": "BOC Press Conference",
+            "types": [
+              "boc"
+            ],
+            "window_start_jst": "2026-12-09T12:30:00+09:00",
+            "window_end_jst": "2026-12-10T02:30:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-10T00:30:00+09:00",
+            "currency": "USD",
+            "impact": "Low",
+            "title": "Crude Oil Inventories",
+            "types": [
+              "oil"
+            ],
+            "window_start_jst": "2026-12-09T12:30:00+09:00",
+            "window_end_jst": "2026-12-10T01:30:00+09:00",
+            "gating": true
           }
         ]
       },
@@ -945,8 +994,7 @@
         "no_new_grid": true,
         "halt_all_new": false,
         "reasons": [
-          "regime:highvol",
-          "event:ECB President-Designate Hernandez de Cos Speaks"
+          "regime:highvol"
         ]
       }
     }
