@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-07T07:20:28+09:00",
-    "generated_intraday": "2026-12-08T03:59:12+09:00",
-    "generated_calendar": "2026-12-08T03:59:12+09:00",
+    "generated_intraday": "2026-12-08T04:04:10+09:00",
+    "generated_calendar": "2026-12-08T04:04:10+09:00",
     "session_date": "2026-12-04",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -87,9 +87,9 @@
       "change_pct": -0.16
     },
     "vix": {
-      "value": 23.48,
-      "change": 1.81,
-      "change_pct": 8.35
+      "value": 23.61,
+      "change": 1.94,
+      "change_pct": 8.95
     }
   },
   "pairs": {
@@ -105,16 +105,53 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 208.441,
+        "price": 208.467,
         "range_today": 0.897,
         "range_vs_adr": 0.663,
         "spike_flag": false,
-        "updated_at": "2026-12-08T03:59:12+09:00"
+        "updated_at": "2026-12-08T04:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
-        "next_48h": []
+        "next_48h": [
+          {
+            "time_jst": "2026-12-10T04:00:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "Federal Funds Rate",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-09T04:00:00+09:00",
+            "window_end_jst": "2026-12-10T06:00:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-10T04:00:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "FOMC Economic Projections",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-09T04:00:00+09:00",
+            "window_end_jst": "2026-12-10T06:00:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-10T04:00:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "FOMC Statement",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-09T04:00:00+09:00",
+            "window_end_jst": "2026-12-10T06:00:00+09:00",
+            "gating": true
+          }
+        ]
       },
       "flags": {
         "no_new_grid": false,
@@ -134,11 +171,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 0.93921,
+        "price": 0.93902,
         "range_today": 0.00492,
         "range_vs_adr": 0.674,
         "spike_flag": false,
-        "updated_at": "2026-12-08T03:59:12+09:00"
+        "updated_at": "2026-12-08T04:04:10+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -275,11 +312,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 0.83662,
+        "price": 0.8364,
         "range_today": 0.00379,
         "range_vs_adr": 1.404,
         "spike_flag": false,
-        "updated_at": "2026-12-08T03:59:12+09:00"
+        "updated_at": "2026-12-08T04:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -317,11 +354,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.08768,
+        "price": 1.08733,
         "range_today": 0.00632,
         "range_vs_adr": 0.972,
         "spike_flag": false,
-        "updated_at": "2026-12-08T03:59:12+09:00"
+        "updated_at": "2026-12-08T04:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -337,6 +374,42 @@
             ],
             "window_start_jst": "2026-12-09T06:10:00+09:00",
             "window_end_jst": "2026-12-09T20:10:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-10T04:00:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "Federal Funds Rate",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-09T04:00:00+09:00",
+            "window_end_jst": "2026-12-10T06:00:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-10T04:00:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "FOMC Economic Projections",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-09T04:00:00+09:00",
+            "window_end_jst": "2026-12-10T06:00:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-10T04:00:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "FOMC Statement",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-09T04:00:00+09:00",
+            "window_end_jst": "2026-12-10T06:00:00+09:00",
             "gating": true
           }
         ]
@@ -359,11 +432,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.42517,
+        "price": 1.42504,
         "range_today": 0.00601,
         "range_vs_adr": 0.875,
         "spike_flag": false,
-        "updated_at": "2026-12-08T03:59:12+09:00"
+        "updated_at": "2026-12-08T04:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -416,6 +489,42 @@
             "window_start_jst": "2026-12-09T12:30:00+09:00",
             "window_end_jst": "2026-12-10T01:30:00+09:00",
             "gating": true
+          },
+          {
+            "time_jst": "2026-12-10T04:00:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "Federal Funds Rate",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-09T04:00:00+09:00",
+            "window_end_jst": "2026-12-10T06:00:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-10T04:00:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "FOMC Economic Projections",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-09T04:00:00+09:00",
+            "window_end_jst": "2026-12-10T06:00:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-10T04:00:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "FOMC Statement",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-09T04:00:00+09:00",
+            "window_end_jst": "2026-12-10T06:00:00+09:00",
+            "gating": true
           }
         ]
       },
@@ -439,16 +548,53 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 160.334,
+        "price": 160.355,
         "range_today": 0.748,
         "range_vs_adr": 0.9,
         "spike_flag": false,
-        "updated_at": "2026-12-08T03:59:12+09:00"
+        "updated_at": "2026-12-08T04:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
-        "next_48h": []
+        "next_48h": [
+          {
+            "time_jst": "2026-12-10T04:00:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "Federal Funds Rate",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-09T04:00:00+09:00",
+            "window_end_jst": "2026-12-10T06:00:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-10T04:00:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "FOMC Economic Projections",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-09T04:00:00+09:00",
+            "window_end_jst": "2026-12-10T06:00:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-10T04:00:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "FOMC Statement",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-09T04:00:00+09:00",
+            "window_end_jst": "2026-12-10T06:00:00+09:00",
+            "gating": true
+          }
+        ]
       },
       "flags": {
         "no_new_grid": false,
@@ -469,16 +615,53 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 3758.22,
+        "price": 3760.72,
         "range_today": 75.95,
         "range_vs_adr": 0.675,
         "spike_flag": false,
-        "updated_at": "2026-12-08T03:59:12+09:00"
+        "updated_at": "2026-12-08T04:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
-        "next_48h": []
+        "next_48h": [
+          {
+            "time_jst": "2026-12-10T04:00:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "Federal Funds Rate",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-09T04:00:00+09:00",
+            "window_end_jst": "2026-12-10T06:00:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-10T04:00:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "FOMC Economic Projections",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-09T04:00:00+09:00",
+            "window_end_jst": "2026-12-10T06:00:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-10T04:00:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "FOMC Statement",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-09T04:00:00+09:00",
+            "window_end_jst": "2026-12-10T06:00:00+09:00",
+            "gating": true
+          }
+        ]
       },
       "flags": {
         "no_new_grid": true,
@@ -500,11 +683,11 @@
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
-        "price": 1.22018,
+        "price": 1.22026,
         "range_today": 0.01124,
         "range_vs_adr": 1.393,
         "spike_flag": false,
-        "updated_at": "2026-12-08T03:59:12+09:00"
+        "updated_at": "2026-12-08T04:04:10+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -657,7 +840,7 @@
         "range_today": 0.00368,
         "range_vs_adr": 0.637,
         "spike_flag": false,
-        "updated_at": "2026-12-08T03:59:12+09:00"
+        "updated_at": "2026-12-08T04:04:10+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -732,6 +915,42 @@
             "window_start_jst": "2026-12-08T01:30:00+09:00",
             "window_end_jst": "2026-12-08T15:30:00+09:00",
             "gating": true
+          },
+          {
+            "time_jst": "2026-12-10T04:00:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "Federal Funds Rate",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-09T04:00:00+09:00",
+            "window_end_jst": "2026-12-10T06:00:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-10T04:00:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "FOMC Economic Projections",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-09T04:00:00+09:00",
+            "window_end_jst": "2026-12-10T06:00:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-10T04:00:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "FOMC Statement",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-09T04:00:00+09:00",
+            "window_end_jst": "2026-12-10T06:00:00+09:00",
+            "gating": true
           }
         ]
       },
@@ -757,11 +976,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.65046,
+        "price": 1.65007,
         "range_today": 0.00878,
         "range_vs_adr": 0.724,
         "spike_flag": false,
-        "updated_at": "2026-12-08T03:59:12+09:00"
+        "updated_at": "2026-12-08T04:04:10+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -874,11 +1093,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 2.01376,
+        "price": 2.01347,
         "range_today": 0.01732,
         "range_vs_adr": 1.583,
         "spike_flag": true,
-        "updated_at": "2026-12-08T03:59:12+09:00"
+        "updated_at": "2026-12-08T04:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -966,11 +1185,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.55005,
+        "price": 1.54951,
         "range_today": 0.01196,
         "range_vs_adr": 1.514,
         "spike_flag": true,
-        "updated_at": "2026-12-08T03:59:12+09:00"
+        "updated_at": "2026-12-08T04:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
