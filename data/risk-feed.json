@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-07T07:20:28+09:00",
-    "generated_intraday": "2026-12-07T18:07:10+09:00",
-    "generated_calendar": "2026-12-07T18:07:10+09:00",
+    "generated_intraday": "2026-12-07T18:22:10+09:00",
+    "generated_calendar": "2026-12-07T18:22:10+09:00",
     "session_date": "2026-12-04",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -77,9 +77,9 @@
   },
   "market": {
     "dxy": {
-      "value": 104.73,
-      "change": -0.17,
-      "change_pct": -0.16
+      "value": 104.67,
+      "change": -0.23,
+      "change_pct": -0.22
     },
     "us10y": {
       "value": 5.022,
@@ -87,9 +87,9 @@
       "change_pct": -1.06
     },
     "vix": {
-      "value": 21.95,
-      "change": 0.28,
-      "change_pct": 1.29
+      "value": 21.9,
+      "change": 0.23,
+      "change_pct": 1.06
     }
   },
   "pairs": {
@@ -105,11 +105,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 208.922,
+        "price": 208.808,
         "range_today": 0.484,
         "range_vs_adr": 0.358,
         "spike_flag": false,
-        "updated_at": "2026-12-07T18:07:10+09:00"
+        "updated_at": "2026-12-07T18:22:10+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -161,11 +161,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 0.93775,
-        "range_today": 0.00376,
-        "range_vs_adr": 0.515,
+        "price": 0.93806,
+        "range_today": 0.00377,
+        "range_vs_adr": 0.516,
         "spike_flag": false,
-        "updated_at": "2026-12-07T18:07:10+09:00"
+        "updated_at": "2026-12-07T18:22:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -229,11 +229,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 0.83417,
-        "range_today": 0.00106,
-        "range_vs_adr": 0.393,
+        "price": 0.83451,
+        "range_today": 0.0014,
+        "range_vs_adr": 0.519,
         "spike_flag": false,
-        "updated_at": "2026-12-07T18:07:10+09:00"
+        "updated_at": "2026-12-07T18:22:10+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -285,6 +285,18 @@
             "window_start_jst": "2026-12-07T16:30:00+09:00",
             "window_end_jst": "2026-12-07T23:30:00+09:00",
             "gating": true
+          },
+          {
+            "time_jst": "2026-12-09T18:10:00+09:00",
+            "currency": "EUR",
+            "impact": "Medium",
+            "title": "ECB President Lagarde Speaks",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-12-09T12:10:00+09:00",
+            "window_end_jst": "2026-12-09T19:10:00+09:00",
+            "gating": true
           }
         ]
       },
@@ -309,11 +321,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.08579,
-        "range_today": 0.00418,
-        "range_vs_adr": 0.643,
+        "price": 1.08565,
+        "range_today": 0.00442,
+        "range_vs_adr": 0.68,
         "spike_flag": false,
-        "updated_at": "2026-12-07T18:07:10+09:00"
+        "updated_at": "2026-12-07T18:22:10+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -342,6 +354,18 @@
             "window_start_jst": "2026-12-07T10:30:00+09:00",
             "window_end_jst": "2026-12-08T00:30:00+09:00",
             "gating": true
+          },
+          {
+            "time_jst": "2026-12-09T18:10:00+09:00",
+            "currency": "EUR",
+            "impact": "Medium",
+            "title": "ECB President Lagarde Speaks",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-12-09T06:10:00+09:00",
+            "window_end_jst": "2026-12-09T20:10:00+09:00",
+            "gating": true
           }
         ]
       },
@@ -365,11 +389,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.42015,
+        "price": 1.42057,
         "range_today": 0.00397,
         "range_vs_adr": 0.578,
         "spike_flag": false,
-        "updated_at": "2026-12-07T18:07:10+09:00"
+        "updated_at": "2026-12-07T18:22:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -396,11 +420,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 160.504,
+        "price": 160.507,
         "range_today": 0.548,
         "range_vs_adr": 0.659,
         "spike_flag": false,
-        "updated_at": "2026-12-07T18:07:10+09:00"
+        "updated_at": "2026-12-07T18:22:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -426,11 +450,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 3791.92,
+        "price": 3790.96,
         "range_today": 70.46,
         "range_vs_adr": 0.626,
         "spike_flag": false,
-        "updated_at": "2026-12-07T18:07:10+09:00"
+        "updated_at": "2026-12-07T18:22:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -457,11 +481,11 @@
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
-        "price": 1.22252,
+        "price": 1.22291,
         "range_today": 0.01115,
         "range_vs_adr": 1.382,
         "spike_flag": false,
-        "updated_at": "2026-12-07T18:07:10+09:00"
+        "updated_at": "2026-12-07T18:22:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -577,7 +601,7 @@
         "range_today": 0.00368,
         "range_vs_adr": 0.637,
         "spike_flag": false,
-        "updated_at": "2026-12-07T18:07:10+09:00"
+        "updated_at": "2026-12-07T18:22:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -639,11 +663,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.64428,
+        "price": 1.6441,
         "range_today": 0.00628,
         "range_vs_adr": 0.518,
         "spike_flag": false,
-        "updated_at": "2026-12-07T18:07:10+09:00"
+        "updated_at": "2026-12-07T18:22:10+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -708,6 +732,18 @@
             "window_start_jst": "2026-12-08T01:30:00+09:00",
             "window_end_jst": "2026-12-08T15:30:00+09:00",
             "gating": true
+          },
+          {
+            "time_jst": "2026-12-09T18:10:00+09:00",
+            "currency": "EUR",
+            "impact": "Medium",
+            "title": "ECB President Lagarde Speaks",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-12-09T06:10:00+09:00",
+            "window_end_jst": "2026-12-09T20:10:00+09:00",
+            "gating": true
           }
         ]
       },
@@ -732,11 +768,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 2.01021,
+        "price": 2.01056,
         "range_today": 0.01732,
         "range_vs_adr": 1.583,
         "spike_flag": true,
-        "updated_at": "2026-12-07T18:07:10+09:00"
+        "updated_at": "2026-12-07T18:22:10+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -813,6 +849,18 @@
             "window_start_jst": "2026-12-08T23:00:00+09:00",
             "window_end_jst": "2026-12-09T13:00:00+09:00",
             "gating": true
+          },
+          {
+            "time_jst": "2026-12-09T18:10:00+09:00",
+            "currency": "EUR",
+            "impact": "Medium",
+            "title": "ECB President Lagarde Speaks",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-12-09T06:10:00+09:00",
+            "window_end_jst": "2026-12-09T20:10:00+09:00",
+            "gating": true
           }
         ]
       },
@@ -837,11 +885,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.54197,
-        "range_today": 0.00398,
-        "range_vs_adr": 0.504,
+        "price": 1.5422,
+        "range_today": 0.0042,
+        "range_vs_adr": 0.532,
         "spike_flag": false,
-        "updated_at": "2026-12-07T18:07:10+09:00"
+        "updated_at": "2026-12-07T18:22:10+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -869,6 +917,18 @@
             ],
             "window_start_jst": "2026-12-07T10:30:00+09:00",
             "window_end_jst": "2026-12-08T00:30:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-09T18:10:00+09:00",
+            "currency": "EUR",
+            "impact": "Medium",
+            "title": "ECB President Lagarde Speaks",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-12-09T06:10:00+09:00",
+            "window_end_jst": "2026-12-09T20:10:00+09:00",
             "gating": true
           }
         ]
