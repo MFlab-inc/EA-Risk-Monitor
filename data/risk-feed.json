@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-07T07:20:28+09:00",
-    "generated_intraday": "2026-12-07T10:27:10+09:00",
-    "generated_calendar": "2026-12-07T10:27:10+09:00",
+    "generated_intraday": "2026-12-07T10:32:10+09:00",
+    "generated_calendar": "2026-12-07T10:32:10+09:00",
     "session_date": "2026-12-04",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -78,8 +78,8 @@
   "market": {
     "dxy": {
       "value": 104.92,
-      "change": 0.02,
-      "change_pct": 0.02
+      "change": 0.01,
+      "change_pct": 0.01
     },
     "us10y": {
       "value": 5.022,
@@ -105,11 +105,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 208.795,
+        "price": 208.844,
         "range_today": 0.35,
         "range_vs_adr": 0.259,
         "spike_flag": false,
-        "updated_at": "2026-12-07T10:27:10+09:00"
+        "updated_at": "2026-12-07T10:32:10+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -161,11 +161,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 0.93516,
+        "price": 0.93547,
         "range_today": 0.00326,
         "range_vs_adr": 0.447,
         "spike_flag": false,
-        "updated_at": "2026-12-07T10:27:10+09:00"
+        "updated_at": "2026-12-07T10:32:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -229,11 +229,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 0.83386,
+        "price": 0.83376,
         "range_today": 0.00088,
         "range_vs_adr": 0.326,
         "spike_flag": false,
-        "updated_at": "2026-12-07T10:27:10+09:00"
+        "updated_at": "2026-12-07T10:32:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -283,15 +283,27 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.083,
+        "price": 1.08289,
         "range_today": 0.00165,
         "range_vs_adr": 0.254,
         "spike_flag": false,
-        "updated_at": "2026-12-07T10:27:10+09:00"
+        "updated_at": "2026-12-07T10:32:10+09:00"
       },
       "events": {
-        "in_event_window": false,
-        "active": [],
+        "in_event_window": true,
+        "active": [
+          {
+            "time_jst": "2026-12-07T22:30:00+09:00",
+            "currency": "EUR",
+            "impact": "High",
+            "title": "ECB President-Designate Hernandez de Cos Speaks",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-12-07T10:30:00+09:00",
+            "window_end_jst": "2026-12-08T00:30:00+09:00"
+          }
+        ],
         "next_48h": [
           {
             "time_jst": "2026-12-07T22:30:00+09:00",
@@ -308,9 +320,11 @@
         ]
       },
       "flags": {
-        "no_new_grid": false,
+        "no_new_grid": true,
         "halt_all_new": false,
-        "reasons": []
+        "reasons": [
+          "event:ECB President-Designate Hernandez de Cos Speaks"
+        ]
       }
     },
     "USDCAD": {
@@ -325,11 +339,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.4225,
+        "price": 1.42255,
         "range_today": 0.00216,
         "range_vs_adr": 0.314,
         "spike_flag": false,
-        "updated_at": "2026-12-07T10:27:10+09:00"
+        "updated_at": "2026-12-07T10:32:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -356,11 +370,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 160.758,
+        "price": 160.797,
         "range_today": 0.164,
         "range_vs_adr": 0.197,
         "spike_flag": false,
-        "updated_at": "2026-12-07T10:27:10+09:00"
+        "updated_at": "2026-12-07T10:32:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -386,11 +400,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 3772.31,
+        "price": 3780,
         "range_today": 67.21,
         "range_vs_adr": 0.597,
         "spike_flag": false,
-        "updated_at": "2026-12-07T10:27:10+09:00"
+        "updated_at": "2026-12-07T10:32:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -417,11 +431,11 @@
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
-        "price": 1.22223,
+        "price": 1.22307,
         "range_today": 0.01115,
         "range_vs_adr": 1.382,
         "spike_flag": false,
-        "updated_at": "2026-12-07T10:27:10+09:00"
+        "updated_at": "2026-12-07T10:32:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -521,11 +535,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 0.65743,
+        "price": 0.65761,
         "range_today": 0.00218,
         "range_vs_adr": 0.377,
         "spike_flag": false,
-        "updated_at": "2026-12-07T10:27:10+09:00"
+        "updated_at": "2026-12-07T10:32:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -587,15 +601,27 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.64733,
+        "price": 1.64671,
         "range_today": 0.00628,
         "range_vs_adr": 0.518,
         "spike_flag": false,
-        "updated_at": "2026-12-07T10:27:10+09:00"
+        "updated_at": "2026-12-07T10:32:10+09:00"
       },
       "events": {
-        "in_event_window": false,
-        "active": [],
+        "in_event_window": true,
+        "active": [
+          {
+            "time_jst": "2026-12-07T22:30:00+09:00",
+            "currency": "EUR",
+            "impact": "High",
+            "title": "ECB President-Designate Hernandez de Cos Speaks",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-12-07T10:30:00+09:00",
+            "window_end_jst": "2026-12-08T00:30:00+09:00"
+          }
+        ],
         "next_48h": [
           {
             "time_jst": "2026-12-07T22:30:00+09:00",
@@ -651,7 +677,8 @@
         "no_new_grid": true,
         "halt_all_new": false,
         "reasons": [
-          "regime:highvol"
+          "regime:highvol",
+          "event:ECB President-Designate Hernandez de Cos Speaks"
         ]
       }
     },
@@ -667,15 +694,27 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 2.01369,
+        "price": 2.01395,
         "range_today": 0.01732,
         "range_vs_adr": 1.583,
         "spike_flag": true,
-        "updated_at": "2026-12-07T10:27:10+09:00"
+        "updated_at": "2026-12-07T10:32:10+09:00"
       },
       "events": {
-        "in_event_window": false,
-        "active": [],
+        "in_event_window": true,
+        "active": [
+          {
+            "time_jst": "2026-12-07T22:30:00+09:00",
+            "currency": "EUR",
+            "impact": "High",
+            "title": "ECB President-Designate Hernandez de Cos Speaks",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-12-07T10:30:00+09:00",
+            "window_end_jst": "2026-12-08T00:30:00+09:00"
+          }
+        ],
         "next_48h": [
           {
             "time_jst": "2026-12-07T22:30:00+09:00",
@@ -731,7 +770,8 @@
         "no_new_grid": true,
         "halt_all_new": true,
         "reasons": [
-          "spike:range_vs_adr"
+          "spike:range_vs_adr",
+          "event:ECB President-Designate Hernandez de Cos Speaks"
         ]
       }
     },
@@ -747,15 +787,27 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.54059,
+        "price": 1.54043,
         "range_today": 0.00288,
         "range_vs_adr": 0.365,
         "spike_flag": false,
-        "updated_at": "2026-12-07T10:27:10+09:00"
+        "updated_at": "2026-12-07T10:32:10+09:00"
       },
       "events": {
-        "in_event_window": false,
-        "active": [],
+        "in_event_window": true,
+        "active": [
+          {
+            "time_jst": "2026-12-07T22:30:00+09:00",
+            "currency": "EUR",
+            "impact": "High",
+            "title": "ECB President-Designate Hernandez de Cos Speaks",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-12-07T10:30:00+09:00",
+            "window_end_jst": "2026-12-08T00:30:00+09:00"
+          }
+        ],
         "next_48h": [
           {
             "time_jst": "2026-12-07T22:30:00+09:00",
@@ -775,7 +827,8 @@
         "no_new_grid": true,
         "halt_all_new": false,
         "reasons": [
-          "regime:highvol"
+          "regime:highvol",
+          "event:ECB President-Designate Hernandez de Cos Speaks"
         ]
       }
     }
