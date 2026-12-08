@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-08T16:43:11+09:00",
-    "generated_intraday": "2026-12-08T21:59:11+09:00",
-    "generated_calendar": "2026-12-08T21:59:11+09:00",
+    "generated_intraday": "2026-12-08T22:04:10+09:00",
+    "generated_calendar": "2026-12-08T22:04:10+09:00",
     "session_date": "2026-12-07",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -77,9 +77,9 @@
   },
   "market": {
     "dxy": {
-      "value": 104.89,
-      "change": 0.25,
-      "change_pct": 0.24
+      "value": 104.88,
+      "change": 0.24,
+      "change_pct": 0.23
     },
     "us10y": {
       "value": 5.004,
@@ -87,9 +87,9 @@
       "change_pct": -0.36
     },
     "vix": {
-      "value": 22.21,
-      "change": -1.05,
-      "change_pct": -4.51
+      "value": 22.17,
+      "change": -1.09,
+      "change_pct": -4.69
     }
   },
   "pairs": {
@@ -105,11 +105,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 208.702,
+        "price": 208.671,
         "range_today": 0.782,
         "range_vs_adr": 0.58,
         "spike_flag": false,
-        "updated_at": "2026-12-08T21:59:11+09:00"
+        "updated_at": "2026-12-08T22:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -183,11 +183,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 0.93792,
+        "price": 0.93815,
         "range_today": 0.0044,
         "range_vs_adr": 0.621,
         "spike_flag": false,
-        "updated_at": "2026-12-08T21:59:11+09:00"
+        "updated_at": "2026-12-08T22:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -251,11 +251,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 0.83484,
+        "price": 0.83501,
         "range_today": 0.00366,
         "range_vs_adr": 1.307,
         "spike_flag": false,
-        "updated_at": "2026-12-08T21:59:11+09:00"
+        "updated_at": "2026-12-08T22:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -297,7 +297,7 @@
         "range_today": 0.0055,
         "range_vs_adr": 0.866,
         "spike_flag": false,
-        "updated_at": "2026-12-08T21:59:11+09:00"
+        "updated_at": "2026-12-08T22:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -383,11 +383,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.42662,
+        "price": 1.42682,
         "range_today": 0.00356,
         "range_vs_adr": 0.519,
         "spike_flag": false,
-        "updated_at": "2026-12-08T21:59:11+09:00"
+        "updated_at": "2026-12-08T22:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -515,7 +515,7 @@
         "range_today": 0.563,
         "range_vs_adr": 0.681,
         "spike_flag": false,
-        "updated_at": "2026-12-08T21:59:11+09:00"
+        "updated_at": "2026-12-08T22:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -590,11 +590,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 3773.58,
+        "price": 3774.22,
         "range_today": 34.26,
         "range_vs_adr": 0.306,
         "spike_flag": false,
-        "updated_at": "2026-12-08T21:59:11+09:00"
+        "updated_at": "2026-12-08T22:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -668,15 +668,49 @@
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
-        "price": 1.21793,
+        "price": 1.21768,
         "range_today": 0.00772,
         "range_vs_adr": 0.96,
         "spike_flag": false,
-        "updated_at": "2026-12-08T21:59:11+09:00"
+        "updated_at": "2026-12-08T22:04:10+09:00"
       },
       "events": {
-        "in_event_window": false,
-        "active": [],
+        "in_event_window": true,
+        "active": [
+          {
+            "time_jst": "2026-12-09T10:00:00+09:00",
+            "currency": "NZD",
+            "impact": "High",
+            "title": "Official Cash Rate",
+            "types": [
+              "rbnz"
+            ],
+            "window_start_jst": "2026-12-08T22:00:00+09:00",
+            "window_end_jst": "2026-12-09T12:00:00+09:00"
+          },
+          {
+            "time_jst": "2026-12-09T10:00:00+09:00",
+            "currency": "NZD",
+            "impact": "High",
+            "title": "RBNZ Monetary Policy Statement",
+            "types": [
+              "rbnz"
+            ],
+            "window_start_jst": "2026-12-08T22:00:00+09:00",
+            "window_end_jst": "2026-12-09T12:00:00+09:00"
+          },
+          {
+            "time_jst": "2026-12-09T10:00:00+09:00",
+            "currency": "NZD",
+            "impact": "High",
+            "title": "RBNZ Rate Statement",
+            "types": [
+              "rbnz"
+            ],
+            "window_start_jst": "2026-12-08T22:00:00+09:00",
+            "window_end_jst": "2026-12-09T12:00:00+09:00"
+          }
+        ],
         "next_48h": [
           {
             "time_jst": "2026-12-09T10:00:00+09:00",
@@ -732,7 +766,10 @@
         "no_new_grid": true,
         "halt_all_new": true,
         "reasons": [
-          "regime:extreme"
+          "regime:extreme",
+          "event:Official Cash Rate",
+          "event:RBNZ Monetary Policy Statement",
+          "event:RBNZ Rate Statement"
         ]
       }
     },
@@ -748,11 +785,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 0.65745,
+        "price": 0.65749,
         "range_today": 0.00379,
         "range_vs_adr": 0.674,
         "spike_flag": false,
-        "updated_at": "2026-12-08T21:59:11+09:00"
+        "updated_at": "2026-12-08T22:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -826,11 +863,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.64948,
+        "price": 1.64953,
         "range_today": 0.01011,
         "range_vs_adr": 0.838,
         "spike_flag": false,
-        "updated_at": "2026-12-08T21:59:11+09:00"
+        "updated_at": "2026-12-08T22:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -870,15 +907,49 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 2.00884,
+        "price": 2.00848,
         "range_today": 0.00923,
         "range_vs_adr": 0.848,
         "spike_flag": false,
-        "updated_at": "2026-12-08T21:59:11+09:00"
+        "updated_at": "2026-12-08T22:04:10+09:00"
       },
       "events": {
-        "in_event_window": false,
-        "active": [],
+        "in_event_window": true,
+        "active": [
+          {
+            "time_jst": "2026-12-09T10:00:00+09:00",
+            "currency": "NZD",
+            "impact": "High",
+            "title": "Official Cash Rate",
+            "types": [
+              "rbnz"
+            ],
+            "window_start_jst": "2026-12-08T22:00:00+09:00",
+            "window_end_jst": "2026-12-09T12:00:00+09:00"
+          },
+          {
+            "time_jst": "2026-12-09T10:00:00+09:00",
+            "currency": "NZD",
+            "impact": "High",
+            "title": "RBNZ Monetary Policy Statement",
+            "types": [
+              "rbnz"
+            ],
+            "window_start_jst": "2026-12-08T22:00:00+09:00",
+            "window_end_jst": "2026-12-09T12:00:00+09:00"
+          },
+          {
+            "time_jst": "2026-12-09T10:00:00+09:00",
+            "currency": "NZD",
+            "impact": "High",
+            "title": "RBNZ Rate Statement",
+            "types": [
+              "rbnz"
+            ],
+            "window_start_jst": "2026-12-08T22:00:00+09:00",
+            "window_end_jst": "2026-12-09T12:00:00+09:00"
+          }
+        ],
         "next_48h": [
           {
             "time_jst": "2026-12-09T10:00:00+09:00",
@@ -943,9 +1014,13 @@
         ]
       },
       "flags": {
-        "no_new_grid": false,
+        "no_new_grid": true,
         "halt_all_new": false,
-        "reasons": []
+        "reasons": [
+          "event:Official Cash Rate",
+          "event:RBNZ Monetary Policy Statement",
+          "event:RBNZ Rate Statement"
+        ]
       }
     },
     "EURCAD": {
@@ -960,11 +1035,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.54712,
+        "price": 1.54742,
         "range_today": 0.0055,
         "range_vs_adr": 0.705,
         "spike_flag": false,
-        "updated_at": "2026-12-08T21:59:11+09:00"
+        "updated_at": "2026-12-08T22:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
