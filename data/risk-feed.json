@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-08T07:20:27+09:00",
-    "generated_intraday": "2026-12-08T14:27:12+09:00",
-    "generated_calendar": "2026-12-08T14:27:12+09:00",
+    "generated_intraday": "2026-12-08T14:32:09+09:00",
+    "generated_calendar": "2026-12-08T14:32:09+09:00",
     "session_date": "2026-12-07",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -77,7 +77,7 @@
   },
   "market": {
     "dxy": {
-      "value": 104.76,
+      "value": 104.77,
       "change": 0.13,
       "change_pct": 0.12
     },
@@ -105,11 +105,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 208.413,
+        "price": 208.449,
         "range_today": 0.416,
         "range_vs_adr": 0.308,
         "spike_flag": false,
-        "updated_at": "2026-12-08T14:27:12+09:00"
+        "updated_at": "2026-12-08T14:32:09+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -183,37 +183,15 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 0.93642,
+        "price": 0.93644,
         "range_today": 0.0044,
         "range_vs_adr": 0.621,
         "spike_flag": false,
-        "updated_at": "2026-12-08T14:27:12+09:00"
+        "updated_at": "2026-12-08T14:32:09+09:00"
       },
       "events": {
         "in_event_window": true,
         "active": [
-          {
-            "time_jst": "2026-12-08T12:30:00+09:00",
-            "currency": "AUD",
-            "impact": "High",
-            "title": "Cash Rate",
-            "types": [
-              "rba"
-            ],
-            "window_start_jst": "2026-12-08T00:30:00+09:00",
-            "window_end_jst": "2026-12-08T14:30:00+09:00"
-          },
-          {
-            "time_jst": "2026-12-08T12:30:00+09:00",
-            "currency": "AUD",
-            "impact": "High",
-            "title": "RBA Rate Statement",
-            "types": [
-              "rba"
-            ],
-            "window_start_jst": "2026-12-08T00:30:00+09:00",
-            "window_end_jst": "2026-12-08T14:30:00+09:00"
-          },
           {
             "time_jst": "2026-12-08T13:30:00+09:00",
             "currency": "AUD",
@@ -227,30 +205,6 @@
           }
         ],
         "next_48h": [
-          {
-            "time_jst": "2026-12-08T12:30:00+09:00",
-            "currency": "AUD",
-            "impact": "High",
-            "title": "Cash Rate",
-            "types": [
-              "rba"
-            ],
-            "window_start_jst": "2026-12-08T00:30:00+09:00",
-            "window_end_jst": "2026-12-08T14:30:00+09:00",
-            "gating": true
-          },
-          {
-            "time_jst": "2026-12-08T12:30:00+09:00",
-            "currency": "AUD",
-            "impact": "High",
-            "title": "RBA Rate Statement",
-            "types": [
-              "rba"
-            ],
-            "window_start_jst": "2026-12-08T00:30:00+09:00",
-            "window_end_jst": "2026-12-08T14:30:00+09:00",
-            "gating": true
-          },
           {
             "time_jst": "2026-12-08T13:30:00+09:00",
             "currency": "AUD",
@@ -306,8 +260,6 @@
         "halt_all_new": false,
         "reasons": [
           "regime:highvol",
-          "event:Cash Rate",
-          "event:RBA Rate Statement",
           "event:RBA Press Conference"
         ]
       }
@@ -324,11 +276,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 0.83671,
+        "price": 0.83667,
         "range_today": 0.00211,
         "range_vs_adr": 0.754,
         "spike_flag": false,
-        "updated_at": "2026-12-08T14:27:12+09:00"
+        "updated_at": "2026-12-08T14:32:09+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -366,11 +318,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.08618,
+        "price": 1.08636,
         "range_today": 0.00317,
         "range_vs_adr": 0.499,
         "spike_flag": false,
-        "updated_at": "2026-12-08T14:27:12+09:00"
+        "updated_at": "2026-12-08T14:32:09+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -456,11 +408,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.42685,
+        "price": 1.42669,
         "range_today": 0.0026,
         "range_vs_adr": 0.379,
         "spike_flag": false,
-        "updated_at": "2026-12-08T14:27:12+09:00"
+        "updated_at": "2026-12-08T14:32:09+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -584,11 +536,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 160.544,
+        "price": 160.54,
         "range_today": 0.407,
         "range_vs_adr": 0.493,
         "spike_flag": false,
-        "updated_at": "2026-12-08T14:27:12+09:00"
+        "updated_at": "2026-12-08T14:32:09+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -663,11 +615,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 3770.97,
+        "price": 3774.58,
         "range_today": 34.26,
         "range_vs_adr": 0.306,
         "spike_flag": false,
-        "updated_at": "2026-12-08T14:27:12+09:00"
+        "updated_at": "2026-12-08T14:32:09+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -741,37 +693,15 @@
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
-        "price": 1.21554,
+        "price": 1.21536,
         "range_today": 0.00772,
         "range_vs_adr": 0.96,
         "spike_flag": false,
-        "updated_at": "2026-12-08T14:27:12+09:00"
+        "updated_at": "2026-12-08T14:32:09+09:00"
       },
       "events": {
         "in_event_window": true,
         "active": [
-          {
-            "time_jst": "2026-12-08T12:30:00+09:00",
-            "currency": "AUD",
-            "impact": "High",
-            "title": "Cash Rate",
-            "types": [
-              "rba"
-            ],
-            "window_start_jst": "2026-12-08T00:30:00+09:00",
-            "window_end_jst": "2026-12-08T14:30:00+09:00"
-          },
-          {
-            "time_jst": "2026-12-08T12:30:00+09:00",
-            "currency": "AUD",
-            "impact": "High",
-            "title": "RBA Rate Statement",
-            "types": [
-              "rba"
-            ],
-            "window_start_jst": "2026-12-08T00:30:00+09:00",
-            "window_end_jst": "2026-12-08T14:30:00+09:00"
-          },
           {
             "time_jst": "2026-12-08T13:30:00+09:00",
             "currency": "AUD",
@@ -785,30 +715,6 @@
           }
         ],
         "next_48h": [
-          {
-            "time_jst": "2026-12-08T12:30:00+09:00",
-            "currency": "AUD",
-            "impact": "High",
-            "title": "Cash Rate",
-            "types": [
-              "rba"
-            ],
-            "window_start_jst": "2026-12-08T00:30:00+09:00",
-            "window_end_jst": "2026-12-08T14:30:00+09:00",
-            "gating": true
-          },
-          {
-            "time_jst": "2026-12-08T12:30:00+09:00",
-            "currency": "AUD",
-            "impact": "High",
-            "title": "RBA Rate Statement",
-            "types": [
-              "rba"
-            ],
-            "window_start_jst": "2026-12-08T00:30:00+09:00",
-            "window_end_jst": "2026-12-08T14:30:00+09:00",
-            "gating": true
-          },
           {
             "time_jst": "2026-12-08T13:30:00+09:00",
             "currency": "AUD",
@@ -876,8 +782,6 @@
         "halt_all_new": true,
         "reasons": [
           "regime:extreme",
-          "event:Cash Rate",
-          "event:RBA Rate Statement",
           "event:RBA Press Conference"
         ]
       }
@@ -894,37 +798,15 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 0.65629,
+        "price": 0.65635,
         "range_today": 0.00379,
         "range_vs_adr": 0.674,
         "spike_flag": false,
-        "updated_at": "2026-12-08T14:27:12+09:00"
+        "updated_at": "2026-12-08T14:32:09+09:00"
       },
       "events": {
         "in_event_window": true,
         "active": [
-          {
-            "time_jst": "2026-12-08T12:30:00+09:00",
-            "currency": "AUD",
-            "impact": "High",
-            "title": "Cash Rate",
-            "types": [
-              "rba"
-            ],
-            "window_start_jst": "2026-12-08T00:30:00+09:00",
-            "window_end_jst": "2026-12-08T14:30:00+09:00"
-          },
-          {
-            "time_jst": "2026-12-08T12:30:00+09:00",
-            "currency": "AUD",
-            "impact": "High",
-            "title": "RBA Rate Statement",
-            "types": [
-              "rba"
-            ],
-            "window_start_jst": "2026-12-08T00:30:00+09:00",
-            "window_end_jst": "2026-12-08T14:30:00+09:00"
-          },
           {
             "time_jst": "2026-12-08T13:30:00+09:00",
             "currency": "AUD",
@@ -938,30 +820,6 @@
           }
         ],
         "next_48h": [
-          {
-            "time_jst": "2026-12-08T12:30:00+09:00",
-            "currency": "AUD",
-            "impact": "High",
-            "title": "Cash Rate",
-            "types": [
-              "rba"
-            ],
-            "window_start_jst": "2026-12-08T00:30:00+09:00",
-            "window_end_jst": "2026-12-08T14:30:00+09:00",
-            "gating": true
-          },
-          {
-            "time_jst": "2026-12-08T12:30:00+09:00",
-            "currency": "AUD",
-            "impact": "High",
-            "title": "RBA Rate Statement",
-            "types": [
-              "rba"
-            ],
-            "window_start_jst": "2026-12-08T00:30:00+09:00",
-            "window_end_jst": "2026-12-08T14:30:00+09:00",
-            "gating": true
-          },
           {
             "time_jst": "2026-12-08T13:30:00+09:00",
             "currency": "AUD",
@@ -1028,8 +886,6 @@
         "no_new_grid": true,
         "halt_all_new": false,
         "reasons": [
-          "event:Cash Rate",
-          "event:RBA Rate Statement",
           "event:RBA Press Conference"
         ]
       }
@@ -1046,37 +902,15 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.65505,
+        "price": 1.65497,
         "range_today": 0.00886,
         "range_vs_adr": 0.734,
         "spike_flag": false,
-        "updated_at": "2026-12-08T14:27:12+09:00"
+        "updated_at": "2026-12-08T14:32:09+09:00"
       },
       "events": {
         "in_event_window": true,
         "active": [
-          {
-            "time_jst": "2026-12-08T12:30:00+09:00",
-            "currency": "AUD",
-            "impact": "High",
-            "title": "Cash Rate",
-            "types": [
-              "rba"
-            ],
-            "window_start_jst": "2026-12-08T00:30:00+09:00",
-            "window_end_jst": "2026-12-08T14:30:00+09:00"
-          },
-          {
-            "time_jst": "2026-12-08T12:30:00+09:00",
-            "currency": "AUD",
-            "impact": "High",
-            "title": "RBA Rate Statement",
-            "types": [
-              "rba"
-            ],
-            "window_start_jst": "2026-12-08T00:30:00+09:00",
-            "window_end_jst": "2026-12-08T14:30:00+09:00"
-          },
           {
             "time_jst": "2026-12-08T13:30:00+09:00",
             "currency": "AUD",
@@ -1090,30 +924,6 @@
           }
         ],
         "next_48h": [
-          {
-            "time_jst": "2026-12-08T12:30:00+09:00",
-            "currency": "AUD",
-            "impact": "High",
-            "title": "Cash Rate",
-            "types": [
-              "rba"
-            ],
-            "window_start_jst": "2026-12-08T00:30:00+09:00",
-            "window_end_jst": "2026-12-08T14:30:00+09:00",
-            "gating": true
-          },
-          {
-            "time_jst": "2026-12-08T12:30:00+09:00",
-            "currency": "AUD",
-            "impact": "High",
-            "title": "RBA Rate Statement",
-            "types": [
-              "rba"
-            ],
-            "window_start_jst": "2026-12-08T00:30:00+09:00",
-            "window_end_jst": "2026-12-08T14:30:00+09:00",
-            "gating": true
-          },
           {
             "time_jst": "2026-12-08T13:30:00+09:00",
             "currency": "AUD",
@@ -1145,8 +955,6 @@
         "halt_all_new": false,
         "reasons": [
           "regime:highvol",
-          "event:Cash Rate",
-          "event:RBA Rate Statement",
           "event:RBA Press Conference"
         ]
       }
@@ -1163,11 +971,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 2.01183,
+        "price": 2.01132,
         "range_today": 0.00721,
         "range_vs_adr": 0.663,
         "spike_flag": false,
-        "updated_at": "2026-12-08T14:27:12+09:00"
+        "updated_at": "2026-12-08T14:32:09+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -1253,11 +1061,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.54983,
+        "price": 1.54989,
         "range_today": 0.00376,
         "range_vs_adr": 0.482,
         "spike_flag": false,
-        "updated_at": "2026-12-08T14:27:12+09:00"
+        "updated_at": "2026-12-08T14:32:09+09:00"
       },
       "events": {
         "in_event_window": false,
