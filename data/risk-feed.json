@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-09T07:20:26+09:00",
-    "generated_intraday": "2026-12-09T12:27:09+09:00",
-    "generated_calendar": "2026-12-09T12:27:09+09:00",
+    "generated_intraday": "2026-12-09T12:32:10+09:00",
+    "generated_calendar": "2026-12-09T12:32:10+09:00",
     "session_date": "2026-12-08",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -105,11 +105,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 209.399,
+        "price": 209.379,
         "range_today": 0.554,
         "range_vs_adr": 0.411,
         "spike_flag": false,
-        "updated_at": "2026-12-09T12:27:09+09:00"
+        "updated_at": "2026-12-09T12:32:10+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -281,11 +281,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 0.93911,
+        "price": 0.93887,
         "range_today": 0.00328,
         "range_vs_adr": 0.471,
         "spike_flag": false,
-        "updated_at": "2026-12-09T12:27:09+09:00"
+        "updated_at": "2026-12-09T12:32:10+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -311,6 +311,17 @@
             ],
             "window_start_jst": "2026-12-09T11:45:00+09:00",
             "window_end_jst": "2026-12-10T01:45:00+09:00"
+          },
+          {
+            "time_jst": "2026-12-10T00:30:00+09:00",
+            "currency": "CAD",
+            "impact": "High",
+            "title": "BOC Press Conference",
+            "types": [
+              "boc"
+            ],
+            "window_start_jst": "2026-12-09T12:30:00+09:00",
+            "window_end_jst": "2026-12-10T02:30:00+09:00"
           }
         ],
         "next_48h": [
@@ -357,7 +368,8 @@
         "halt_all_new": false,
         "reasons": [
           "event:BOC Rate Statement",
-          "event:Overnight Rate"
+          "event:Overnight Rate",
+          "event:BOC Press Conference"
         ]
       }
     },
@@ -377,7 +389,7 @@
         "range_today": 0.00095,
         "range_vs_adr": 0.341,
         "spike_flag": false,
-        "updated_at": "2026-12-09T12:27:09+09:00"
+        "updated_at": "2026-12-09T12:32:10+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -429,11 +441,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.08672,
+        "price": 1.08667,
         "range_today": 0.00138,
         "range_vs_adr": 0.226,
         "spike_flag": false,
-        "updated_at": "2026-12-09T12:27:09+09:00"
+        "updated_at": "2026-12-09T12:32:10+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -629,11 +641,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.42383,
+        "price": 1.42385,
         "range_today": 0.0019,
         "range_vs_adr": 0.291,
         "spike_flag": false,
-        "updated_at": "2026-12-09T12:27:09+09:00"
+        "updated_at": "2026-12-09T12:32:10+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -659,6 +671,28 @@
             ],
             "window_start_jst": "2026-12-09T11:45:00+09:00",
             "window_end_jst": "2026-12-10T01:45:00+09:00"
+          },
+          {
+            "time_jst": "2026-12-10T00:30:00+09:00",
+            "currency": "CAD",
+            "impact": "High",
+            "title": "BOC Press Conference",
+            "types": [
+              "boc"
+            ],
+            "window_start_jst": "2026-12-09T12:30:00+09:00",
+            "window_end_jst": "2026-12-10T02:30:00+09:00"
+          },
+          {
+            "time_jst": "2026-12-10T00:30:00+09:00",
+            "currency": "USD",
+            "impact": "Low",
+            "title": "Crude Oil Inventories",
+            "types": [
+              "oil"
+            ],
+            "window_start_jst": "2026-12-09T12:30:00+09:00",
+            "window_end_jst": "2026-12-10T01:30:00+09:00"
           },
           {
             "time_jst": "2026-12-10T04:00:00+09:00",
@@ -858,6 +892,8 @@
         "reasons": [
           "event:BOC Rate Statement",
           "event:Overnight Rate",
+          "event:BOC Press Conference",
+          "event:Crude Oil Inventories",
           "event:Federal Funds Rate",
           "event:FOMC Economic Projections",
           "event:FOMC Statement",
@@ -877,11 +913,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 160.805,
+        "price": 160.804,
         "range_today": 0.301,
         "range_vs_adr": 0.374,
         "spike_flag": false,
-        "updated_at": "2026-12-09T12:27:09+09:00"
+        "updated_at": "2026-12-09T12:32:10+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -1054,11 +1090,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 3766.44,
+        "price": 3761.81,
         "range_today": 39.29,
         "range_vs_adr": 0.366,
         "spike_flag": false,
-        "updated_at": "2026-12-09T12:27:09+09:00"
+        "updated_at": "2026-12-09T12:32:10+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -1230,11 +1266,11 @@
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
-        "price": 1.21436,
+        "price": 1.21482,
         "range_today": 0.007,
         "range_vs_adr": 0.874,
         "spike_flag": false,
-        "updated_at": "2026-12-09T12:27:09+09:00"
+        "updated_at": "2026-12-09T12:32:10+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -1287,11 +1323,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 0.65955,
+        "price": 0.65941,
         "range_today": 0.00245,
         "range_vs_adr": 0.456,
         "spike_flag": false,
-        "updated_at": "2026-12-09T12:27:09+09:00"
+        "updated_at": "2026-12-09T12:32:10+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -1463,11 +1499,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.64765,
+        "price": 1.64799,
         "range_today": 0.00556,
         "range_vs_adr": 0.46,
         "spike_flag": false,
-        "updated_at": "2026-12-09T12:27:09+09:00"
+        "updated_at": "2026-12-09T12:32:10+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -1520,11 +1556,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 2.00088,
+        "price": 2.00191,
         "range_today": 0.01432,
         "range_vs_adr": 1.305,
         "spike_flag": false,
-        "updated_at": "2026-12-09T12:27:09+09:00"
+        "updated_at": "2026-12-09T12:32:10+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -1600,11 +1636,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.54735,
+        "price": 1.54725,
         "range_today": 0.0016,
         "range_vs_adr": 0.206,
         "spike_flag": false,
-        "updated_at": "2026-12-09T12:27:09+09:00"
+        "updated_at": "2026-12-09T12:32:10+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -1641,6 +1677,28 @@
             ],
             "window_start_jst": "2026-12-09T11:45:00+09:00",
             "window_end_jst": "2026-12-10T01:45:00+09:00"
+          },
+          {
+            "time_jst": "2026-12-10T00:30:00+09:00",
+            "currency": "CAD",
+            "impact": "High",
+            "title": "BOC Press Conference",
+            "types": [
+              "boc"
+            ],
+            "window_start_jst": "2026-12-09T12:30:00+09:00",
+            "window_end_jst": "2026-12-10T02:30:00+09:00"
+          },
+          {
+            "time_jst": "2026-12-10T00:30:00+09:00",
+            "currency": "USD",
+            "impact": "Low",
+            "title": "Crude Oil Inventories",
+            "types": [
+              "oil"
+            ],
+            "window_start_jst": "2026-12-09T12:30:00+09:00",
+            "window_end_jst": "2026-12-10T01:30:00+09:00"
           }
         ],
         "next_48h": [
@@ -1713,7 +1771,9 @@
           "regime:highvol",
           "event:ECB President Lagarde Speaks",
           "event:BOC Rate Statement",
-          "event:Overnight Rate"
+          "event:Overnight Rate",
+          "event:BOC Press Conference",
+          "event:Crude Oil Inventories"
         ]
       }
     }
