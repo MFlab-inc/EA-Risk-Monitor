@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema_version": "1.0",
-    "generated_daily": "2026-12-10T19:24:25+09:00",
+    "generated_daily": "2026-12-11T07:20:31+09:00",
     "generated_intraday": "2026-12-11T07:07:10+09:00",
-    "generated_calendar": "2026-12-11T07:07:10+09:00",
-    "session_date": "2026-12-09",
+    "generated_calendar": "2026-12-11T07:20:31+09:00",
+    "session_date": "2026-12-10",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
       "_note": "すべて仮置き(2026-07-19時点)。Phase 3の月次分析パイプラインで実測後に確定する(2段階方式)。",
@@ -77,9 +77,9 @@
   },
   "market": {
     "dxy": {
-      "value": 105.68,
-      "change": 1.03,
-      "change_pct": 0.99
+      "value": 105.67,
+      "change": 1.02,
+      "change_pct": 0.97
     },
     "us10y": {
       "value": 4.929,
@@ -95,13 +95,13 @@
   "pairs": {
     "GBPJPY": {
       "data_ok": true,
-      "session_date": "2026-12-09",
-      "close": 210.229,
-      "atr14": 1.339,
-      "atr_pct": 0.637,
-      "adr20": 1.387,
-      "rv20": 6.56,
-      "atr_pct_percentile_250": 50,
+      "session_date": "2026-12-10",
+      "close": 208.769,
+      "atr14": 1.363,
+      "atr_pct": 0.653,
+      "adr20": 1.413,
+      "rv20": 6.89,
+      "atr_pct_percentile_250": 55.2,
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
@@ -161,12 +161,12 @@
     },
     "AUDCAD": {
       "data_ok": true,
-      "session_date": "2026-12-09",
-      "close": 0.94309,
-      "atr14": 0.00688,
-      "atr_pct": 0.729,
-      "adr20": 0.00722,
-      "rv20": 7.06,
+      "session_date": "2026-12-10",
+      "close": 0.93756,
+      "atr14": 0.00687,
+      "atr_pct": 0.732,
+      "adr20": 0.007,
+      "rv20": 7.04,
       "atr_pct_percentile_250": 81.2,
       "percentile_window": 250,
       "regime": "highvol",
@@ -192,13 +192,13 @@
     },
     "EURGBP": {
       "data_ok": true,
-      "session_date": "2026-12-09",
-      "close": 0.83408,
-      "atr14": 0.00289,
-      "atr_pct": 0.347,
-      "adr20": 0.00279,
-      "rv20": 2.77,
-      "atr_pct_percentile_250": 43.2,
+      "session_date": "2026-12-10",
+      "close": 0.83365,
+      "atr14": 0.00286,
+      "atr_pct": 0.344,
+      "adr20": 0.00281,
+      "rv20": 2.78,
+      "atr_pct_percentile_250": 40.4,
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
@@ -232,75 +232,19 @@
     },
     "EURUSD": {
       "data_ok": true,
-      "session_date": "2026-12-09",
-      "close": 1.08825,
-      "atr14": 0.00636,
-      "atr_pct": 0.584,
-      "adr20": 0.00605,
-      "rv20": 4.51,
-      "atr_pct_percentile_250": 70,
+      "session_date": "2026-12-10",
+      "close": 1.07638,
+      "atr14": 0.00688,
+      "atr_pct": 0.639,
+      "adr20": 0.00645,
+      "rv20": 5.7,
+      "atr_pct_percentile_250": 85.6,
       "percentile_window": 250,
-      "regime": "caution",
+      "regime": "highvol",
       "intraday": {
         "price": 1.07608,
         "range_today": 0.00108,
         "range_vs_adr": 0.179,
-        "spike_flag": false,
-        "updated_at": "2026-12-11T07:07:10+09:00"
-      },
-      "events": {
-        "in_event_window": true,
-        "active": [
-          {
-            "time_jst": "2026-12-12T04:00:00+09:00",
-            "currency": "USD",
-            "impact": "Medium",
-            "title": "FOMC Member Waller Speaks",
-            "types": [
-              "fomc"
-            ],
-            "window_start_jst": "2026-12-11T04:00:00+09:00",
-            "window_end_jst": "2026-12-12T06:00:00+09:00"
-          }
-        ],
-        "next_48h": [
-          {
-            "time_jst": "2026-12-12T04:00:00+09:00",
-            "currency": "USD",
-            "impact": "Medium",
-            "title": "FOMC Member Waller Speaks",
-            "types": [
-              "fomc"
-            ],
-            "window_start_jst": "2026-12-11T04:00:00+09:00",
-            "window_end_jst": "2026-12-12T06:00:00+09:00",
-            "gating": true
-          }
-        ]
-      },
-      "flags": {
-        "no_new_grid": true,
-        "halt_all_new": false,
-        "reasons": [
-          "event:FOMC Member Waller Speaks"
-        ]
-      }
-    },
-    "USDCAD": {
-      "data_ok": true,
-      "session_date": "2026-12-09",
-      "close": 1.43032,
-      "atr14": 0.00718,
-      "atr_pct": 0.502,
-      "adr20": 0.0069,
-      "rv20": 4.54,
-      "atr_pct_percentile_250": 92,
-      "percentile_window": 250,
-      "regime": "highvol",
-      "intraday": {
-        "price": 1.44006,
-        "range_today": 0.0024,
-        "range_vs_adr": 0.348,
         "spike_flag": false,
         "updated_at": "2026-12-11T07:07:10+09:00"
       },
@@ -343,15 +287,72 @@
         ]
       }
     },
+    "USDCAD": {
+      "data_ok": true,
+      "session_date": "2026-12-10",
+      "close": 1.44081,
+      "atr14": 0.00757,
+      "atr_pct": 0.525,
+      "adr20": 0.00713,
+      "rv20": 5.19,
+      "atr_pct_percentile_250": 97.2,
+      "percentile_window": 250,
+      "regime": "extreme",
+      "intraday": {
+        "price": 1.44006,
+        "range_today": 0.0024,
+        "range_vs_adr": 0.348,
+        "spike_flag": false,
+        "updated_at": "2026-12-11T07:07:10+09:00"
+      },
+      "events": {
+        "in_event_window": true,
+        "active": [
+          {
+            "time_jst": "2026-12-12T04:00:00+09:00",
+            "currency": "USD",
+            "impact": "Medium",
+            "title": "FOMC Member Waller Speaks",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-11T04:00:00+09:00",
+            "window_end_jst": "2026-12-12T06:00:00+09:00"
+          }
+        ],
+        "next_48h": [
+          {
+            "time_jst": "2026-12-12T04:00:00+09:00",
+            "currency": "USD",
+            "impact": "Medium",
+            "title": "FOMC Member Waller Speaks",
+            "types": [
+              "fomc"
+            ],
+            "window_start_jst": "2026-12-11T04:00:00+09:00",
+            "window_end_jst": "2026-12-12T06:00:00+09:00",
+            "gating": true
+          }
+        ]
+      },
+      "flags": {
+        "no_new_grid": true,
+        "halt_all_new": true,
+        "reasons": [
+          "regime:extreme",
+          "event:FOMC Member Waller Speaks"
+        ]
+      }
+    },
     "USDJPY": {
       "data_ok": true,
-      "session_date": "2026-12-09",
-      "close": 161.147,
-      "atr14": 0.849,
-      "atr_pct": 0.527,
-      "adr20": 0.792,
-      "rv20": 4.8,
-      "atr_pct_percentile_250": 20,
+      "session_date": "2026-12-10",
+      "close": 161.678,
+      "atr14": 0.858,
+      "atr_pct": 0.531,
+      "adr20": 0.809,
+      "rv20": 4.9,
+      "atr_pct_percentile_250": 21.2,
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
@@ -402,13 +403,13 @@
     },
     "XAUUSD": {
       "data_ok": true,
-      "session_date": "2026-12-09",
-      "close": 3788.77,
-      "atr14": 102,
-      "atr_pct": 2.692,
-      "adr20": 108.06,
-      "rv20": 30.34,
-      "atr_pct_percentile_250": 65.2,
+      "session_date": "2026-12-10",
+      "close": 3698.1,
+      "atr14": 105.93,
+      "atr_pct": 2.864,
+      "adr20": 108.52,
+      "rv20": 30.14,
+      "atr_pct_percentile_250": 78,
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
@@ -458,13 +459,13 @@
     },
     "AUDNZD": {
       "data_ok": true,
-      "session_date": "2026-12-09",
-      "close": 1.21375,
-      "atr14": 0.00824,
-      "atr_pct": 0.679,
-      "adr20": 0.00809,
-      "rv20": 5.77,
-      "atr_pct_percentile_250": 98.8,
+      "session_date": "2026-12-10",
+      "close": 1.21521,
+      "atr14": 0.00811,
+      "atr_pct": 0.667,
+      "adr20": 0.00812,
+      "rv20": 5.74,
+      "atr_pct_percentile_250": 97.2,
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
@@ -489,13 +490,13 @@
     },
     "AUDUSD": {
       "data_ok": true,
-      "session_date": "2026-12-09",
-      "close": 0.65937,
-      "atr14": 0.00545,
-      "atr_pct": 0.827,
-      "adr20": 0.00551,
-      "rv20": 5.63,
-      "atr_pct_percentile_250": 60.8,
+      "session_date": "2026-12-10",
+      "close": 0.65072,
+      "atr14": 0.00579,
+      "atr_pct": 0.89,
+      "adr20": 0.00571,
+      "rv20": 6.7,
+      "atr_pct_percentile_250": 73.6,
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
@@ -545,13 +546,13 @@
     },
     "EURAUD": {
       "data_ok": true,
-      "session_date": "2026-12-09",
-      "close": 1.65038,
-      "atr14": 0.01179,
-      "atr_pct": 0.715,
-      "adr20": 0.01203,
-      "rv20": 6.7,
-      "atr_pct_percentile_250": 78.8,
+      "session_date": "2026-12-10",
+      "close": 1.65433,
+      "atr14": 0.01157,
+      "atr_pct": 0.699,
+      "adr20": 0.01194,
+      "rv20": 6.65,
+      "atr_pct_percentile_250": 75.2,
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
@@ -574,13 +575,13 @@
     },
     "EURNZD": {
       "data_ok": true,
-      "session_date": "2026-12-09",
-      "close": 2.00324,
-      "atr14": 0.0122,
-      "atr_pct": 0.609,
-      "adr20": 0.01146,
-      "rv20": 3.62,
-      "atr_pct_percentile_250": 56.4,
+      "session_date": "2026-12-10",
+      "close": 2.01029,
+      "atr14": 0.01206,
+      "atr_pct": 0.6,
+      "adr20": 0.01151,
+      "rv20": 3.8,
+      "atr_pct_percentile_250": 51.6,
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
@@ -603,12 +604,12 @@
     },
     "EURCAD": {
       "data_ok": true,
-      "session_date": "2026-12-09",
-      "close": 1.5565,
-      "atr14": 0.00828,
-      "atr_pct": 0.532,
-      "adr20": 0.00796,
-      "rv20": 4.7,
+      "session_date": "2026-12-10",
+      "close": 1.55092,
+      "atr14": 0.00827,
+      "atr_pct": 0.533,
+      "adr20": 0.0078,
+      "rv20": 4.77,
       "atr_pct_percentile_250": 93.2,
       "percentile_window": 250,
       "regime": "highvol",
