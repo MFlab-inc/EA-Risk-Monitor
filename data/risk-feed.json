@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-10T07:20:27+09:00",
-    "generated_intraday": "2026-12-10T14:27:10+09:00",
-    "generated_calendar": "2026-12-10T14:27:10+09:00",
+    "generated_intraday": "2026-12-10T14:32:12+09:00",
+    "generated_calendar": "2026-12-10T14:32:12+09:00",
     "session_date": "2026-12-09",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -74,7 +74,18 @@
     },
     "note": "市場データと市場判定のみを配信する。口座・運用情報は含まない。事実データであり売買助言ではない。intraday値は最大1時間+実行遅延の古さを持ち得る。",
     "errors": [
-      "intraday/quote: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON(前回値保持)"
+      "intraday/GBPJPY: quote取得失敗(前回値保持)",
+      "intraday/AUDCAD: quote取得失敗(前回値保持)",
+      "intraday/EURGBP: quote取得失敗(前回値保持)",
+      "intraday/EURUSD: quote取得失敗(前回値保持)",
+      "intraday/USDCAD: quote取得失敗(前回値保持)",
+      "intraday/USDJPY: quote取得失敗(前回値保持)",
+      "intraday/XAUUSD: quote取得失敗(前回値保持)",
+      "intraday/AUDNZD: quote取得失敗(前回値保持)",
+      "intraday/AUDUSD: quote取得失敗(前回値保持)",
+      "intraday/EURAUD: quote取得失敗(前回値保持)",
+      "intraday/EURNZD: quote取得失敗(前回値保持)",
+      "intraday/EURCAD: quote取得失敗(前回値保持)"
     ]
   },
   "market": {
