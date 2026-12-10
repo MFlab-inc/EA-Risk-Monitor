@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-10T19:24:25+09:00",
-    "generated_intraday": "2026-12-11T00:27:12+09:00",
-    "generated_calendar": "2026-12-11T00:27:12+09:00",
+    "generated_intraday": "2026-12-11T00:32:11+09:00",
+    "generated_calendar": "2026-12-11T00:32:11+09:00",
     "session_date": "2026-12-09",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -77,19 +77,19 @@
   },
   "market": {
     "dxy": {
-      "value": 105.37,
-      "change": 0.72,
-      "change_pct": 0.69
+      "value": 105.36,
+      "change": 0.71,
+      "change_pct": 0.68
     },
     "us10y": {
-      "value": 4.955,
-      "change": 0.018,
-      "change_pct": 0.36
+      "value": 4.951,
+      "change": 0.014,
+      "change_pct": 0.28
     },
     "vix": {
-      "value": 21.72,
-      "change": 0.99,
-      "change_pct": 4.78
+      "value": 21.81,
+      "change": 1.08,
+      "change_pct": 5.21
     }
   },
   "pairs": {
@@ -105,64 +105,16 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 209.332,
+        "price": 209.392,
         "range_today": 1.112,
         "range_vs_adr": 0.802,
         "spike_flag": false,
-        "updated_at": "2026-12-11T00:27:12+09:00"
+        "updated_at": "2026-12-11T00:32:11+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
         "next_48h": [
-          {
-            "time_jst": "2026-12-10T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Core CPI m/m",
-            "types": [
-              "us_cpi"
-            ],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
-          {
-            "time_jst": "2026-12-10T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Core CPI y/y",
-            "types": [
-              "us_cpi"
-            ],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
-          {
-            "time_jst": "2026-12-10T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "CPI m/m",
-            "types": [
-              "us_cpi"
-            ],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
-          {
-            "time_jst": "2026-12-10T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "CPI y/y",
-            "types": [
-              "us_cpi"
-            ],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
           {
             "time_jst": "2026-12-11T16:00:00+09:00",
             "currency": "GBP",
@@ -205,11 +157,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 0.94042,
+        "price": 0.94098,
         "range_today": 0.00438,
         "range_vs_adr": 0.607,
         "spike_flag": false,
-        "updated_at": "2026-12-11T00:27:12+09:00"
+        "updated_at": "2026-12-11T00:32:11+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -236,11 +188,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 0.8334,
+        "price": 0.83343,
         "range_today": 0.00251,
         "range_vs_adr": 0.9,
         "spike_flag": false,
-        "updated_at": "2026-12-11T00:27:12+09:00"
+        "updated_at": "2026-12-11T00:32:11+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -276,64 +228,16 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.08005,
+        "price": 1.08025,
         "range_today": 0.01115,
         "range_vs_adr": 1.843,
         "spike_flag": true,
-        "updated_at": "2026-12-11T00:27:12+09:00"
+        "updated_at": "2026-12-11T00:32:11+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
         "next_48h": [
-          {
-            "time_jst": "2026-12-10T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Core CPI m/m",
-            "types": [
-              "us_cpi"
-            ],
-            "window_start_jst": "2026-12-10T10:30:00+09:00",
-            "window_end_jst": "2026-12-10T23:30:00+09:00",
-            "gating": true
-          },
-          {
-            "time_jst": "2026-12-10T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Core CPI y/y",
-            "types": [
-              "us_cpi"
-            ],
-            "window_start_jst": "2026-12-10T10:30:00+09:00",
-            "window_end_jst": "2026-12-10T23:30:00+09:00",
-            "gating": true
-          },
-          {
-            "time_jst": "2026-12-10T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "CPI m/m",
-            "types": [
-              "us_cpi"
-            ],
-            "window_start_jst": "2026-12-10T10:30:00+09:00",
-            "window_end_jst": "2026-12-10T23:30:00+09:00",
-            "gating": true
-          },
-          {
-            "time_jst": "2026-12-10T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "CPI y/y",
-            "types": [
-              "us_cpi"
-            ],
-            "window_start_jst": "2026-12-10T10:30:00+09:00",
-            "window_end_jst": "2026-12-10T23:30:00+09:00",
-            "gating": true
-          },
           {
             "time_jst": "2026-12-12T04:00:00+09:00",
             "currency": "USD",
@@ -368,64 +272,16 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.43824,
-        "range_today": 0.00967,
-        "range_vs_adr": 1.401,
+        "price": 1.43851,
+        "range_today": 0.00989,
+        "range_vs_adr": 1.433,
         "spike_flag": false,
-        "updated_at": "2026-12-11T00:27:12+09:00"
+        "updated_at": "2026-12-11T00:32:11+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
         "next_48h": [
-          {
-            "time_jst": "2026-12-10T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Core CPI m/m",
-            "types": [
-              "us_cpi"
-            ],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
-          {
-            "time_jst": "2026-12-10T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Core CPI y/y",
-            "types": [
-              "us_cpi"
-            ],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
-          {
-            "time_jst": "2026-12-10T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "CPI m/m",
-            "types": [
-              "us_cpi"
-            ],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
-          {
-            "time_jst": "2026-12-10T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "CPI y/y",
-            "types": [
-              "us_cpi"
-            ],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
           {
             "time_jst": "2026-12-12T04:00:00+09:00",
             "currency": "USD",
@@ -460,64 +316,16 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 161.507,
+        "price": 161.552,
         "range_today": 0.933,
         "range_vs_adr": 1.179,
         "spike_flag": false,
-        "updated_at": "2026-12-11T00:27:12+09:00"
+        "updated_at": "2026-12-11T00:32:11+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
         "next_48h": [
-          {
-            "time_jst": "2026-12-10T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Core CPI m/m",
-            "types": [
-              "us_cpi"
-            ],
-            "window_start_jst": "2026-12-10T10:30:00+09:00",
-            "window_end_jst": "2026-12-10T23:30:00+09:00",
-            "gating": true
-          },
-          {
-            "time_jst": "2026-12-10T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Core CPI y/y",
-            "types": [
-              "us_cpi"
-            ],
-            "window_start_jst": "2026-12-10T10:30:00+09:00",
-            "window_end_jst": "2026-12-10T23:30:00+09:00",
-            "gating": true
-          },
-          {
-            "time_jst": "2026-12-10T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "CPI m/m",
-            "types": [
-              "us_cpi"
-            ],
-            "window_start_jst": "2026-12-10T10:30:00+09:00",
-            "window_end_jst": "2026-12-10T23:30:00+09:00",
-            "gating": true
-          },
-          {
-            "time_jst": "2026-12-10T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "CPI y/y",
-            "types": [
-              "us_cpi"
-            ],
-            "window_start_jst": "2026-12-10T10:30:00+09:00",
-            "window_end_jst": "2026-12-10T23:30:00+09:00",
-            "gating": true
-          },
           {
             "time_jst": "2026-12-12T04:00:00+09:00",
             "currency": "USD",
@@ -551,64 +359,16 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 3748.09,
+        "price": 3749.12,
         "range_today": 114.62,
         "range_vs_adr": 1.061,
         "spike_flag": false,
-        "updated_at": "2026-12-11T00:27:12+09:00"
+        "updated_at": "2026-12-11T00:32:11+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
         "next_48h": [
-          {
-            "time_jst": "2026-12-10T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Core CPI m/m",
-            "types": [
-              "us_cpi"
-            ],
-            "window_start_jst": "2026-12-10T10:30:00+09:00",
-            "window_end_jst": "2026-12-10T23:30:00+09:00",
-            "gating": true
-          },
-          {
-            "time_jst": "2026-12-10T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Core CPI y/y",
-            "types": [
-              "us_cpi"
-            ],
-            "window_start_jst": "2026-12-10T10:30:00+09:00",
-            "window_end_jst": "2026-12-10T23:30:00+09:00",
-            "gating": true
-          },
-          {
-            "time_jst": "2026-12-10T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "CPI m/m",
-            "types": [
-              "us_cpi"
-            ],
-            "window_start_jst": "2026-12-10T10:30:00+09:00",
-            "window_end_jst": "2026-12-10T23:30:00+09:00",
-            "gating": true
-          },
-          {
-            "time_jst": "2026-12-10T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "CPI y/y",
-            "types": [
-              "us_cpi"
-            ],
-            "window_start_jst": "2026-12-10T10:30:00+09:00",
-            "window_end_jst": "2026-12-10T23:30:00+09:00",
-            "gating": true
-          },
           {
             "time_jst": "2026-12-12T04:00:00+09:00",
             "currency": "USD",
@@ -641,11 +401,11 @@
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
-        "price": 1.21578,
+        "price": 1.21629,
         "range_today": 0.00642,
         "range_vs_adr": 0.794,
         "spike_flag": false,
-        "updated_at": "2026-12-11T00:27:12+09:00"
+        "updated_at": "2026-12-11T00:32:11+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -672,64 +432,16 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 0.65394,
+        "price": 0.65429,
         "range_today": 0.00705,
         "range_vs_adr": 1.279,
         "spike_flag": false,
-        "updated_at": "2026-12-11T00:27:12+09:00"
+        "updated_at": "2026-12-11T00:32:11+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
         "next_48h": [
-          {
-            "time_jst": "2026-12-10T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Core CPI m/m",
-            "types": [
-              "us_cpi"
-            ],
-            "window_start_jst": "2026-12-10T10:30:00+09:00",
-            "window_end_jst": "2026-12-10T23:30:00+09:00",
-            "gating": true
-          },
-          {
-            "time_jst": "2026-12-10T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Core CPI y/y",
-            "types": [
-              "us_cpi"
-            ],
-            "window_start_jst": "2026-12-10T10:30:00+09:00",
-            "window_end_jst": "2026-12-10T23:30:00+09:00",
-            "gating": true
-          },
-          {
-            "time_jst": "2026-12-10T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "CPI m/m",
-            "types": [
-              "us_cpi"
-            ],
-            "window_start_jst": "2026-12-10T10:30:00+09:00",
-            "window_end_jst": "2026-12-10T23:30:00+09:00",
-            "gating": true
-          },
-          {
-            "time_jst": "2026-12-10T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "CPI y/y",
-            "types": [
-              "us_cpi"
-            ],
-            "window_start_jst": "2026-12-10T10:30:00+09:00",
-            "window_end_jst": "2026-12-10T23:30:00+09:00",
-            "gating": true
-          },
           {
             "time_jst": "2026-12-12T04:00:00+09:00",
             "currency": "USD",
@@ -762,11 +474,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.65176,
+        "price": 1.65126,
         "range_today": 0.00865,
         "range_vs_adr": 0.719,
         "spike_flag": false,
-        "updated_at": "2026-12-11T00:27:12+09:00"
+        "updated_at": "2026-12-11T00:32:11+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -791,11 +503,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 2.00842,
+        "price": 2.00833,
         "range_today": 0.00939,
         "range_vs_adr": 0.819,
         "spike_flag": false,
-        "updated_at": "2026-12-11T00:27:12+09:00"
+        "updated_at": "2026-12-11T00:32:11+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -820,11 +532,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.55355,
+        "price": 1.55394,
         "range_today": 0.00818,
         "range_vs_adr": 1.028,
         "spike_flag": false,
-        "updated_at": "2026-12-11T00:27:12+09:00"
+        "updated_at": "2026-12-11T00:32:11+09:00"
       },
       "events": {
         "in_event_window": false,
