@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-10T07:20:27+09:00",
-    "generated_intraday": "2026-12-10T14:07:10+09:00",
-    "generated_calendar": "2026-12-10T14:07:10+09:00",
+    "generated_intraday": "2026-12-10T14:22:12+09:00",
+    "generated_calendar": "2026-12-10T14:22:12+09:00",
     "session_date": "2026-12-09",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -73,13 +73,15 @@
       "feed_staleness_warn_minutes": 120
     },
     "note": "市場データと市場判定のみを配信する。口座・運用情報は含まない。事実データであり売買助言ではない。intraday値は最大1時間+実行遅延の古さを持ち得る。",
-    "errors": []
+    "errors": [
+      "intraday/quote: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON(前回値保持)"
+    ]
   },
   "market": {
     "dxy": {
-      "value": 104.65,
-      "change": -0.09,
-      "change_pct": -0.09
+      "value": 104.62,
+      "change": -0.03,
+      "change_pct": -0.03
     },
     "us10y": {
       "value": 4.937,
