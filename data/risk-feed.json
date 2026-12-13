@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-12T20:51:06+09:00",
-    "generated_intraday": "2026-12-12T06:59:11+09:00",
-    "generated_calendar": "2026-12-12T20:51:06+09:00",
+    "generated_intraday": "2026-12-14T07:04:10+09:00",
+    "generated_calendar": "2026-12-14T07:04:10+09:00",
     "session_date": "2026-12-11",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -105,16 +105,61 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 208.517,
-        "range_today": 0.168,
-        "range_vs_adr": 0.119,
+        "price": 208.478,
+        "range_today": 0.351,
+        "range_vs_adr": 0.25,
         "spike_flag": false,
-        "updated_at": "2026-12-12T06:59:11+09:00"
+        "updated_at": "2026-12-14T07:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
-        "next_48h": []
+        "next_48h": [
+          {
+            "time_jst": "2026-12-15T16:00:00+09:00",
+            "currency": "GBP",
+            "impact": "High",
+            "title": "Unemployment Rate",
+            "types": [
+              "uk_jobs"
+            ],
+            "window_start_jst": "2026-12-15T04:00:00+09:00",
+            "window_end_jst": "2026-12-15T17:00:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-15T16:00:00+09:00",
+            "currency": "GBP",
+            "impact": "Medium",
+            "title": "Average Earnings Index 3m/y",
+            "types": [
+              "uk_jobs"
+            ],
+            "window_start_jst": "2026-12-15T04:00:00+09:00",
+            "window_end_jst": "2026-12-15T17:00:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-15T22:30:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "Core PPI m/m",
+            "types": [],
+            "window_start_jst": null,
+            "window_end_jst": null,
+            "gating": false
+          },
+          {
+            "time_jst": "2026-12-15T22:30:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "PPI m/m",
+            "types": [],
+            "window_start_jst": null,
+            "window_end_jst": null,
+            "gating": false
+          }
+        ]
       },
       "flags": {
         "no_new_grid": false,
@@ -134,16 +179,59 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 0.93817,
-        "range_today": 0.00094,
-        "range_vs_adr": 0.134,
+        "price": 0.93734,
+        "range_today": 0.00177,
+        "range_vs_adr": 0.257,
         "spike_flag": false,
-        "updated_at": "2026-12-12T06:59:11+09:00"
+        "updated_at": "2026-12-14T07:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
-        "next_48h": []
+        "next_48h": [
+          {
+            "time_jst": "2026-12-14T22:30:00+09:00",
+            "currency": "CAD",
+            "impact": "High",
+            "title": "CPI m/m",
+            "types": [],
+            "window_start_jst": null,
+            "window_end_jst": null,
+            "gating": false
+          },
+          {
+            "time_jst": "2026-12-14T22:30:00+09:00",
+            "currency": "CAD",
+            "impact": "High",
+            "title": "Median CPI y/y",
+            "types": [],
+            "window_start_jst": null,
+            "window_end_jst": null,
+            "gating": false
+          },
+          {
+            "time_jst": "2026-12-14T22:30:00+09:00",
+            "currency": "CAD",
+            "impact": "High",
+            "title": "Trimmed CPI y/y",
+            "types": [],
+            "window_start_jst": null,
+            "window_end_jst": null,
+            "gating": false
+          },
+          {
+            "time_jst": "2026-12-16T04:20:00+09:00",
+            "currency": "CAD",
+            "impact": "Medium",
+            "title": "BOC Gov Macklem Speaks",
+            "types": [
+              "boc"
+            ],
+            "window_start_jst": "2026-12-15T16:20:00+09:00",
+            "window_end_jst": "2026-12-16T06:20:00+09:00",
+            "gating": true
+          }
+        ]
       },
       "flags": {
         "no_new_grid": false,
@@ -164,15 +252,28 @@
       "regime": "caution",
       "intraday": {
         "price": 0.83476,
-        "range_today": 0.00043,
-        "range_vs_adr": 0.153,
+        "range_today": 0.00136,
+        "range_vs_adr": 0.471,
         "spike_flag": false,
-        "updated_at": "2026-12-12T06:59:11+09:00"
+        "updated_at": "2026-12-14T07:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
-        "next_48h": []
+        "next_48h": [
+          {
+            "time_jst": "2026-12-15T16:00:00+09:00",
+            "currency": "GBP",
+            "impact": "High",
+            "title": "Unemployment Rate",
+            "types": [
+              "uk_jobs"
+            ],
+            "window_start_jst": null,
+            "window_end_jst": null,
+            "gating": false
+          }
+        ]
       },
       "flags": {
         "no_new_grid": false,
@@ -192,16 +293,37 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.0784,
-        "range_today": 0.00058,
-        "range_vs_adr": 0.09,
+        "price": 1.07835,
+        "range_today": 0.00123,
+        "range_vs_adr": 0.184,
         "spike_flag": false,
-        "updated_at": "2026-12-12T06:59:11+09:00"
+        "updated_at": "2026-12-14T07:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
-        "next_48h": []
+        "next_48h": [
+          {
+            "time_jst": "2026-12-15T22:30:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "Core PPI m/m",
+            "types": [],
+            "window_start_jst": null,
+            "window_end_jst": null,
+            "gating": false
+          },
+          {
+            "time_jst": "2026-12-15T22:30:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "PPI m/m",
+            "types": [],
+            "window_start_jst": null,
+            "window_end_jst": null,
+            "gating": false
+          }
+        ]
       },
       "flags": {
         "no_new_grid": true,
@@ -223,16 +345,79 @@
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
-        "price": 1.43824,
-        "range_today": 0.00114,
-        "range_vs_adr": 0.16,
+        "price": 1.43778,
+        "range_today": 0.00164,
+        "range_vs_adr": 0.223,
         "spike_flag": false,
-        "updated_at": "2026-12-12T06:59:11+09:00"
+        "updated_at": "2026-12-14T07:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
-        "next_48h": []
+        "next_48h": [
+          {
+            "time_jst": "2026-12-14T22:30:00+09:00",
+            "currency": "CAD",
+            "impact": "High",
+            "title": "CPI m/m",
+            "types": [],
+            "window_start_jst": null,
+            "window_end_jst": null,
+            "gating": false
+          },
+          {
+            "time_jst": "2026-12-14T22:30:00+09:00",
+            "currency": "CAD",
+            "impact": "High",
+            "title": "Median CPI y/y",
+            "types": [],
+            "window_start_jst": null,
+            "window_end_jst": null,
+            "gating": false
+          },
+          {
+            "time_jst": "2026-12-14T22:30:00+09:00",
+            "currency": "CAD",
+            "impact": "High",
+            "title": "Trimmed CPI y/y",
+            "types": [],
+            "window_start_jst": null,
+            "window_end_jst": null,
+            "gating": false
+          },
+          {
+            "time_jst": "2026-12-15T22:30:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "Core PPI m/m",
+            "types": [],
+            "window_start_jst": null,
+            "window_end_jst": null,
+            "gating": false
+          },
+          {
+            "time_jst": "2026-12-15T22:30:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "PPI m/m",
+            "types": [],
+            "window_start_jst": null,
+            "window_end_jst": null,
+            "gating": false
+          },
+          {
+            "time_jst": "2026-12-16T04:20:00+09:00",
+            "currency": "CAD",
+            "impact": "Medium",
+            "title": "BOC Gov Macklem Speaks",
+            "types": [
+              "boc"
+            ],
+            "window_start_jst": "2026-12-15T16:20:00+09:00",
+            "window_end_jst": "2026-12-16T06:20:00+09:00",
+            "gating": true
+          }
+        ]
       },
       "flags": {
         "no_new_grid": true,
@@ -254,24 +439,43 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 161.406,
-        "range_today": 0.062,
-        "range_vs_adr": 0.077,
+        "price": 161.371,
+        "range_today": 0.297,
+        "range_vs_adr": 0.364,
         "spike_flag": false,
-        "updated_at": "2026-12-12T06:59:11+09:00"
+        "updated_at": "2026-12-14T07:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
-        "next_48h": []
+        "next_48h": [
+          {
+            "time_jst": "2026-12-15T22:30:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "Core PPI m/m",
+            "types": [],
+            "window_start_jst": null,
+            "window_end_jst": null,
+            "gating": false
+          },
+          {
+            "time_jst": "2026-12-15T22:30:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "PPI m/m",
+            "types": [],
+            "window_start_jst": null,
+            "window_end_jst": null,
+            "gating": false
+          }
+        ]
       },
       "flags": {
         "no_new_grid": false,
         "halt_all_new": false,
-        "reasons": [
-          "hold:weekend_approach"
-        ],
-        "vr_hold_check": true
+        "reasons": [],
+        "vr_hold_check": false
       }
     },
     "XAUUSD": {
@@ -286,16 +490,37 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 3730.18,
-        "range_today": 13.81,
-        "range_vs_adr": 0.127,
+        "price": 3729.01,
+        "range_today": 1.78,
+        "range_vs_adr": 0.016,
         "spike_flag": false,
-        "updated_at": "2026-12-12T06:59:11+09:00"
+        "updated_at": "2026-12-14T07:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
-        "next_48h": []
+        "next_48h": [
+          {
+            "time_jst": "2026-12-15T22:30:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "Core PPI m/m",
+            "types": [],
+            "window_start_jst": null,
+            "window_end_jst": null,
+            "gating": false
+          },
+          {
+            "time_jst": "2026-12-15T22:30:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "PPI m/m",
+            "types": [],
+            "window_start_jst": null,
+            "window_end_jst": null,
+            "gating": false
+          }
+        ]
       },
       "flags": {
         "no_new_grid": false,
@@ -315,11 +540,11 @@
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
-        "price": 1.21195,
-        "range_today": 0.00061,
-        "range_vs_adr": 0.075,
+        "price": 1.21049,
+        "range_today": 0.00489,
+        "range_vs_adr": 0.591,
         "spike_flag": false,
-        "updated_at": "2026-12-12T06:59:11+09:00"
+        "updated_at": "2026-12-14T07:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -346,16 +571,37 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 0.65231,
-        "range_today": 0.00067,
-        "range_vs_adr": 0.117,
+        "price": 0.65199,
+        "range_today": 0.0011,
+        "range_vs_adr": 0.19,
         "spike_flag": false,
-        "updated_at": "2026-12-12T06:59:11+09:00"
+        "updated_at": "2026-12-14T07:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
-        "next_48h": []
+        "next_48h": [
+          {
+            "time_jst": "2026-12-15T22:30:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "Core PPI m/m",
+            "types": [],
+            "window_start_jst": null,
+            "window_end_jst": null,
+            "gating": false
+          },
+          {
+            "time_jst": "2026-12-15T22:30:00+09:00",
+            "currency": "USD",
+            "impact": "High",
+            "title": "PPI m/m",
+            "types": [],
+            "window_start_jst": null,
+            "window_end_jst": null,
+            "gating": false
+          }
+        ]
       },
       "flags": {
         "no_new_grid": false,
@@ -375,11 +621,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.65315,
-        "range_today": 0.00135,
-        "range_vs_adr": 0.113,
+        "price": 1.65404,
+        "range_today": 0.00261,
+        "range_vs_adr": 0.216,
         "spike_flag": false,
-        "updated_at": "2026-12-12T06:59:11+09:00"
+        "updated_at": "2026-12-14T07:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -404,11 +650,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 2.00356,
-        "range_today": 0.00136,
-        "range_vs_adr": 0.118,
+        "price": 2.00246,
+        "range_today": 0.00796,
+        "range_vs_adr": 0.678,
         "spike_flag": false,
-        "updated_at": "2026-12-12T06:59:11+09:00"
+        "updated_at": "2026-12-14T07:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -433,16 +679,59 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.55093,
-        "range_today": 0.00112,
-        "range_vs_adr": 0.144,
+        "price": 1.5506,
+        "range_today": 0.00223,
+        "range_vs_adr": 0.286,
         "spike_flag": false,
-        "updated_at": "2026-12-12T06:59:11+09:00"
+        "updated_at": "2026-12-14T07:04:10+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
-        "next_48h": []
+        "next_48h": [
+          {
+            "time_jst": "2026-12-14T22:30:00+09:00",
+            "currency": "CAD",
+            "impact": "High",
+            "title": "CPI m/m",
+            "types": [],
+            "window_start_jst": null,
+            "window_end_jst": null,
+            "gating": false
+          },
+          {
+            "time_jst": "2026-12-14T22:30:00+09:00",
+            "currency": "CAD",
+            "impact": "High",
+            "title": "Median CPI y/y",
+            "types": [],
+            "window_start_jst": null,
+            "window_end_jst": null,
+            "gating": false
+          },
+          {
+            "time_jst": "2026-12-14T22:30:00+09:00",
+            "currency": "CAD",
+            "impact": "High",
+            "title": "Trimmed CPI y/y",
+            "types": [],
+            "window_start_jst": null,
+            "window_end_jst": null,
+            "gating": false
+          },
+          {
+            "time_jst": "2026-12-16T04:20:00+09:00",
+            "currency": "CAD",
+            "impact": "Medium",
+            "title": "BOC Gov Macklem Speaks",
+            "types": [
+              "boc"
+            ],
+            "window_start_jst": "2026-12-15T16:20:00+09:00",
+            "window_end_jst": "2026-12-16T06:20:00+09:00",
+            "gating": true
+          }
+        ]
       },
       "flags": {
         "no_new_grid": true,
