@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-14T07:20:31+09:00",
-    "generated_intraday": "2026-12-15T00:27:13+09:00",
-    "generated_calendar": "2026-12-15T00:27:13+09:00",
+    "generated_intraday": "2026-12-15T00:32:12+09:00",
+    "generated_calendar": "2026-12-15T00:32:12+09:00",
     "session_date": "2026-12-11",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -77,19 +77,19 @@
   },
   "market": {
     "dxy": {
-      "value": 105.88,
-      "change": 0.37,
-      "change_pct": 0.35
+      "value": 105.89,
+      "change": 0.38,
+      "change_pct": 0.36
     },
     "us10y": {
-      "value": 4.899,
-      "change": 0.016,
-      "change_pct": 0.33
+      "value": 4.895,
+      "change": 0.012,
+      "change_pct": 0.25
     },
     "vix": {
-      "value": 22.51,
-      "change": -0.74,
-      "change_pct": -3.18
+      "value": 22.46,
+      "change": -0.79,
+      "change_pct": -3.4
     }
   },
   "pairs": {
@@ -105,11 +105,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 208.182,
-        "range_today": 0.727,
-        "range_vs_adr": 0.517,
+        "price": 208.192,
+        "range_today": 0.739,
+        "range_vs_adr": 0.525,
         "spike_flag": false,
-        "updated_at": "2026-12-15T00:27:13+09:00"
+        "updated_at": "2026-12-15T00:32:12+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -211,46 +211,16 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 0.93309,
+        "price": 0.93308,
         "range_today": 0.00715,
         "range_vs_adr": 1.036,
         "spike_flag": false,
-        "updated_at": "2026-12-15T00:27:13+09:00"
+        "updated_at": "2026-12-15T00:32:12+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
         "next_48h": [
-          {
-            "time_jst": "2026-12-14T22:30:00+09:00",
-            "currency": "CAD",
-            "impact": "High",
-            "title": "CPI m/m",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
-          {
-            "time_jst": "2026-12-14T22:30:00+09:00",
-            "currency": "CAD",
-            "impact": "High",
-            "title": "Median CPI y/y",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
-          {
-            "time_jst": "2026-12-14T22:30:00+09:00",
-            "currency": "CAD",
-            "impact": "High",
-            "title": "Trimmed CPI y/y",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
           {
             "time_jst": "2026-12-16T04:20:00+09:00",
             "currency": "CAD",
@@ -283,11 +253,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 0.83559,
+        "price": 0.8357,
         "range_today": 0.00181,
         "range_vs_adr": 0.626,
         "spike_flag": false,
-        "updated_at": "2026-12-15T00:27:13+09:00"
+        "updated_at": "2026-12-15T00:32:12+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -337,11 +307,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.07475,
-        "range_today": 0.00495,
-        "range_vs_adr": 0.742,
+        "price": 1.07465,
+        "range_today": 0.00496,
+        "range_vs_adr": 0.744,
         "spike_flag": false,
-        "updated_at": "2026-12-15T00:27:13+09:00"
+        "updated_at": "2026-12-15T00:32:12+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -409,46 +379,16 @@
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
-        "price": 1.44296,
+        "price": 1.44337,
         "range_today": 0.00703,
         "range_vs_adr": 0.958,
         "spike_flag": false,
-        "updated_at": "2026-12-15T00:27:13+09:00"
+        "updated_at": "2026-12-15T00:32:12+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
         "next_48h": [
-          {
-            "time_jst": "2026-12-14T22:30:00+09:00",
-            "currency": "CAD",
-            "impact": "High",
-            "title": "CPI m/m",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
-          {
-            "time_jst": "2026-12-14T22:30:00+09:00",
-            "currency": "CAD",
-            "impact": "High",
-            "title": "Median CPI y/y",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
-          {
-            "time_jst": "2026-12-14T22:30:00+09:00",
-            "currency": "CAD",
-            "impact": "High",
-            "title": "Trimmed CPI y/y",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
           {
             "time_jst": "2026-12-15T22:30:00+09:00",
             "currency": "USD",
@@ -500,6 +440,18 @@
             "window_start_jst": null,
             "window_end_jst": null,
             "gating": false
+          },
+          {
+            "time_jst": "2026-12-17T00:30:00+09:00",
+            "currency": "USD",
+            "impact": "Low",
+            "title": "Crude Oil Inventories",
+            "types": [
+              "oil"
+            ],
+            "window_start_jst": "2026-12-16T12:30:00+09:00",
+            "window_end_jst": "2026-12-17T01:30:00+09:00",
+            "gating": true
           }
         ]
       },
@@ -523,11 +475,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 161.866,
+        "price": 161.894,
         "range_today": 0.804,
         "range_vs_adr": 0.987,
         "spike_flag": false,
-        "updated_at": "2026-12-15T00:27:13+09:00"
+        "updated_at": "2026-12-15T00:32:12+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -594,11 +546,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 3678.38,
+        "price": 3672.9,
         "range_today": 77.7,
         "range_vs_adr": 0.702,
         "spike_flag": false,
-        "updated_at": "2026-12-15T00:27:13+09:00"
+        "updated_at": "2026-12-15T00:32:12+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -664,11 +616,11 @@
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
-        "price": 1.20753,
+        "price": 1.20782,
         "range_today": 0.00838,
         "range_vs_adr": 1.013,
         "spike_flag": false,
-        "updated_at": "2026-12-15T00:27:13+09:00"
+        "updated_at": "2026-12-15T00:32:12+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -695,11 +647,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 0.64661,
+        "price": 0.64647,
         "range_today": 0.0076,
         "range_vs_adr": 1.315,
         "spike_flag": false,
-        "updated_at": "2026-12-15T00:27:13+09:00"
+        "updated_at": "2026-12-15T00:32:12+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -765,11 +717,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.66215,
+        "price": 1.66236,
         "range_today": 0.01479,
         "range_vs_adr": 1.221,
         "spike_flag": false,
-        "updated_at": "2026-12-15T00:27:13+09:00"
+        "updated_at": "2026-12-15T00:32:12+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -794,11 +746,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 2.00699,
+        "price": 2.00781,
         "range_today": 0.00796,
         "range_vs_adr": 0.678,
         "spike_flag": false,
-        "updated_at": "2026-12-15T00:27:13+09:00"
+        "updated_at": "2026-12-15T00:32:12+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -823,46 +775,16 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.55095,
+        "price": 1.55108,
         "range_today": 0.00498,
         "range_vs_adr": 0.638,
         "spike_flag": false,
-        "updated_at": "2026-12-15T00:27:13+09:00"
+        "updated_at": "2026-12-15T00:32:12+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
         "next_48h": [
-          {
-            "time_jst": "2026-12-14T22:30:00+09:00",
-            "currency": "CAD",
-            "impact": "High",
-            "title": "CPI m/m",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
-          {
-            "time_jst": "2026-12-14T22:30:00+09:00",
-            "currency": "CAD",
-            "impact": "High",
-            "title": "Median CPI y/y",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
-          {
-            "time_jst": "2026-12-14T22:30:00+09:00",
-            "currency": "CAD",
-            "impact": "High",
-            "title": "Trimmed CPI y/y",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
           {
             "time_jst": "2026-12-16T04:20:00+09:00",
             "currency": "CAD",
@@ -873,6 +795,18 @@
             ],
             "window_start_jst": "2026-12-15T16:20:00+09:00",
             "window_end_jst": "2026-12-16T06:20:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-17T00:30:00+09:00",
+            "currency": "USD",
+            "impact": "Low",
+            "title": "Crude Oil Inventories",
+            "types": [
+              "oil"
+            ],
+            "window_start_jst": "2026-12-16T12:30:00+09:00",
+            "window_end_jst": "2026-12-17T01:30:00+09:00",
             "gating": true
           }
         ]
