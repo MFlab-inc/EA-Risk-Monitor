@@ -1,10 +1,10 @@
 {
   "meta": {
     "schema_version": "1.0",
-    "generated_daily": "2026-12-16T01:01:19+09:00",
+    "generated_daily": "2026-12-16T07:20:27+09:00",
     "generated_intraday": "2026-12-16T07:07:15+09:00",
-    "generated_calendar": "2026-12-16T07:07:15+09:00",
-    "session_date": "2026-12-14",
+    "generated_calendar": "2026-12-16T07:20:27+09:00",
+    "session_date": "2026-12-15",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
       "_note": "すべて仮置き(2026-07-19時点)。Phase 3の月次分析パイプラインで実測後に確定する(2段階方式)。",
@@ -77,9 +77,9 @@
   },
   "market": {
     "dxy": {
-      "value": 105.82,
-      "change": -0.1,
-      "change_pct": -0.09
+      "value": 105.8,
+      "change": -0.12,
+      "change_pct": -0.12
     },
     "us10y": {
       "value": 4.839,
@@ -95,13 +95,13 @@
   "pairs": {
     "GBPJPY": {
       "data_ok": true,
-      "session_date": "2026-12-14",
-      "close": 207.929,
-      "atr14": 1.321,
-      "atr_pct": 0.635,
-      "adr20": 1.383,
-      "rv20": 6.81,
-      "atr_pct_percentile_250": 47.6,
+      "session_date": "2026-12-15",
+      "close": 207.916,
+      "atr14": 1.273,
+      "atr_pct": 0.612,
+      "adr20": 1.362,
+      "rv20": 6.78,
+      "atr_pct_percentile_250": 40.4,
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
@@ -207,13 +207,13 @@
     },
     "AUDCAD": {
       "data_ok": true,
-      "session_date": "2026-12-14",
-      "close": 0.93162,
-      "atr14": 0.00689,
-      "atr_pct": 0.74,
-      "adr20": 0.00706,
-      "rv20": 7.29,
-      "atr_pct_percentile_250": 82,
+      "session_date": "2026-12-15",
+      "close": 0.92851,
+      "atr14": 0.00679,
+      "atr_pct": 0.731,
+      "adr20": 0.00714,
+      "rv20": 7.31,
+      "atr_pct_percentile_250": 80.4,
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
@@ -259,12 +259,12 @@
     },
     "EURGBP": {
       "data_ok": true,
-      "session_date": "2026-12-14",
-      "close": 0.83612,
-      "atr14": 0.00293,
-      "atr_pct": 0.351,
+      "session_date": "2026-12-15",
+      "close": 0.83835,
+      "atr14": 0.00294,
+      "atr_pct": 0.35,
       "adr20": 0.00294,
-      "rv20": 2.85,
+      "rv20": 2.9,
       "atr_pct_percentile_250": 48,
       "percentile_window": 250,
       "regime": "normal",
@@ -373,13 +373,13 @@
     },
     "EURUSD": {
       "data_ok": true,
-      "session_date": "2026-12-14",
-      "close": 1.07427,
-      "atr14": 0.00696,
-      "atr_pct": 0.648,
-      "adr20": 0.00673,
-      "rv20": 5.84,
-      "atr_pct_percentile_250": 87.2,
+      "session_date": "2026-12-15",
+      "close": 1.07743,
+      "atr14": 0.00685,
+      "atr_pct": 0.636,
+      "adr20": 0.00672,
+      "rv20": 6,
+      "atr_pct_percentile_250": 83.6,
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
@@ -461,13 +461,13 @@
     },
     "USDCAD": {
       "data_ok": true,
-      "session_date": "2026-12-14",
-      "close": 1.44239,
-      "atr14": 0.00765,
-      "atr_pct": 0.531,
-      "adr20": 0.00744,
-      "rv20": 5.33,
-      "atr_pct_percentile_250": 98.8,
+      "session_date": "2026-12-15",
+      "close": 1.44079,
+      "atr14": 0.00746,
+      "atr_pct": 0.518,
+      "adr20": 0.00747,
+      "rv20": 5.35,
+      "atr_pct_percentile_250": 95.2,
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
@@ -525,13 +525,13 @@
     },
     "USDJPY": {
       "data_ok": true,
-      "session_date": "2026-12-14",
-      "close": 161.83,
-      "atr14": 0.848,
-      "atr_pct": 0.524,
-      "adr20": 0.816,
-      "rv20": 4.93,
-      "atr_pct_percentile_250": 20,
+      "session_date": "2026-12-15",
+      "close": 161.772,
+      "atr14": 0.819,
+      "atr_pct": 0.506,
+      "adr20": 0.801,
+      "rv20": 4.91,
+      "atr_pct_percentile_250": 18.8,
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
@@ -576,13 +576,13 @@
     },
     "XAUUSD": {
       "data_ok": true,
-      "session_date": "2026-12-14",
-      "close": 3663.79,
-      "atr14": 104.6,
-      "atr_pct": 2.855,
-      "adr20": 112.01,
-      "rv20": 30.67,
-      "atr_pct_percentile_250": 76.8,
+      "session_date": "2026-12-15",
+      "close": 3715.01,
+      "atr14": 102.21,
+      "atr_pct": 2.751,
+      "adr20": 112.82,
+      "rv20": 31.21,
+      "atr_pct_percentile_250": 68,
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
@@ -626,13 +626,13 @@
     },
     "AUDNZD": {
       "data_ok": true,
-      "session_date": "2026-12-14",
-      "close": 1.20749,
-      "atr14": 0.00813,
-      "atr_pct": 0.673,
-      "adr20": 0.00846,
-      "rv20": 5.89,
-      "atr_pct_percentile_250": 97.6,
+      "session_date": "2026-12-15",
+      "close": 1.20076,
+      "atr14": 0.00818,
+      "atr_pct": 0.681,
+      "adr20": 0.00863,
+      "rv20": 6.14,
+      "atr_pct_percentile_250": 99.6,
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
@@ -688,15 +688,15 @@
     },
     "AUDUSD": {
       "data_ok": true,
-      "session_date": "2026-12-14",
-      "close": 0.64589,
-      "atr14": 0.006,
-      "atr_pct": 0.93,
-      "adr20": 0.00593,
-      "rv20": 7.4,
-      "atr_pct_percentile_250": 82.8,
+      "session_date": "2026-12-15",
+      "close": 0.64442,
+      "atr14": 0.00581,
+      "atr_pct": 0.902,
+      "adr20": 0.00594,
+      "rv20": 7.39,
+      "atr_pct_percentile_250": 77.6,
       "percentile_window": 250,
-      "regime": "highvol",
+      "regime": "caution",
       "intraday": {
         "price": 0.64401,
         "range_today": 0.00101,
@@ -751,24 +751,22 @@
         ]
       },
       "flags": {
-        "no_new_grid": true,
+        "no_new_grid": false,
         "halt_all_new": false,
-        "reasons": [
-          "regime:highvol"
-        ]
+        "reasons": []
       }
     },
     "EURAUD": {
       "data_ok": true,
-      "session_date": "2026-12-14",
-      "close": 1.66326,
-      "atr14": 0.01196,
-      "atr_pct": 0.719,
-      "adr20": 0.01247,
-      "rv20": 6.93,
-      "atr_pct_percentile_250": 80.8,
+      "session_date": "2026-12-15",
+      "close": 1.67201,
+      "atr14": 0.01197,
+      "atr_pct": 0.716,
+      "adr20": 0.01276,
+      "rv20": 7.1,
+      "atr_pct_percentile_250": 78.4,
       "percentile_window": 250,
-      "regime": "highvol",
+      "regime": "caution",
       "intraday": {
         "price": 1.67234,
         "range_today": 0.00232,
@@ -839,22 +837,20 @@
         ]
       },
       "flags": {
-        "no_new_grid": true,
+        "no_new_grid": false,
         "halt_all_new": false,
-        "reasons": [
-          "regime:highvol"
-        ]
+        "reasons": []
       }
     },
     "EURNZD": {
       "data_ok": true,
-      "session_date": "2026-12-14",
-      "close": 2.00827,
-      "atr14": 0.01194,
-      "atr_pct": 0.594,
-      "adr20": 0.01159,
-      "rv20": 4.06,
-      "atr_pct_percentile_250": 41.2,
+      "session_date": "2026-12-15",
+      "close": 2.0076,
+      "atr14": 0.01162,
+      "atr_pct": 0.579,
+      "adr20": 0.01155,
+      "rv20": 4.05,
+      "atr_pct_percentile_250": 27.6,
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
@@ -924,13 +920,13 @@
     },
     "EURCAD": {
       "data_ok": true,
-      "session_date": "2026-12-14",
-      "close": 1.54943,
-      "atr14": 0.00798,
-      "atr_pct": 0.515,
-      "adr20": 0.00781,
-      "rv20": 4.72,
-      "atr_pct_percentile_250": 87.6,
+      "session_date": "2026-12-15",
+      "close": 1.55241,
+      "atr14": 0.00784,
+      "atr_pct": 0.505,
+      "adr20": 0.00779,
+      "rv20": 4.81,
+      "atr_pct_percentile_250": 83.2,
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
