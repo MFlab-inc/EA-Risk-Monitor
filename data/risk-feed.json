@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-16T01:01:19+09:00",
-    "generated_intraday": "2026-12-16T06:07:11+09:00",
-    "generated_calendar": "2026-12-16T06:07:11+09:00",
+    "generated_intraday": "2026-12-16T06:22:16+09:00",
+    "generated_calendar": "2026-12-16T06:22:16+09:00",
     "session_date": "2026-12-14",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -77,9 +77,9 @@
   },
   "market": {
     "dxy": {
-      "value": 105.77,
-      "change": -0.15,
-      "change_pct": -0.14
+      "value": 105.75,
+      "change": -0.17,
+      "change_pct": -0.16
     },
     "us10y": {
       "value": 4.839,
@@ -87,9 +87,9 @@
       "change_pct": -0.41
     },
     "vix": {
-      "value": 25.05,
-      "change": 0.44,
-      "change_pct": 1.79
+      "value": 25.3,
+      "change": 0.69,
+      "change_pct": 2.8
     }
   },
   "pairs": {
@@ -105,11 +105,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 207.846,
+        "price": 207.868,
         "range_today": 0.117,
         "range_vs_adr": 0.085,
         "spike_flag": false,
-        "updated_at": "2026-12-16T06:07:11+09:00"
+        "updated_at": "2026-12-16T06:22:16+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -217,40 +217,16 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 0.92801,
+        "price": 0.92808,
         "range_today": 0.00081,
         "range_vs_adr": 0.115,
         "spike_flag": false,
-        "updated_at": "2026-12-16T06:07:11+09:00"
+        "updated_at": "2026-12-16T06:22:16+09:00"
       },
       "events": {
-        "in_event_window": true,
-        "active": [
-          {
-            "time_jst": "2026-12-16T04:20:00+09:00",
-            "currency": "CAD",
-            "impact": "Medium",
-            "title": "BOC Gov Macklem Speaks",
-            "types": [
-              "boc"
-            ],
-            "window_start_jst": "2026-12-15T16:20:00+09:00",
-            "window_end_jst": "2026-12-16T06:20:00+09:00"
-          }
-        ],
+        "in_event_window": false,
+        "active": [],
         "next_48h": [
-          {
-            "time_jst": "2026-12-16T04:20:00+09:00",
-            "currency": "CAD",
-            "impact": "Medium",
-            "title": "BOC Gov Macklem Speaks",
-            "types": [
-              "boc"
-            ],
-            "window_start_jst": "2026-12-15T16:20:00+09:00",
-            "window_end_jst": "2026-12-16T06:20:00+09:00",
-            "gating": true
-          },
           {
             "time_jst": "2026-12-17T09:30:00+09:00",
             "currency": "AUD",
@@ -277,8 +253,7 @@
         "no_new_grid": true,
         "halt_all_new": false,
         "reasons": [
-          "regime:highvol",
-          "event:BOC Gov Macklem Speaks"
+          "regime:highvol"
         ]
       }
     },
@@ -294,11 +269,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 0.83828,
+        "price": 0.8384,
         "range_today": 0.00035,
         "range_vs_adr": 0.119,
         "spike_flag": false,
-        "updated_at": "2026-12-16T06:07:11+09:00"
+        "updated_at": "2026-12-16T06:22:16+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -408,11 +383,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.07697,
+        "price": 1.07732,
         "range_today": 0.00078,
         "range_vs_adr": 0.116,
         "spike_flag": false,
-        "updated_at": "2026-12-16T06:07:11+09:00"
+        "updated_at": "2026-12-16T06:22:16+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -496,40 +471,16 @@
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
-        "price": 1.4418,
+        "price": 1.44187,
         "range_today": 0.00147,
         "range_vs_adr": 0.198,
         "spike_flag": false,
-        "updated_at": "2026-12-16T06:07:11+09:00"
+        "updated_at": "2026-12-16T06:22:16+09:00"
       },
       "events": {
-        "in_event_window": true,
-        "active": [
-          {
-            "time_jst": "2026-12-16T04:20:00+09:00",
-            "currency": "CAD",
-            "impact": "Medium",
-            "title": "BOC Gov Macklem Speaks",
-            "types": [
-              "boc"
-            ],
-            "window_start_jst": "2026-12-15T16:20:00+09:00",
-            "window_end_jst": "2026-12-16T06:20:00+09:00"
-          }
-        ],
+        "in_event_window": false,
+        "active": [],
         "next_48h": [
-          {
-            "time_jst": "2026-12-16T04:20:00+09:00",
-            "currency": "CAD",
-            "impact": "Medium",
-            "title": "BOC Gov Macklem Speaks",
-            "types": [
-              "boc"
-            ],
-            "window_start_jst": "2026-12-15T16:20:00+09:00",
-            "window_end_jst": "2026-12-16T06:20:00+09:00",
-            "gating": true
-          },
           {
             "time_jst": "2026-12-16T22:30:00+09:00",
             "currency": "USD",
@@ -568,8 +519,7 @@
         "no_new_grid": true,
         "halt_all_new": true,
         "reasons": [
-          "regime:extreme",
-          "event:BOC Gov Macklem Speaks"
+          "regime:extreme"
         ]
       }
     },
@@ -585,11 +535,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 161.78,
+        "price": 161.774,
         "range_today": 0.054,
         "range_vs_adr": 0.066,
         "spike_flag": false,
-        "updated_at": "2026-12-16T06:07:11+09:00"
+        "updated_at": "2026-12-16T06:22:16+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -636,11 +586,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 3705.82,
+        "price": 3709.1,
         "range_today": 20.37,
         "range_vs_adr": 0.182,
         "spike_flag": false,
-        "updated_at": "2026-12-16T06:07:11+09:00"
+        "updated_at": "2026-12-16T06:22:16+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -686,11 +636,11 @@
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
-        "price": 1.19966,
-        "range_today": 0.00116,
-        "range_vs_adr": 0.137,
+        "price": 1.19935,
+        "range_today": 0.00141,
+        "range_vs_adr": 0.167,
         "spike_flag": false,
-        "updated_at": "2026-12-16T06:07:11+09:00"
+        "updated_at": "2026-12-16T06:22:16+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -748,11 +698,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 0.64369,
+        "price": 0.64366,
         "range_today": 0.00095,
         "range_vs_adr": 0.16,
         "spike_flag": false,
-        "updated_at": "2026-12-16T06:07:11+09:00"
+        "updated_at": "2026-12-16T06:22:16+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -820,11 +770,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.6732,
-        "range_today": 0.0019,
-        "range_vs_adr": 0.152,
+        "price": 1.67376,
+        "range_today": 0.00228,
+        "range_vs_adr": 0.183,
         "spike_flag": false,
-        "updated_at": "2026-12-16T06:07:11+09:00"
+        "updated_at": "2026-12-16T06:22:16+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -908,11 +858,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 2.00716,
+        "price": 2.00737,
         "range_today": 0.00151,
         "range_vs_adr": 0.13,
         "spike_flag": false,
-        "updated_at": "2026-12-16T06:07:11+09:00"
+        "updated_at": "2026-12-16T06:22:16+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -984,40 +934,16 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.55272,
-        "range_today": 0.00098,
-        "range_vs_adr": 0.125,
+        "price": 1.5534,
+        "range_today": 0.00143,
+        "range_vs_adr": 0.183,
         "spike_flag": false,
-        "updated_at": "2026-12-16T06:07:11+09:00"
+        "updated_at": "2026-12-16T06:22:16+09:00"
       },
       "events": {
-        "in_event_window": true,
-        "active": [
-          {
-            "time_jst": "2026-12-16T04:20:00+09:00",
-            "currency": "CAD",
-            "impact": "Medium",
-            "title": "BOC Gov Macklem Speaks",
-            "types": [
-              "boc"
-            ],
-            "window_start_jst": "2026-12-15T16:20:00+09:00",
-            "window_end_jst": "2026-12-16T06:20:00+09:00"
-          }
-        ],
+        "in_event_window": false,
+        "active": [],
         "next_48h": [
-          {
-            "time_jst": "2026-12-16T04:20:00+09:00",
-            "currency": "CAD",
-            "impact": "Medium",
-            "title": "BOC Gov Macklem Speaks",
-            "types": [
-              "boc"
-            ],
-            "window_start_jst": "2026-12-15T16:20:00+09:00",
-            "window_end_jst": "2026-12-16T06:20:00+09:00",
-            "gating": true
-          },
           {
             "time_jst": "2026-12-17T00:30:00+09:00",
             "currency": "USD",
@@ -1072,8 +998,7 @@
         "no_new_grid": true,
         "halt_all_new": false,
         "reasons": [
-          "regime:highvol",
-          "event:BOC Gov Macklem Speaks"
+          "regime:highvol"
         ]
       }
     }
