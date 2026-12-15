@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-15T07:20:33+09:00",
-    "generated_intraday": "2026-12-15T22:07:11+09:00",
-    "generated_calendar": "2026-12-15T22:07:11+09:00",
+    "generated_intraday": "2026-12-15T22:22:12+09:00",
+    "generated_calendar": "2026-12-15T22:22:12+09:00",
     "session_date": "2026-12-14",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -77,9 +77,9 @@
   },
   "market": {
     "dxy": {
-      "value": 106.03,
-      "change": 0.11,
-      "change_pct": 0.1
+      "value": 106.04,
+      "change": 0.12,
+      "change_pct": 0.11
     },
     "us10y": {
       "value": 4.859,
@@ -87,9 +87,9 @@
       "change_pct": -0.49
     },
     "vix": {
-      "value": 23.36,
-      "change": -1.25,
-      "change_pct": -5.08
+      "value": 23.3,
+      "change": -1.31,
+      "change_pct": -5.32
     }
   },
   "pairs": {
@@ -105,11 +105,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 207.865,
+        "price": 207.807,
         "range_today": 0.533,
         "range_vs_adr": 0.386,
         "spike_flag": false,
-        "updated_at": "2026-12-15T22:07:11+09:00"
+        "updated_at": "2026-12-15T22:22:12+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -223,11 +223,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 0.9298,
+        "price": 0.92975,
         "range_today": 0.00316,
         "range_vs_adr": 0.448,
         "spike_flag": false,
-        "updated_at": "2026-12-15T22:07:11+09:00"
+        "updated_at": "2026-12-15T22:22:12+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -300,11 +300,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 0.83665,
+        "price": 0.83696,
         "range_today": 0.002,
         "range_vs_adr": 0.68,
         "spike_flag": false,
-        "updated_at": "2026-12-15T22:07:11+09:00"
+        "updated_at": "2026-12-15T22:22:12+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -357,6 +357,30 @@
             "window_start_jst": "2026-12-17T15:00:00+09:00",
             "window_end_jst": "2026-12-17T22:00:00+09:00",
             "gating": true
+          },
+          {
+            "time_jst": "2026-12-17T22:15:00+09:00",
+            "currency": "EUR",
+            "impact": "High",
+            "title": "Main Refinancing Rate",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-12-17T16:15:00+09:00",
+            "window_end_jst": "2026-12-17T23:15:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-17T22:15:00+09:00",
+            "currency": "EUR",
+            "impact": "High",
+            "title": "Monetary Policy Statement",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-12-17T16:15:00+09:00",
+            "window_end_jst": "2026-12-17T23:15:00+09:00",
+            "gating": true
           }
         ]
       },
@@ -378,11 +402,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.07316,
+        "price": 1.07323,
         "range_today": 0.00232,
         "range_vs_adr": 0.345,
         "spike_flag": false,
-        "updated_at": "2026-12-15T22:07:11+09:00"
+        "updated_at": "2026-12-15T22:22:12+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -427,6 +451,30 @@
             "window_start_jst": null,
             "window_end_jst": null,
             "gating": false
+          },
+          {
+            "time_jst": "2026-12-17T22:15:00+09:00",
+            "currency": "EUR",
+            "impact": "High",
+            "title": "Main Refinancing Rate",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-12-17T10:15:00+09:00",
+            "window_end_jst": "2026-12-18T00:15:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-17T22:15:00+09:00",
+            "currency": "EUR",
+            "impact": "High",
+            "title": "Monetary Policy Statement",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-12-17T10:15:00+09:00",
+            "window_end_jst": "2026-12-18T00:15:00+09:00",
+            "gating": true
           }
         ]
       },
@@ -450,11 +498,11 @@
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
-        "price": 1.44295,
+        "price": 1.44283,
         "range_today": 0.0033,
         "range_vs_adr": 0.444,
         "spike_flag": false,
-        "updated_at": "2026-12-15T22:07:11+09:00"
+        "updated_at": "2026-12-15T22:22:12+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -559,11 +607,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 162.06,
+        "price": 162.041,
         "range_today": 0.387,
         "range_vs_adr": 0.474,
         "spike_flag": false,
-        "updated_at": "2026-12-15T22:07:11+09:00"
+        "updated_at": "2026-12-15T22:22:12+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -630,11 +678,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 3708.57,
-        "range_today": 56.87,
-        "range_vs_adr": 0.508,
+        "price": 3710.96,
+        "range_today": 57.26,
+        "range_vs_adr": 0.511,
         "spike_flag": false,
-        "updated_at": "2026-12-15T22:07:11+09:00"
+        "updated_at": "2026-12-15T22:22:12+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -700,11 +748,11 @@
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
-        "price": 1.20371,
-        "range_today": 0.00554,
-        "range_vs_adr": 0.655,
+        "price": 1.20392,
+        "range_today": 0.00556,
+        "range_vs_adr": 0.657,
         "spike_flag": false,
-        "updated_at": "2026-12-15T22:07:11+09:00"
+        "updated_at": "2026-12-15T22:22:12+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -762,11 +810,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 0.64435,
+        "price": 0.64439,
         "range_today": 0.00272,
         "range_vs_adr": 0.459,
         "spike_flag": false,
-        "updated_at": "2026-12-15T22:07:11+09:00"
+        "updated_at": "2026-12-15T22:22:12+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -854,11 +902,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.66549,
+        "price": 1.66578,
         "range_today": 0.00679,
         "range_vs_adr": 0.545,
         "spike_flag": false,
-        "updated_at": "2026-12-15T22:07:11+09:00"
+        "updated_at": "2026-12-15T22:22:12+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -883,6 +931,30 @@
             "window_start_jst": null,
             "window_end_jst": null,
             "gating": false
+          },
+          {
+            "time_jst": "2026-12-17T22:15:00+09:00",
+            "currency": "EUR",
+            "impact": "High",
+            "title": "Main Refinancing Rate",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-12-17T10:15:00+09:00",
+            "window_end_jst": "2026-12-18T00:15:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-17T22:15:00+09:00",
+            "currency": "EUR",
+            "impact": "High",
+            "title": "Monetary Policy Statement",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-12-17T10:15:00+09:00",
+            "window_end_jst": "2026-12-18T00:15:00+09:00",
+            "gating": true
           }
         ]
       },
@@ -906,11 +978,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 2.00483,
+        "price": 2.0054,
         "range_today": 0.00657,
         "range_vs_adr": 0.567,
         "spike_flag": false,
-        "updated_at": "2026-12-15T22:07:11+09:00"
+        "updated_at": "2026-12-15T22:22:12+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -925,6 +997,30 @@
             "window_start_jst": null,
             "window_end_jst": null,
             "gating": false
+          },
+          {
+            "time_jst": "2026-12-17T22:15:00+09:00",
+            "currency": "EUR",
+            "impact": "High",
+            "title": "Main Refinancing Rate",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-12-17T10:15:00+09:00",
+            "window_end_jst": "2026-12-18T00:15:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-17T22:15:00+09:00",
+            "currency": "EUR",
+            "impact": "High",
+            "title": "Monetary Policy Statement",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-12-17T10:15:00+09:00",
+            "window_end_jst": "2026-12-18T00:15:00+09:00",
+            "gating": true
           }
         ]
       },
@@ -946,11 +1042,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.54863,
+        "price": 1.54857,
         "range_today": 0.00336,
         "range_vs_adr": 0.43,
         "spike_flag": false,
-        "updated_at": "2026-12-15T22:07:11+09:00"
+        "updated_at": "2026-12-15T22:22:12+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -990,6 +1086,30 @@
             ],
             "window_start_jst": "2026-12-16T12:30:00+09:00",
             "window_end_jst": "2026-12-17T01:30:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-17T22:15:00+09:00",
+            "currency": "EUR",
+            "impact": "High",
+            "title": "Main Refinancing Rate",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-12-17T10:15:00+09:00",
+            "window_end_jst": "2026-12-18T00:15:00+09:00",
+            "gating": true
+          },
+          {
+            "time_jst": "2026-12-17T22:15:00+09:00",
+            "currency": "EUR",
+            "impact": "High",
+            "title": "Monetary Policy Statement",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-12-17T10:15:00+09:00",
+            "window_end_jst": "2026-12-18T00:15:00+09:00",
             "gating": true
           }
         ]
