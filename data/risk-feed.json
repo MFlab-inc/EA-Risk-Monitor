@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-16T18:50:45+09:00",
-    "generated_intraday": "2026-12-17T00:27:14+09:00",
-    "generated_calendar": "2026-12-17T00:27:14+09:00",
+    "generated_intraday": "2026-12-17T00:32:19+09:00",
+    "generated_calendar": "2026-12-17T00:32:19+09:00",
     "session_date": "2026-12-15",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -77,19 +77,19 @@
   },
   "market": {
     "dxy": {
-      "value": 106.41,
-      "change": 0.69,
-      "change_pct": 0.66
+      "value": 106.39,
+      "change": 0.67,
+      "change_pct": 0.64
     },
     "us10y": {
-      "value": 4.873,
-      "change": 0.034,
-      "change_pct": 0.7
+      "value": 4.871,
+      "change": 0.032,
+      "change_pct": 0.66
     },
     "vix": {
-      "value": 24.63,
-      "change": -0.77,
-      "change_pct": -3.03
+      "value": 24.71,
+      "change": -0.69,
+      "change_pct": -2.72
     }
   },
   "pairs": {
@@ -105,36 +105,16 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 206.807,
+        "price": 206.855,
         "range_today": 1.596,
         "range_vs_adr": 1.172,
         "spike_flag": false,
-        "updated_at": "2026-12-17T00:27:14+09:00"
+        "updated_at": "2026-12-17T00:32:19+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
         "next_48h": [
-          {
-            "time_jst": "2026-12-16T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Core Retail Sales m/m",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
-          {
-            "time_jst": "2026-12-16T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Retail Sales m/m",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
           {
             "time_jst": "2026-12-17T21:00:00+09:00",
             "currency": "GBP",
@@ -227,11 +207,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 0.92486,
+        "price": 0.92465,
         "range_today": 0.00455,
         "range_vs_adr": 0.637,
         "spike_flag": false,
-        "updated_at": "2026-12-17T00:27:14+09:00"
+        "updated_at": "2026-12-17T00:32:19+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -315,11 +295,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 0.83796,
+        "price": 0.83768,
         "range_today": 0.0034,
         "range_vs_adr": 1.156,
         "spike_flag": false,
-        "updated_at": "2026-12-17T00:27:14+09:00"
+        "updated_at": "2026-12-17T00:32:19+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -417,36 +397,16 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.06958,
+        "price": 1.06918,
         "range_today": 0.00905,
         "range_vs_adr": 1.347,
         "spike_flag": false,
-        "updated_at": "2026-12-17T00:27:14+09:00"
+        "updated_at": "2026-12-17T00:32:19+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
         "next_48h": [
-          {
-            "time_jst": "2026-12-16T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Core Retail Sales m/m",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
-          {
-            "time_jst": "2026-12-16T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Retail Sales m/m",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
           {
             "time_jst": "2026-12-17T22:15:00+09:00",
             "currency": "EUR",
@@ -505,11 +465,11 @@
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
-        "price": 1.44639,
+        "price": 1.44659,
         "range_today": 0.00704,
         "range_vs_adr": 0.942,
         "spike_flag": false,
-        "updated_at": "2026-12-17T00:27:14+09:00"
+        "updated_at": "2026-12-17T00:32:19+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -527,26 +487,6 @@
           }
         ],
         "next_48h": [
-          {
-            "time_jst": "2026-12-16T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Core Retail Sales m/m",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
-          {
-            "time_jst": "2026-12-16T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Retail Sales m/m",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
           {
             "time_jst": "2026-12-17T00:30:00+09:00",
             "currency": "USD",
@@ -582,36 +522,16 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 162.031,
+        "price": 162.061,
         "range_today": 0.514,
         "range_vs_adr": 0.642,
         "spike_flag": false,
-        "updated_at": "2026-12-17T00:27:14+09:00"
+        "updated_at": "2026-12-17T00:32:19+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
         "next_48h": [
-          {
-            "time_jst": "2026-12-16T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Core Retail Sales m/m",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
-          {
-            "time_jst": "2026-12-16T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Retail Sales m/m",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
           {
             "time_jst": "2026-12-18T12:30:00+09:00",
             "currency": "JPY",
@@ -669,37 +589,16 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 3632.24,
-        "range_today": 77.64,
-        "range_vs_adr": 0.688,
+        "price": 3631.71,
+        "range_today": 78.57,
+        "range_vs_adr": 0.696,
         "spike_flag": false,
-        "updated_at": "2026-12-17T00:27:14+09:00"
+        "updated_at": "2026-12-17T00:32:19+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
-        "next_48h": [
-          {
-            "time_jst": "2026-12-16T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Core Retail Sales m/m",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
-          {
-            "time_jst": "2026-12-16T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Retail Sales m/m",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          }
-        ]
+        "next_48h": []
       },
       "flags": {
         "no_new_grid": false,
@@ -719,11 +618,11 @@
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
-        "price": 1.19986,
+        "price": 1.19976,
         "range_today": 0.0037,
         "range_vs_adr": 0.429,
         "spike_flag": false,
-        "updated_at": "2026-12-17T00:27:14+09:00"
+        "updated_at": "2026-12-17T00:32:19+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -781,36 +680,16 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 0.63943,
+        "price": 0.63921,
         "range_today": 0.00533,
         "range_vs_adr": 0.897,
         "spike_flag": false,
-        "updated_at": "2026-12-17T00:27:14+09:00"
+        "updated_at": "2026-12-17T00:32:19+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
         "next_48h": [
-          {
-            "time_jst": "2026-12-16T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Core Retail Sales m/m",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
-          {
-            "time_jst": "2026-12-16T22:30:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "Retail Sales m/m",
-            "types": [],
-            "window_start_jst": null,
-            "window_end_jst": null,
-            "gating": false
-          },
           {
             "time_jst": "2026-12-17T09:30:00+09:00",
             "currency": "AUD",
@@ -887,11 +766,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.67267,
+        "price": 1.67275,
         "range_today": 0.0063,
         "range_vs_adr": 0.494,
         "spike_flag": false,
-        "updated_at": "2026-12-17T00:27:14+09:00"
+        "updated_at": "2026-12-17T00:32:19+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -973,11 +852,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 2.00694,
+        "price": 2.00686,
         "range_today": 0.00902,
         "range_vs_adr": 0.781,
         "spike_flag": false,
-        "updated_at": "2026-12-17T00:27:14+09:00"
+        "updated_at": "2026-12-17T00:32:19+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -1049,11 +928,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.54694,
+        "price": 1.5467,
         "range_today": 0.00849,
         "range_vs_adr": 1.09,
         "spike_flag": false,
-        "updated_at": "2026-12-17T00:27:14+09:00"
+        "updated_at": "2026-12-17T00:32:19+09:00"
       },
       "events": {
         "in_event_window": true,
