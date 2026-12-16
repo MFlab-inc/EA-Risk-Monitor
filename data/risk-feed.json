@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-16T07:20:27+09:00",
-    "generated_intraday": "2026-12-16T15:27:10+09:00",
-    "generated_calendar": "2026-12-16T15:27:10+09:00",
+    "generated_intraday": "2026-12-16T15:32:09+09:00",
+    "generated_calendar": "2026-12-16T15:32:09+09:00",
     "session_date": "2026-12-15",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -77,8 +77,8 @@
   },
   "market": {
     "dxy": {
-      "value": 106.01,
-      "change": 0.09,
+      "value": 106.02,
+      "change": 0.1,
       "change_pct": 0.09
     },
     "us10y": {
@@ -105,11 +105,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 207.639,
+        "price": 207.644,
         "range_today": 0.536,
         "range_vs_adr": 0.393,
         "spike_flag": false,
-        "updated_at": "2026-12-16T15:27:10+09:00"
+        "updated_at": "2026-12-16T15:32:09+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -218,6 +218,18 @@
             "window_start_jst": "2026-12-17T12:30:00+09:00",
             "window_end_jst": "2026-12-18T14:30:00+09:00",
             "gating": true
+          },
+          {
+            "time_jst": "2026-12-18T15:30:00+09:00",
+            "currency": "JPY",
+            "impact": "High",
+            "title": "BOJ Press Conference",
+            "types": [
+              "boj"
+            ],
+            "window_start_jst": "2026-12-17T15:30:00+09:00",
+            "window_end_jst": "2026-12-18T17:30:00+09:00",
+            "gating": true
           }
         ]
       },
@@ -241,11 +253,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 0.92701,
+        "price": 0.92686,
         "range_today": 0.00248,
         "range_vs_adr": 0.347,
         "spike_flag": false,
-        "updated_at": "2026-12-16T15:27:10+09:00"
+        "updated_at": "2026-12-16T15:32:09+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -294,6 +306,18 @@
             "window_start_jst": "2026-12-17T12:30:00+09:00",
             "window_end_jst": "2026-12-18T14:30:00+09:00",
             "gating": true
+          },
+          {
+            "time_jst": "2026-12-18T15:30:00+09:00",
+            "currency": "JPY",
+            "impact": "High",
+            "title": "BOJ Press Conference",
+            "types": [
+              "boj"
+            ],
+            "window_start_jst": "2026-12-17T15:30:00+09:00",
+            "window_end_jst": "2026-12-18T17:30:00+09:00",
+            "gating": true
           }
         ]
       },
@@ -317,11 +341,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 0.83794,
+        "price": 0.838,
         "range_today": 0.0019,
         "range_vs_adr": 0.646,
         "spike_flag": false,
-        "updated_at": "2026-12-16T15:27:10+09:00"
+        "updated_at": "2026-12-16T15:32:09+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -431,11 +455,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.07378,
+        "price": 1.07391,
         "range_today": 0.00417,
         "range_vs_adr": 0.621,
         "spike_flag": false,
-        "updated_at": "2026-12-16T15:27:10+09:00"
+        "updated_at": "2026-12-16T15:32:09+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -519,11 +543,11 @@
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
-        "price": 1.44452,
+        "price": 1.44446,
         "range_today": 0.00442,
         "range_vs_adr": 0.592,
         "spike_flag": false,
-        "updated_at": "2026-12-16T15:27:10+09:00"
+        "updated_at": "2026-12-16T15:32:09+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -596,11 +620,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 162.028,
+        "price": 162.035,
         "range_today": 0.348,
         "range_vs_adr": 0.435,
         "spike_flag": false,
-        "updated_at": "2026-12-16T15:27:10+09:00"
+        "updated_at": "2026-12-16T15:32:09+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -649,6 +673,18 @@
             "window_start_jst": "2026-12-17T12:30:00+09:00",
             "window_end_jst": "2026-12-18T14:30:00+09:00",
             "gating": true
+          },
+          {
+            "time_jst": "2026-12-18T15:30:00+09:00",
+            "currency": "JPY",
+            "impact": "High",
+            "title": "BOJ Press Conference",
+            "types": [
+              "boj"
+            ],
+            "window_start_jst": "2026-12-17T15:30:00+09:00",
+            "window_end_jst": "2026-12-18T17:30:00+09:00",
+            "gating": true
           }
         ]
       },
@@ -671,11 +707,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 3680.62,
+        "price": 3679.2,
         "range_today": 52.21,
         "range_vs_adr": 0.463,
         "spike_flag": false,
-        "updated_at": "2026-12-16T15:27:10+09:00"
+        "updated_at": "2026-12-16T15:32:09+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -721,11 +757,11 @@
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
-        "price": 1.20063,
+        "price": 1.20057,
         "range_today": 0.00368,
         "range_vs_adr": 0.426,
         "spike_flag": false,
-        "updated_at": "2026-12-16T15:27:10+09:00"
+        "updated_at": "2026-12-16T15:32:09+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -783,11 +819,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 0.64176,
+        "price": 0.64168,
         "range_today": 0.00305,
         "range_vs_adr": 0.513,
         "spike_flag": false,
-        "updated_at": "2026-12-16T15:27:10+09:00"
+        "updated_at": "2026-12-16T15:32:09+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -856,6 +892,18 @@
             "window_start_jst": "2026-12-17T12:30:00+09:00",
             "window_end_jst": "2026-12-18T14:30:00+09:00",
             "gating": true
+          },
+          {
+            "time_jst": "2026-12-18T15:30:00+09:00",
+            "currency": "JPY",
+            "impact": "High",
+            "title": "BOJ Press Conference",
+            "types": [
+              "boj"
+            ],
+            "window_start_jst": "2026-12-17T15:30:00+09:00",
+            "window_end_jst": "2026-12-18T17:30:00+09:00",
+            "gating": true
           }
         ]
       },
@@ -877,11 +925,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.6733,
+        "price": 1.67369,
         "range_today": 0.00579,
         "range_vs_adr": 0.454,
         "spike_flag": false,
-        "updated_at": "2026-12-16T15:27:10+09:00"
+        "updated_at": "2026-12-16T15:32:09+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -963,11 +1011,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 2.00898,
+        "price": 2.00925,
         "range_today": 0.00558,
         "range_vs_adr": 0.483,
         "spike_flag": false,
-        "updated_at": "2026-12-16T15:27:10+09:00"
+        "updated_at": "2026-12-16T15:32:09+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -1039,11 +1087,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.55108,
+        "price": 1.55109,
         "range_today": 0.00423,
         "range_vs_adr": 0.543,
         "spike_flag": false,
-        "updated_at": "2026-12-16T15:27:10+09:00"
+        "updated_at": "2026-12-16T15:32:09+09:00"
       },
       "events": {
         "in_event_window": true,
