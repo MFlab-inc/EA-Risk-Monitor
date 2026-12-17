@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-17T11:25:33+09:00",
-    "generated_intraday": "2026-12-18T00:37:13+09:00",
-    "generated_calendar": "2026-12-18T00:37:13+09:00",
+    "generated_intraday": "2026-12-18T00:54:33+09:00",
+    "generated_calendar": "2026-12-18T00:54:33+09:00",
     "session_date": "2026-12-16",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -77,19 +77,19 @@
   },
   "market": {
     "dxy": {
-      "value": 106.3,
+      "value": 106.31,
       "change": -0.32,
       "change_pct": -0.3
     },
     "us10y": {
-      "value": 4.967,
-      "change": 0.072,
-      "change_pct": 1.47
+      "value": 4.959,
+      "change": 0.064,
+      "change_pct": 1.31
     },
     "vix": {
-      "value": 21.29,
-      "change": -2.48,
-      "change_pct": -10.43
+      "value": 21.26,
+      "change": -2.51,
+      "change_pct": -10.56
     }
   },
   "pairs": {
@@ -105,11 +105,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 205.567,
+        "price": 205.938,
         "range_today": 1.812,
         "range_vs_adr": 1.331,
         "spike_flag": false,
-        "updated_at": "2026-12-18T00:37:13+09:00"
+        "updated_at": "2026-12-18T00:54:33+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -209,11 +209,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 0.92893,
+        "price": 0.92897,
         "range_today": 0.00555,
         "range_vs_adr": 0.763,
         "spike_flag": false,
-        "updated_at": "2026-12-18T00:37:13+09:00"
+        "updated_at": "2026-12-18T00:54:33+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -313,29 +313,16 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 0.84085,
+        "price": 0.83957,
         "range_today": 0.00587,
         "range_vs_adr": 1.957,
         "spike_flag": true,
-        "updated_at": "2026-12-18T00:37:13+09:00"
+        "updated_at": "2026-12-18T00:54:33+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
-        "next_48h": [
-          {
-            "time_jst": "2026-12-17T22:45:00+09:00",
-            "currency": "EUR",
-            "impact": "High",
-            "title": "ECB Press Conference",
-            "types": [
-              "ecb"
-            ],
-            "window_start_jst": "2026-12-17T16:45:00+09:00",
-            "window_end_jst": "2026-12-17T23:45:00+09:00",
-            "gating": true
-          }
-        ]
+        "next_48h": []
       },
       "flags": {
         "no_new_grid": true,
@@ -357,48 +344,22 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.07044,
+        "price": 1.0702,
         "range_today": 0.00558,
         "range_vs_adr": 0.794,
         "spike_flag": false,
-        "updated_at": "2026-12-18T00:37:13+09:00"
+        "updated_at": "2026-12-18T00:54:33+09:00"
       },
       "events": {
-        "in_event_window": true,
-        "active": [
-          {
-            "time_jst": "2026-12-17T22:45:00+09:00",
-            "currency": "EUR",
-            "impact": "High",
-            "title": "ECB Press Conference",
-            "types": [
-              "ecb"
-            ],
-            "window_start_jst": "2026-12-17T10:45:00+09:00",
-            "window_end_jst": "2026-12-18T00:45:00+09:00"
-          }
-        ],
-        "next_48h": [
-          {
-            "time_jst": "2026-12-17T22:45:00+09:00",
-            "currency": "EUR",
-            "impact": "High",
-            "title": "ECB Press Conference",
-            "types": [
-              "ecb"
-            ],
-            "window_start_jst": "2026-12-17T10:45:00+09:00",
-            "window_end_jst": "2026-12-18T00:45:00+09:00",
-            "gating": true
-          }
-        ]
+        "in_event_window": false,
+        "active": [],
+        "next_48h": []
       },
       "flags": {
         "no_new_grid": true,
         "halt_all_new": false,
         "reasons": [
-          "regime:highvol",
-          "event:ECB Press Conference"
+          "regime:highvol"
         ]
       }
     },
@@ -414,11 +375,11 @@
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
-        "price": 1.44567,
+        "price": 1.44516,
         "range_today": 0.00499,
         "range_vs_adr": 0.656,
         "spike_flag": false,
-        "updated_at": "2026-12-18T00:37:13+09:00"
+        "updated_at": "2026-12-18T00:54:33+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -445,11 +406,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 161.48,
+        "price": 161.558,
         "range_today": 1.192,
         "range_vs_adr": 1.483,
         "spike_flag": false,
-        "updated_at": "2026-12-18T00:37:13+09:00"
+        "updated_at": "2026-12-18T00:54:33+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -553,11 +514,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 3670.6,
+        "price": 3675.63,
         "range_today": 54.84,
         "range_vs_adr": 0.484,
         "spike_flag": false,
-        "updated_at": "2026-12-18T00:37:13+09:00"
+        "updated_at": "2026-12-18T00:54:33+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -582,11 +543,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.20721,
-        "range_today": 0.00898,
-        "range_vs_adr": 1.047,
+        "price": 1.20746,
+        "range_today": 0.00975,
+        "range_vs_adr": 1.136,
         "spike_flag": false,
-        "updated_at": "2026-12-18T00:37:13+09:00"
+        "updated_at": "2026-12-18T00:54:33+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -613,11 +574,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 0.64256,
+        "price": 0.6428,
         "range_today": 0.00572,
         "range_vs_adr": 0.936,
         "spike_flag": false,
-        "updated_at": "2026-12-18T00:37:13+09:00"
+        "updated_at": "2026-12-18T00:54:33+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -718,48 +679,21 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.6659,
+        "price": 1.66505,
         "range_today": 0.00823,
         "range_vs_adr": 0.645,
         "spike_flag": false,
-        "updated_at": "2026-12-18T00:37:13+09:00"
+        "updated_at": "2026-12-18T00:54:33+09:00"
       },
       "events": {
-        "in_event_window": true,
-        "active": [
-          {
-            "time_jst": "2026-12-17T22:45:00+09:00",
-            "currency": "EUR",
-            "impact": "High",
-            "title": "ECB Press Conference",
-            "types": [
-              "ecb"
-            ],
-            "window_start_jst": "2026-12-17T10:45:00+09:00",
-            "window_end_jst": "2026-12-18T00:45:00+09:00"
-          }
-        ],
-        "next_48h": [
-          {
-            "time_jst": "2026-12-17T22:45:00+09:00",
-            "currency": "EUR",
-            "impact": "High",
-            "title": "ECB Press Conference",
-            "types": [
-              "ecb"
-            ],
-            "window_start_jst": "2026-12-17T10:45:00+09:00",
-            "window_end_jst": "2026-12-18T00:45:00+09:00",
-            "gating": true
-          }
-        ]
+        "in_event_window": false,
+        "active": [],
+        "next_48h": []
       },
       "flags": {
-        "no_new_grid": true,
+        "no_new_grid": false,
         "halt_all_new": false,
-        "reasons": [
-          "event:ECB Press Conference"
-        ]
+        "reasons": []
       }
     },
     "EURNZD": {
@@ -774,48 +708,21 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 2.01089,
+        "price": 2.01062,
         "range_today": 0.01226,
         "range_vs_adr": 1.063,
         "spike_flag": false,
-        "updated_at": "2026-12-18T00:37:13+09:00"
+        "updated_at": "2026-12-18T00:54:33+09:00"
       },
       "events": {
-        "in_event_window": true,
-        "active": [
-          {
-            "time_jst": "2026-12-17T22:45:00+09:00",
-            "currency": "EUR",
-            "impact": "High",
-            "title": "ECB Press Conference",
-            "types": [
-              "ecb"
-            ],
-            "window_start_jst": "2026-12-17T10:45:00+09:00",
-            "window_end_jst": "2026-12-18T00:45:00+09:00"
-          }
-        ],
-        "next_48h": [
-          {
-            "time_jst": "2026-12-17T22:45:00+09:00",
-            "currency": "EUR",
-            "impact": "High",
-            "title": "ECB Press Conference",
-            "types": [
-              "ecb"
-            ],
-            "window_start_jst": "2026-12-17T10:45:00+09:00",
-            "window_end_jst": "2026-12-18T00:45:00+09:00",
-            "gating": true
-          }
-        ]
+        "in_event_window": false,
+        "active": [],
+        "next_48h": []
       },
       "flags": {
-        "no_new_grid": true,
+        "no_new_grid": false,
         "halt_all_new": false,
-        "reasons": [
-          "event:ECB Press Conference"
-        ]
+        "reasons": []
       }
     },
     "EURCAD": {
@@ -830,48 +737,22 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.54743,
+        "price": 1.54659,
         "range_today": 0.00463,
         "range_vs_adr": 0.58,
         "spike_flag": false,
-        "updated_at": "2026-12-18T00:37:13+09:00"
+        "updated_at": "2026-12-18T00:54:33+09:00"
       },
       "events": {
-        "in_event_window": true,
-        "active": [
-          {
-            "time_jst": "2026-12-17T22:45:00+09:00",
-            "currency": "EUR",
-            "impact": "High",
-            "title": "ECB Press Conference",
-            "types": [
-              "ecb"
-            ],
-            "window_start_jst": "2026-12-17T10:45:00+09:00",
-            "window_end_jst": "2026-12-18T00:45:00+09:00"
-          }
-        ],
-        "next_48h": [
-          {
-            "time_jst": "2026-12-17T22:45:00+09:00",
-            "currency": "EUR",
-            "impact": "High",
-            "title": "ECB Press Conference",
-            "types": [
-              "ecb"
-            ],
-            "window_start_jst": "2026-12-17T10:45:00+09:00",
-            "window_end_jst": "2026-12-18T00:45:00+09:00",
-            "gating": true
-          }
-        ]
+        "in_event_window": false,
+        "active": [],
+        "next_48h": []
       },
       "flags": {
         "no_new_grid": true,
         "halt_all_new": false,
         "reasons": [
-          "regime:highvol",
-          "event:ECB Press Conference"
+          "regime:highvol"
         ]
       }
     }
