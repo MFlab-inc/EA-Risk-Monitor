@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-17T07:20:34+09:00",
-    "generated_intraday": "2026-12-17T10:37:12+09:00",
-    "generated_calendar": "2026-12-17T10:37:12+09:00",
+    "generated_intraday": "2026-12-17T10:54:09+09:00",
+    "generated_calendar": "2026-12-17T10:54:09+09:00",
     "session_date": "2026-12-16",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -77,9 +77,9 @@
   },
   "market": {
     "dxy": {
-      "value": 106.51,
-      "change": 0.79,
-      "change_pct": 0.74
+      "value": 106.49,
+      "change": 0.77,
+      "change_pct": 0.73
     },
     "us10y": {
       "value": 4.895,
@@ -105,11 +105,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 206.911,
+        "price": 206.862,
         "range_today": 0.339,
         "range_vs_adr": 0.249,
         "spike_flag": false,
-        "updated_at": "2026-12-17T10:37:12+09:00"
+        "updated_at": "2026-12-17T10:54:09+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -245,11 +245,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 0.92702,
+        "price": 0.92689,
         "range_today": 0.00323,
         "range_vs_adr": 0.444,
         "spike_flag": false,
-        "updated_at": "2026-12-17T10:37:12+09:00"
+        "updated_at": "2026-12-17T10:54:09+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -331,11 +331,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 0.83647,
+        "price": 0.83635,
         "range_today": 0.00123,
         "range_vs_adr": 0.41,
         "spike_flag": false,
-        "updated_at": "2026-12-17T10:37:12+09:00"
+        "updated_at": "2026-12-17T10:54:09+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -433,11 +433,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.06796,
-        "range_today": 0.00153,
-        "range_vs_adr": 0.218,
+        "price": 1.06765,
+        "range_today": 0.00162,
+        "range_vs_adr": 0.23,
         "spike_flag": false,
-        "updated_at": "2026-12-17T10:37:12+09:00"
+        "updated_at": "2026-12-17T10:54:09+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -463,6 +463,17 @@
             ],
             "window_start_jst": "2026-12-17T10:15:00+09:00",
             "window_end_jst": "2026-12-18T00:15:00+09:00"
+          },
+          {
+            "time_jst": "2026-12-17T22:45:00+09:00",
+            "currency": "EUR",
+            "impact": "High",
+            "title": "ECB Press Conference",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-12-17T10:45:00+09:00",
+            "window_end_jst": "2026-12-18T00:45:00+09:00"
           }
         ],
         "next_48h": [
@@ -510,7 +521,8 @@
         "reasons": [
           "regime:highvol",
           "event:Main Refinancing Rate",
-          "event:Monetary Policy Statement"
+          "event:Monetary Policy Statement",
+          "event:ECB Press Conference"
         ]
       }
     },
@@ -526,11 +538,11 @@
       "percentile_window": 250,
       "regime": "extreme",
       "intraday": {
-        "price": 1.44725,
-        "range_today": 0.00131,
-        "range_vs_adr": 0.172,
+        "price": 1.44749,
+        "range_today": 0.00149,
+        "range_vs_adr": 0.196,
         "spike_flag": false,
-        "updated_at": "2026-12-17T10:37:12+09:00"
+        "updated_at": "2026-12-17T10:54:09+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -557,11 +569,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 162.075,
+        "price": 162.067,
         "range_today": 0.238,
         "range_vs_adr": 0.296,
         "spike_flag": false,
-        "updated_at": "2026-12-17T10:37:12+09:00"
+        "updated_at": "2026-12-17T10:54:09+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -628,11 +640,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 3671.69,
+        "price": 3669,
         "range_today": 35.39,
         "range_vs_adr": 0.312,
         "spike_flag": false,
-        "updated_at": "2026-12-17T10:37:12+09:00"
+        "updated_at": "2026-12-17T10:54:09+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -657,11 +669,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.20431,
+        "price": 1.20489,
         "range_today": 0.00738,
         "range_vs_adr": 0.86,
         "spike_flag": false,
-        "updated_at": "2026-12-17T10:37:12+09:00"
+        "updated_at": "2026-12-17T10:54:09+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -709,11 +721,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 0.64053,
-        "range_today": 0.00245,
-        "range_vs_adr": 0.401,
+        "price": 0.64034,
+        "range_today": 0.0025,
+        "range_vs_adr": 0.409,
         "spike_flag": false,
-        "updated_at": "2026-12-17T10:37:12+09:00"
+        "updated_at": "2026-12-17T10:54:09+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -797,11 +809,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.66732,
+        "price": 1.6672,
         "range_today": 0.00566,
         "range_vs_adr": 0.444,
         "spike_flag": false,
-        "updated_at": "2026-12-17T10:37:12+09:00"
+        "updated_at": "2026-12-17T10:54:09+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -827,6 +839,17 @@
             ],
             "window_start_jst": "2026-12-17T10:15:00+09:00",
             "window_end_jst": "2026-12-18T00:15:00+09:00"
+          },
+          {
+            "time_jst": "2026-12-17T22:45:00+09:00",
+            "currency": "EUR",
+            "impact": "High",
+            "title": "ECB Press Conference",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-12-17T10:45:00+09:00",
+            "window_end_jst": "2026-12-18T00:45:00+09:00"
           }
         ],
         "next_48h": [
@@ -893,7 +916,8 @@
         "halt_all_new": false,
         "reasons": [
           "event:Main Refinancing Rate",
-          "event:Monetary Policy Statement"
+          "event:Monetary Policy Statement",
+          "event:ECB Press Conference"
         ]
       }
     },
@@ -909,11 +933,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 2.008,
-        "range_today": 0.00745,
-        "range_vs_adr": 0.646,
+        "price": 2.00889,
+        "range_today": 0.0078,
+        "range_vs_adr": 0.676,
         "spike_flag": false,
-        "updated_at": "2026-12-17T10:37:12+09:00"
+        "updated_at": "2026-12-17T10:54:09+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -939,6 +963,17 @@
             ],
             "window_start_jst": "2026-12-17T10:15:00+09:00",
             "window_end_jst": "2026-12-18T00:15:00+09:00"
+          },
+          {
+            "time_jst": "2026-12-17T22:45:00+09:00",
+            "currency": "EUR",
+            "impact": "High",
+            "title": "ECB Press Conference",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-12-17T10:45:00+09:00",
+            "window_end_jst": "2026-12-18T00:45:00+09:00"
           }
         ],
         "next_48h": [
@@ -985,7 +1020,8 @@
         "halt_all_new": false,
         "reasons": [
           "event:Main Refinancing Rate",
-          "event:Monetary Policy Statement"
+          "event:Monetary Policy Statement",
+          "event:ECB Press Conference"
         ]
       }
     },
@@ -1001,11 +1037,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.54553,
-        "range_today": 0.00206,
-        "range_vs_adr": 0.258,
+        "price": 1.54539,
+        "range_today": 0.00219,
+        "range_vs_adr": 0.274,
         "spike_flag": false,
-        "updated_at": "2026-12-17T10:37:12+09:00"
+        "updated_at": "2026-12-17T10:54:09+09:00"
       },
       "events": {
         "in_event_window": true,
@@ -1031,6 +1067,17 @@
             ],
             "window_start_jst": "2026-12-17T10:15:00+09:00",
             "window_end_jst": "2026-12-18T00:15:00+09:00"
+          },
+          {
+            "time_jst": "2026-12-17T22:45:00+09:00",
+            "currency": "EUR",
+            "impact": "High",
+            "title": "ECB Press Conference",
+            "types": [
+              "ecb"
+            ],
+            "window_start_jst": "2026-12-17T10:45:00+09:00",
+            "window_end_jst": "2026-12-18T00:45:00+09:00"
           }
         ],
         "next_48h": [
@@ -1078,7 +1125,8 @@
         "reasons": [
           "regime:highvol",
           "event:Main Refinancing Rate",
-          "event:Monetary Policy Statement"
+          "event:Monetary Policy Statement",
+          "event:ECB Press Conference"
         ]
       }
     }
