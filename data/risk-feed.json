@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-24T11:39:16+09:00",
-    "generated_intraday": "2026-12-24T12:37:16+09:00",
-    "generated_calendar": "2026-12-24T12:37:16+09:00",
+    "generated_intraday": "2026-12-24T12:54:18+09:00",
+    "generated_calendar": "2026-12-24T12:54:18+09:00",
     "session_date": "2026-12-23",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -77,9 +77,9 @@
   },
   "market": {
     "dxy": {
-      "value": 106.22,
-      "change": -0.15,
-      "change_pct": -0.14
+      "value": 106.24,
+      "change": -0.13,
+      "change_pct": -0.13
     },
     "us10y": {
       "value": 5.028,
@@ -105,21 +105,48 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 206.626,
+        "price": 206.664,
         "range_today": 0.563,
         "range_vs_adr": 0.464,
         "spike_flag": false,
-        "updated_at": "2026-12-24T12:37:16+09:00"
+        "updated_at": "2026-12-24T12:54:18+09:00"
       },
       "events": {
-        "in_event_window": false,
-        "active": [],
-        "next_48h": []
+        "in_event_window": true,
+        "active": [
+          {
+            "time_jst": "2026-12-24T13:35:00+09:00",
+            "currency": "JPY",
+            "impact": "High",
+            "title": "BOJ Gov Ueda Speaks",
+            "types": [
+              "boj"
+            ],
+            "window_start_jst": "2026-12-23T13:35:00+09:00",
+            "window_end_jst": "2026-12-24T15:35:00+09:00"
+          }
+        ],
+        "next_48h": [
+          {
+            "time_jst": "2026-12-24T13:35:00+09:00",
+            "currency": "JPY",
+            "impact": "High",
+            "title": "BOJ Gov Ueda Speaks",
+            "types": [
+              "boj"
+            ],
+            "window_start_jst": "2026-12-23T13:35:00+09:00",
+            "window_end_jst": "2026-12-24T15:35:00+09:00",
+            "gating": true
+          }
+        ]
       },
       "flags": {
-        "no_new_grid": false,
+        "no_new_grid": true,
         "halt_all_new": false,
-        "reasons": []
+        "reasons": [
+          "event:BOJ Gov Ueda Speaks"
+        ]
       }
     },
     "AUDCAD": {
@@ -134,21 +161,48 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 0.93525,
+        "price": 0.93535,
         "range_today": 0.00224,
         "range_vs_adr": 0.376,
         "spike_flag": false,
-        "updated_at": "2026-12-24T12:37:16+09:00"
+        "updated_at": "2026-12-24T12:54:18+09:00"
       },
       "events": {
-        "in_event_window": false,
-        "active": [],
-        "next_48h": []
+        "in_event_window": true,
+        "active": [
+          {
+            "time_jst": "2026-12-24T13:35:00+09:00",
+            "currency": "JPY",
+            "impact": "High",
+            "title": "BOJ Gov Ueda Speaks",
+            "types": [
+              "boj"
+            ],
+            "window_start_jst": "2026-12-23T13:35:00+09:00",
+            "window_end_jst": "2026-12-24T15:35:00+09:00"
+          }
+        ],
+        "next_48h": [
+          {
+            "time_jst": "2026-12-24T13:35:00+09:00",
+            "currency": "JPY",
+            "impact": "High",
+            "title": "BOJ Gov Ueda Speaks",
+            "types": [
+              "boj"
+            ],
+            "window_start_jst": "2026-12-23T13:35:00+09:00",
+            "window_end_jst": "2026-12-24T15:35:00+09:00",
+            "gating": true
+          }
+        ]
       },
       "flags": {
-        "no_new_grid": false,
+        "no_new_grid": true,
         "halt_all_new": false,
-        "reasons": []
+        "reasons": [
+          "event:BOJ Gov Ueda Speaks"
+        ]
       }
     },
     "EURGBP": {
@@ -163,11 +217,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 0.83673,
-        "range_today": 0.00281,
-        "range_vs_adr": 0.839,
+        "price": 0.83648,
+        "range_today": 0.00289,
+        "range_vs_adr": 0.863,
         "spike_flag": false,
-        "updated_at": "2026-12-24T12:37:16+09:00"
+        "updated_at": "2026-12-24T12:54:18+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -194,11 +248,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.06866,
+        "price": 1.06855,
         "range_today": 0.00364,
         "range_vs_adr": 0.535,
         "spike_flag": false,
-        "updated_at": "2026-12-24T12:37:16+09:00"
+        "updated_at": "2026-12-24T12:54:18+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -225,11 +279,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.43544,
+        "price": 1.4356,
         "range_today": 0.00231,
         "range_vs_adr": 0.333,
         "spike_flag": false,
-        "updated_at": "2026-12-24T12:37:16+09:00"
+        "updated_at": "2026-12-24T12:54:18+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -256,22 +310,50 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 161.777,
+        "price": 161.781,
         "range_today": 0.154,
         "range_vs_adr": 0.209,
         "spike_flag": false,
-        "updated_at": "2026-12-24T12:37:16+09:00"
+        "updated_at": "2026-12-24T12:54:18+09:00"
       },
       "events": {
-        "in_event_window": false,
-        "active": [],
-        "next_48h": []
+        "in_event_window": true,
+        "active": [
+          {
+            "time_jst": "2026-12-24T13:35:00+09:00",
+            "currency": "JPY",
+            "impact": "High",
+            "title": "BOJ Gov Ueda Speaks",
+            "types": [
+              "boj"
+            ],
+            "window_start_jst": "2026-12-23T13:35:00+09:00",
+            "window_end_jst": "2026-12-24T15:35:00+09:00"
+          }
+        ],
+        "next_48h": [
+          {
+            "time_jst": "2026-12-24T13:35:00+09:00",
+            "currency": "JPY",
+            "impact": "High",
+            "title": "BOJ Gov Ueda Speaks",
+            "types": [
+              "boj"
+            ],
+            "window_start_jst": "2026-12-23T13:35:00+09:00",
+            "window_end_jst": "2026-12-24T15:35:00+09:00",
+            "gating": true
+          }
+        ]
       },
       "flags": {
-        "no_new_grid": false,
+        "no_new_grid": true,
         "halt_all_new": false,
-        "reasons": [],
-        "vr_hold_check": false
+        "reasons": [
+          "event:BOJ Gov Ueda Speaks",
+          "hold:boj_window:BOJ Gov Ueda Speaks"
+        ],
+        "vr_hold_check": true
       }
     },
     "XAUUSD": {
@@ -286,11 +368,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 3633.81,
+        "price": 3632.32,
         "range_today": 30.24,
         "range_vs_adr": 0.314,
         "spike_flag": false,
-        "updated_at": "2026-12-24T12:37:16+09:00"
+        "updated_at": "2026-12-24T12:54:18+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -315,11 +397,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.2096,
+        "price": 1.20962,
         "range_today": 0.0029,
         "range_vs_adr": 0.402,
         "spike_flag": false,
-        "updated_at": "2026-12-24T12:37:16+09:00"
+        "updated_at": "2026-12-24T12:54:18+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -350,17 +432,44 @@
         "range_today": 0.00219,
         "range_vs_adr": 0.409,
         "spike_flag": false,
-        "updated_at": "2026-12-24T12:37:16+09:00"
+        "updated_at": "2026-12-24T12:54:18+09:00"
       },
       "events": {
-        "in_event_window": false,
-        "active": [],
-        "next_48h": []
+        "in_event_window": true,
+        "active": [
+          {
+            "time_jst": "2026-12-24T13:35:00+09:00",
+            "currency": "JPY",
+            "impact": "High",
+            "title": "BOJ Gov Ueda Speaks",
+            "types": [
+              "boj"
+            ],
+            "window_start_jst": "2026-12-23T13:35:00+09:00",
+            "window_end_jst": "2026-12-24T15:35:00+09:00"
+          }
+        ],
+        "next_48h": [
+          {
+            "time_jst": "2026-12-24T13:35:00+09:00",
+            "currency": "JPY",
+            "impact": "High",
+            "title": "BOJ Gov Ueda Speaks",
+            "types": [
+              "boj"
+            ],
+            "window_start_jst": "2026-12-23T13:35:00+09:00",
+            "window_end_jst": "2026-12-24T15:35:00+09:00",
+            "gating": true
+          }
+        ]
       },
       "flags": {
-        "no_new_grid": false,
+        "no_new_grid": true,
         "halt_all_new": false,
-        "reasons": []
+        "reasons": [
+          "event:BOJ Gov Ueda Speaks"
+        ]
       }
     },
     "EURAUD": {
@@ -375,11 +484,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.64026,
-        "range_today": 0.00576,
-        "range_vs_adr": 0.527,
+        "price": 1.64002,
+        "range_today": 0.00586,
+        "range_vs_adr": 0.536,
         "spike_flag": false,
-        "updated_at": "2026-12-24T12:37:16+09:00"
+        "updated_at": "2026-12-24T12:54:18+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -404,11 +513,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 1.98404,
+        "price": 1.98369,
         "range_today": 0.00726,
         "range_vs_adr": 0.621,
         "spike_flag": false,
-        "updated_at": "2026-12-24T12:37:16+09:00"
+        "updated_at": "2026-12-24T12:54:18+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -433,11 +542,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 1.534,
+        "price": 1.53398,
         "range_today": 0.00498,
         "range_vs_adr": 0.619,
         "spike_flag": false,
-        "updated_at": "2026-12-24T12:37:16+09:00"
+        "updated_at": "2026-12-24T12:54:18+09:00"
       },
       "events": {
         "in_event_window": false,
