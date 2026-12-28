@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-28T07:20:34+09:00",
-    "generated_intraday": "2026-12-29T00:27:18+09:00",
-    "generated_calendar": "2026-12-29T00:27:18+09:00",
+    "generated_intraday": "2026-12-29T00:32:16+09:00",
+    "generated_calendar": "2026-12-29T00:32:16+09:00",
     "session_date": "2026-12-25",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -77,19 +77,19 @@
   },
   "market": {
     "dxy": {
-      "value": 106.39,
-      "change": 0.33,
-      "change_pct": 0.31
+      "value": 106.42,
+      "change": 0.36,
+      "change_pct": 0.33
     },
     "us10y": {
-      "value": 5.026,
-      "change": -0.002,
-      "change_pct": -0.04
+      "value": 5.03,
+      "change": 0.002,
+      "change_pct": 0.04
     },
     "vix": {
-      "value": 16.2,
-      "change": 1.38,
-      "change_pct": 9.31
+      "value": 16.12,
+      "change": 1.3,
+      "change_pct": 8.77
     }
   },
   "pairs": {
@@ -105,11 +105,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 207.675,
+        "price": 207.698,
         "range_today": 1.146,
         "range_vs_adr": 0.914,
         "spike_flag": false,
-        "updated_at": "2026-12-29T00:27:18+09:00"
+        "updated_at": "2026-12-29T00:32:16+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -134,11 +134,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 0.93356,
+        "price": 0.93353,
         "range_today": 0.00626,
         "range_vs_adr": 1.096,
         "spike_flag": false,
-        "updated_at": "2026-12-29T00:27:18+09:00"
+        "updated_at": "2026-12-29T00:32:16+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -163,11 +163,11 @@
       "percentile_window": 250,
       "regime": "highvol",
       "intraday": {
-        "price": 0.83521,
+        "price": 0.83513,
         "range_today": 0.00269,
         "range_vs_adr": 0.784,
         "spike_flag": false,
-        "updated_at": "2026-12-29T00:27:18+09:00"
+        "updated_at": "2026-12-29T00:32:16+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -194,11 +194,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.06699,
+        "price": 1.06691,
         "range_today": 0.00446,
         "range_vs_adr": 0.66,
         "spike_flag": false,
-        "updated_at": "2026-12-29T00:27:18+09:00"
+        "updated_at": "2026-12-29T00:32:16+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -223,16 +223,29 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.43499,
+        "price": 1.43508,
         "range_today": 0.00397,
         "range_vs_adr": 0.57,
         "spike_flag": false,
-        "updated_at": "2026-12-29T00:27:18+09:00"
+        "updated_at": "2026-12-29T00:32:16+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
-        "next_48h": []
+        "next_48h": [
+          {
+            "time_jst": "2026-12-31T00:30:00+09:00",
+            "currency": "USD",
+            "impact": "Low",
+            "title": "Crude Oil Inventories",
+            "types": [
+              "oil"
+            ],
+            "window_start_jst": "2026-12-30T12:30:00+09:00",
+            "window_end_jst": "2026-12-31T01:30:00+09:00",
+            "gating": true
+          }
+        ]
       },
       "flags": {
         "no_new_grid": false,
@@ -252,11 +265,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 162.558,
+        "price": 162.573,
         "range_today": 1.15,
         "range_vs_adr": 1.563,
         "spike_flag": true,
-        "updated_at": "2026-12-29T00:27:18+09:00"
+        "updated_at": "2026-12-29T00:32:16+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -284,11 +297,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 3591.77,
+        "price": 3588.43,
         "range_today": 60.48,
         "range_vs_adr": 0.671,
         "spike_flag": false,
-        "updated_at": "2026-12-29T00:27:18+09:00"
+        "updated_at": "2026-12-29T00:32:16+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -313,11 +326,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.21013,
+        "price": 1.21004,
         "range_today": 0.00517,
         "range_vs_adr": 0.743,
         "spike_flag": false,
-        "updated_at": "2026-12-29T00:27:18+09:00"
+        "updated_at": "2026-12-29T00:32:16+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -342,11 +355,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 0.65058,
+        "price": 0.65053,
         "range_today": 0.00492,
         "range_vs_adr": 0.935,
         "spike_flag": false,
-        "updated_at": "2026-12-29T00:27:18+09:00"
+        "updated_at": "2026-12-29T00:32:16+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -375,7 +388,7 @@
         "range_today": 0.0105,
         "range_vs_adr": 1.014,
         "spike_flag": false,
-        "updated_at": "2026-12-29T00:27:18+09:00"
+        "updated_at": "2026-12-29T00:32:16+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -400,11 +413,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 1.9847,
+        "price": 1.9848,
         "range_today": 0.0122,
         "range_vs_adr": 1.068,
         "spike_flag": false,
-        "updated_at": "2026-12-29T00:27:18+09:00"
+        "updated_at": "2026-12-29T00:32:16+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -429,16 +442,29 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.53111,
-        "range_today": 0.00577,
-        "range_vs_adr": 0.722,
+        "price": 1.53114,
+        "range_today": 0.00581,
+        "range_vs_adr": 0.727,
         "spike_flag": false,
-        "updated_at": "2026-12-29T00:27:18+09:00"
+        "updated_at": "2026-12-29T00:32:16+09:00"
       },
       "events": {
         "in_event_window": false,
         "active": [],
-        "next_48h": []
+        "next_48h": [
+          {
+            "time_jst": "2026-12-31T00:30:00+09:00",
+            "currency": "USD",
+            "impact": "Low",
+            "title": "Crude Oil Inventories",
+            "types": [
+              "oil"
+            ],
+            "window_start_jst": "2026-12-30T12:30:00+09:00",
+            "window_end_jst": "2026-12-31T01:30:00+09:00",
+            "gating": true
+          }
+        ]
       },
       "flags": {
         "no_new_grid": false,
