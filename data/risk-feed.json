@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-29T13:13:16+09:00",
-    "generated_intraday": "2026-12-29T21:07:16+09:00",
-    "generated_calendar": "2026-12-29T21:07:16+09:00",
+    "generated_intraday": "2026-12-29T21:18:50+09:00",
+    "generated_calendar": "2026-12-29T21:18:50+09:00",
     "session_date": "2026-12-28",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -73,13 +73,24 @@
       "feed_staleness_warn_minutes": 120
     },
     "note": "市場データと市場判定のみを配信する。口座・運用情報は含まない。事実データであり売買助言ではない。intraday値は最大1時間+実行遅延の古さを持ち得る。",
-    "errors": []
+    "errors": [
+      "intraday/GBPJPY: quote取得失敗(前回値保持)",
+      "intraday/AUDCAD: quote取得失敗(前回値保持)",
+      "intraday/EURGBP: quote取得失敗(前回値保持)",
+      "intraday/USDCAD: quote取得失敗(前回値保持)",
+      "intraday/USDJPY: quote取得失敗(前回値保持)",
+      "intraday/AUDNZD: quote取得失敗(前回値保持)",
+      "intraday/AUDUSD: quote取得失敗(前回値保持)",
+      "intraday/EURAUD: quote取得失敗(前回値保持)",
+      "intraday/EURNZD: quote取得失敗(前回値保持)",
+      "intraday/EURCAD: quote取得失敗(前回値保持)"
+    ]
   },
   "market": {
     "dxy": {
-      "value": 106.37,
-      "change": -0.03,
-      "change_pct": -0.03
+      "value": 106.38,
+      "change": -0.02,
+      "change_pct": -0.02
     },
     "us10y": {
       "value": 5.036,
@@ -87,9 +98,9 @@
       "change_pct": 0.16
     },
     "vix": {
-      "value": 16.03,
-      "change": 0.6,
-      "change_pct": 3.89
+      "value": 15.99,
+      "change": 0.56,
+      "change_pct": 3.63
     }
   },
   "pairs": {
@@ -207,11 +218,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.0678,
+        "price": 1.06752,
         "range_today": 0.0029,
         "range_vs_adr": 0.441,
         "spike_flag": false,
-        "updated_at": "2026-12-29T21:07:16+09:00"
+        "updated_at": "2026-12-29T21:18:50+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -346,11 +357,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 3590.8,
+        "price": 3589.08,
         "range_today": 38.06,
         "range_vs_adr": 0.431,
         "spike_flag": false,
-        "updated_at": "2026-12-29T21:07:16+09:00"
+        "updated_at": "2026-12-29T21:18:50+09:00"
       },
       "events": {
         "in_event_window": false,
