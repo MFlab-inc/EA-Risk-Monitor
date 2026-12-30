@@ -2,8 +2,8 @@
   "meta": {
     "schema_version": "1.0",
     "generated_daily": "2026-12-30T11:41:52+09:00",
-    "generated_intraday": "2026-12-31T05:59:32+09:00",
-    "generated_calendar": "2026-12-31T05:59:32+09:00",
+    "generated_intraday": "2026-12-31T06:04:17+09:00",
+    "generated_calendar": "2026-12-31T06:04:17+09:00",
     "session_date": "2026-12-29",
     "source": "twelvedata / yahoo(sentiment) / forexfactory(calendar)",
     "thresholds": {
@@ -77,9 +77,9 @@
   },
   "market": {
     "dxy": {
-      "value": 106.97,
-      "change": 0.16,
-      "change_pct": 0.15
+      "value": 106.98,
+      "change": 0.17,
+      "change_pct": 0.16
     },
     "us10y": {
       "value": 5.056,
@@ -87,9 +87,9 @@
       "change_pct": -0.16
     },
     "vix": {
-      "value": 16.9,
-      "change": 1.35,
-      "change_pct": 8.68
+      "value": 16.86,
+      "change": 1.31,
+      "change_pct": 8.42
     }
   },
   "pairs": {
@@ -105,48 +105,21 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 206.195,
+        "price": 206.261,
         "range_today": 0.102,
         "range_vs_adr": 0.082,
         "spike_flag": false,
-        "updated_at": "2026-12-31T05:59:32+09:00"
+        "updated_at": "2026-12-31T06:04:17+09:00"
       },
       "events": {
-        "in_event_window": true,
-        "active": [
-          {
-            "time_jst": "2026-12-31T04:00:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "FOMC Meeting Minutes",
-            "types": [
-              "fomc"
-            ],
-            "window_start_jst": "2026-12-30T04:00:00+09:00",
-            "window_end_jst": "2026-12-31T06:00:00+09:00"
-          }
-        ],
-        "next_48h": [
-          {
-            "time_jst": "2026-12-31T04:00:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "FOMC Meeting Minutes",
-            "types": [
-              "fomc"
-            ],
-            "window_start_jst": "2026-12-30T04:00:00+09:00",
-            "window_end_jst": "2026-12-31T06:00:00+09:00",
-            "gating": true
-          }
-        ]
+        "in_event_window": false,
+        "active": [],
+        "next_48h": []
       },
       "flags": {
-        "no_new_grid": true,
+        "no_new_grid": false,
         "halt_all_new": false,
-        "reasons": [
-          "event:FOMC Meeting Minutes"
-        ]
+        "reasons": []
       }
     },
     "AUDCAD": {
@@ -161,11 +134,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 0.93378,
+        "price": 0.93355,
         "range_today": 0.00064,
         "range_vs_adr": 0.117,
         "spike_flag": false,
-        "updated_at": "2026-12-31T05:59:32+09:00"
+        "updated_at": "2026-12-31T06:04:17+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -190,11 +163,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 0.83468,
+        "price": 0.83444,
         "range_today": 0.00045,
         "range_vs_adr": 0.13,
         "spike_flag": false,
-        "updated_at": "2026-12-31T05:59:32+09:00"
+        "updated_at": "2026-12-31T06:04:17+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -219,48 +192,21 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.05971,
+        "price": 1.05979,
         "range_today": 0.00062,
         "range_vs_adr": 0.095,
         "spike_flag": false,
-        "updated_at": "2026-12-31T05:59:32+09:00"
+        "updated_at": "2026-12-31T06:04:17+09:00"
       },
       "events": {
-        "in_event_window": true,
-        "active": [
-          {
-            "time_jst": "2026-12-31T04:00:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "FOMC Meeting Minutes",
-            "types": [
-              "fomc"
-            ],
-            "window_start_jst": "2026-12-30T04:00:00+09:00",
-            "window_end_jst": "2026-12-31T06:00:00+09:00"
-          }
-        ],
-        "next_48h": [
-          {
-            "time_jst": "2026-12-31T04:00:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "FOMC Meeting Minutes",
-            "types": [
-              "fomc"
-            ],
-            "window_start_jst": "2026-12-30T04:00:00+09:00",
-            "window_end_jst": "2026-12-31T06:00:00+09:00",
-            "gating": true
-          }
-        ]
+        "in_event_window": false,
+        "active": [],
+        "next_48h": []
       },
       "flags": {
-        "no_new_grid": true,
+        "no_new_grid": false,
         "halt_all_new": false,
-        "reasons": [
-          "event:FOMC Meeting Minutes"
-        ]
+        "reasons": []
       }
     },
     "USDCAD": {
@@ -275,48 +221,21 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.44312,
+        "price": 1.44265,
         "range_today": 0.00065,
         "range_vs_adr": 0.093,
         "spike_flag": false,
-        "updated_at": "2026-12-31T05:59:32+09:00"
+        "updated_at": "2026-12-31T06:04:17+09:00"
       },
       "events": {
-        "in_event_window": true,
-        "active": [
-          {
-            "time_jst": "2026-12-31T04:00:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "FOMC Meeting Minutes",
-            "types": [
-              "fomc"
-            ],
-            "window_start_jst": "2026-12-30T04:00:00+09:00",
-            "window_end_jst": "2026-12-31T06:00:00+09:00"
-          }
-        ],
-        "next_48h": [
-          {
-            "time_jst": "2026-12-31T04:00:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "FOMC Meeting Minutes",
-            "types": [
-              "fomc"
-            ],
-            "window_start_jst": "2026-12-30T04:00:00+09:00",
-            "window_end_jst": "2026-12-31T06:00:00+09:00",
-            "gating": true
-          }
-        ]
+        "in_event_window": false,
+        "active": [],
+        "next_48h": []
       },
       "flags": {
-        "no_new_grid": true,
+        "no_new_grid": false,
         "halt_all_new": false,
-        "reasons": [
-          "event:FOMC Meeting Minutes"
-        ]
+        "reasons": []
       }
     },
     "USDJPY": {
@@ -331,48 +250,21 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 162.401,
+        "price": 162.407,
         "range_today": 0.101,
         "range_vs_adr": 0.141,
         "spike_flag": false,
-        "updated_at": "2026-12-31T05:59:32+09:00"
+        "updated_at": "2026-12-31T06:04:17+09:00"
       },
       "events": {
-        "in_event_window": true,
-        "active": [
-          {
-            "time_jst": "2026-12-31T04:00:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "FOMC Meeting Minutes",
-            "types": [
-              "fomc"
-            ],
-            "window_start_jst": "2026-12-30T04:00:00+09:00",
-            "window_end_jst": "2026-12-31T06:00:00+09:00"
-          }
-        ],
-        "next_48h": [
-          {
-            "time_jst": "2026-12-31T04:00:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "FOMC Meeting Minutes",
-            "types": [
-              "fomc"
-            ],
-            "window_start_jst": "2026-12-30T04:00:00+09:00",
-            "window_end_jst": "2026-12-31T06:00:00+09:00",
-            "gating": true
-          }
-        ]
+        "in_event_window": false,
+        "active": [],
+        "next_48h": []
       },
       "flags": {
-        "no_new_grid": true,
+        "no_new_grid": false,
         "halt_all_new": false,
-        "reasons": [
-          "event:FOMC Meeting Minutes"
-        ],
+        "reasons": [],
         "vr_hold_check": false
       }
     },
@@ -388,48 +280,21 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 3522.19,
+        "price": 3520.41,
         "range_today": 11.57,
         "range_vs_adr": 0.131,
         "spike_flag": false,
-        "updated_at": "2026-12-31T05:59:32+09:00"
+        "updated_at": "2026-12-31T06:04:17+09:00"
       },
       "events": {
-        "in_event_window": true,
-        "active": [
-          {
-            "time_jst": "2026-12-31T04:00:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "FOMC Meeting Minutes",
-            "types": [
-              "fomc"
-            ],
-            "window_start_jst": "2026-12-30T04:00:00+09:00",
-            "window_end_jst": "2026-12-31T06:00:00+09:00"
-          }
-        ],
-        "next_48h": [
-          {
-            "time_jst": "2026-12-31T04:00:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "FOMC Meeting Minutes",
-            "types": [
-              "fomc"
-            ],
-            "window_start_jst": "2026-12-30T04:00:00+09:00",
-            "window_end_jst": "2026-12-31T06:00:00+09:00",
-            "gating": true
-          }
-        ]
+        "in_event_window": false,
+        "active": [],
+        "next_48h": []
       },
       "flags": {
-        "no_new_grid": true,
+        "no_new_grid": false,
         "halt_all_new": false,
-        "reasons": [
-          "event:FOMC Meeting Minutes"
-        ]
+        "reasons": []
       }
     },
     "AUDNZD": {
@@ -444,11 +309,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.21039,
+        "price": 1.21042,
         "range_today": 0.00107,
         "range_vs_adr": 0.159,
         "spike_flag": false,
-        "updated_at": "2026-12-31T05:59:32+09:00"
+        "updated_at": "2026-12-31T06:04:17+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -473,48 +338,21 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 0.64705,
+        "price": 0.64709,
         "range_today": 0.00036,
         "range_vs_adr": 0.071,
         "spike_flag": false,
-        "updated_at": "2026-12-31T05:59:32+09:00"
+        "updated_at": "2026-12-31T06:04:17+09:00"
       },
       "events": {
-        "in_event_window": true,
-        "active": [
-          {
-            "time_jst": "2026-12-31T04:00:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "FOMC Meeting Minutes",
-            "types": [
-              "fomc"
-            ],
-            "window_start_jst": "2026-12-30T04:00:00+09:00",
-            "window_end_jst": "2026-12-31T06:00:00+09:00"
-          }
-        ],
-        "next_48h": [
-          {
-            "time_jst": "2026-12-31T04:00:00+09:00",
-            "currency": "USD",
-            "impact": "High",
-            "title": "FOMC Meeting Minutes",
-            "types": [
-              "fomc"
-            ],
-            "window_start_jst": "2026-12-30T04:00:00+09:00",
-            "window_end_jst": "2026-12-31T06:00:00+09:00",
-            "gating": true
-          }
-        ]
+        "in_event_window": false,
+        "active": [],
+        "next_48h": []
       },
       "flags": {
-        "no_new_grid": true,
+        "no_new_grid": false,
         "halt_all_new": false,
-        "reasons": [
-          "event:FOMC Meeting Minutes"
-        ]
+        "reasons": []
       }
     },
     "EURAUD": {
@@ -529,11 +367,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.63776,
+        "price": 1.63773,
         "range_today": 0.00126,
         "range_vs_adr": 0.126,
         "spike_flag": false,
-        "updated_at": "2026-12-31T05:59:32+09:00"
+        "updated_at": "2026-12-31T06:04:17+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -558,11 +396,11 @@
       "percentile_window": 250,
       "regime": "normal",
       "intraday": {
-        "price": 1.98236,
+        "price": 1.98238,
         "range_today": 0.00131,
         "range_vs_adr": 0.117,
         "spike_flag": false,
-        "updated_at": "2026-12-31T05:59:32+09:00"
+        "updated_at": "2026-12-31T06:04:17+09:00"
       },
       "events": {
         "in_event_window": false,
@@ -587,11 +425,11 @@
       "percentile_window": 250,
       "regime": "caution",
       "intraday": {
-        "price": 1.52926,
-        "range_today": 0.00072,
-        "range_vs_adr": 0.093,
+        "price": 1.52887,
+        "range_today": 0.00097,
+        "range_vs_adr": 0.126,
         "spike_flag": false,
-        "updated_at": "2026-12-31T05:59:32+09:00"
+        "updated_at": "2026-12-31T06:04:17+09:00"
       },
       "events": {
         "in_event_window": false,
